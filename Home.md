@@ -4,3 +4,4 @@ Welcome to the Babylon.js wiki!
 To discover what is Babylon.js, you should first read this blog post: [Introducing babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
 
 1. [Loading a scene produced with Blender](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/28/babylon-js-how-to-load-a-babylon-file-produced-with-blender.aspx)
+2. [Unleash the StandardMaterial for your babylon.js game](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
