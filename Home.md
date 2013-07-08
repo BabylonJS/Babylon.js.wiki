@@ -5,3 +5,4 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 
 1. [Loading a scene produced with Blender](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/28/babylon-js-how-to-load-a-babylon-file-produced-with-blender.aspx)
 2. [Unleash the StandardMaterial for your babylon.js game](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
+3. [Using lights](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/08/babylon-js-using-lights-in-your-babylon-js-game.aspx)
