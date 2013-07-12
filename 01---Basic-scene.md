@@ -1,4 +1,3 @@
-
 ## What you could expect
 In this tutorial, we are going to create a basic 3D scene with BabylonJS.
 ![Babylon JS 01](https://v8vjsa.bn1.livefilestore.com/y2pdToJ041S9mTuIXViFlFFEzwpiepk2a9oG3sZmSGb0VOARrB9U8MlpKpO_NJ7A88M_ZqwelQeskSAJsTKwqZG-m1Q9O8LsbszBh_aE2efbFs/01.png?psid=1)
@@ -101,5 +100,5 @@ Don't hesitate to download the complete source code [HERE](www.nothing.com).
 ## Next step
 Now you are ready to go further and learn how to create more elements like sphere, boxes, etc.
 
-[Tuto 02](nothing)
+[Tuto 02](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
 
