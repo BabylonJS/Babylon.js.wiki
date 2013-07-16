@@ -1,0 +1,60 @@
+## What you could expect
+This time you are going to learn how to move and rotate any kind of objects that you created in our last tutorial.
+![Elements](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03.png)
+
+_Final result_
+
+## How can I do this ?
+For this scene, we won’t change anything in the structure: changes are only on the scene file, in the function called “createSceneTuto”.
+As usual, we are beginning the function by writing basic elements of a scene:
+```javascript
+function createSceneTuto(engine) {
+    var scene = new BABYLON.Scene(engine);
+    var light = new BABYLON.PointLight("Omni", new BABYLON.Vector3(0, 100, 100), scene);
+    var camera = new BABYLON.ArcRotateCamera("Camera", 0, 0.8, 100, new BABYLON.Vector3.Zero(), scene);
+```
+
+Then create as much boxes as you want:
+```javascript
+//Creation of 3 boxs and 2 spheres
+    var box1 = BABYLON.Mesh.CreateBox("Box1", 6.0, scene);
+    var box2 = BABYLON.Mesh.CreateBox("Box2", 6.0, scene);
+    var box3 = BABYLON.Mesh.CreateBox("Box3", 6.0, scene);
+	[…]
+```
+
+As we seen earlier, you can now position all the boxes on the scene
+```javascript
+//Positioning the boxes
+box1.position.x = -20;
+box2.position.x = -10;
+box3.position.x = 0;
+```
+
+And now, with the same ease of coding, you can rotate on all axes, and rescale in any size! For example:
+* Rotation (angles are in radians)
+```javascript
+    //Rotate the box around the x axis
+    box1.rotation.x = Math.PI/2;
+
+    //Rotate the box around the y axis
+    box2.rotation.y = Math.PI;
+```
+
+* Scaling
+```javascript
+//Scaling of 2x on the x axis
+    Box3.scaling.x = 2;
+```
+
+Another Babylon’s feature is moving an object, relatively to another by creating a link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will be combined with the child’s transformations.
+```javascript
+//Positioning the box7 relative to the box1
+    Box3.parent = box1;
+    Box3.position.z = -10;
+```
+
+## Next step
+Now you know how to create and move object on a scene, but all your meshes looks the same way…! Not for long if you read next tutorial about textures.  Go to Tuto 04
+
+Download source code [HERE](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03 - Rotation and scaling.zip)
