@@ -1,7 +1,8 @@
 ## What you could expect
 In this tutorial, we are going to learn how to create basic elements using Babylon JS such as boxes, spheres, and planes.
- 
-Final result
+![Elements](http://www.babylonjs.com/tutorials/02%20-%20Elements/02.png)
+
+_Final result_
 
 ## How can I do this ?
 Creating an object is easy, but as far as we build our scene, the code will become more and more complex, so let’s see our new structure.
@@ -135,4 +136,4 @@ And that’s it!
 ## Next step
 Keep practicing by moving all your objects in the scene and see the result. Once you are done, we are going to see how to change their shape.  Go to Tuto 03
 
-
+[Source code of this sample](http://www.babylonjs.com/tutorials/02%20-%20Elements/02 -Basic objects.zip)
