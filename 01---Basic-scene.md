@@ -100,5 +100,5 @@ Don't hesitate to download the complete source code [HERE](http://www.babylonjs.
 ## Next step
 Now you are ready to go further and learn how to create more elements like sphere, boxes, etc.
 
-[Tuto 02](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
+[02-Basic elements](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
 
