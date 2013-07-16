@@ -134,6 +134,6 @@ return scene;
 And that’s it!
 
 ## Next step
-Keep practicing by moving all your objects in the scene and see the result. Once you are done, we are going to see how to change their shape.  Go to Tuto 03
+Keep practicing by moving all your objects in the scene and see the result. Once you are done, we are going to see how to change their shape.  [Go to next chapter](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling)
 
 [Source code of this sample](http://www.babylonjs.com/tutorials/02%20-%20Elements/02 -Basic objects.zip)
