@@ -55,6 +55,6 @@ Another Babylon’s feature is moving an object, relatively to another by creati
 ```
 
 ## Next step
-Now you know how to create and move object on a scene, but all your meshes looks the same way…! Not for long if you read next tutorial about textures.  Go to Tuto 04
+Now you know how to create and move object on a scene, but all your meshes looks the same way…! Not for long if you read next tutorial about textures.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03 - Rotation and scaling.zip)
