@@ -44,7 +44,7 @@ Many information are in the parameters:
   * _BABYLON.Animation.ANIMATIONTYPE_VECTOR3_
   * _BABYLON.Animation.ANIMATIONTYPE_QUATERNION_
 
-1. Finally, you have to advise what kind of behavior this animation will take at their upper limit:
+5.Finally, you have to advise what kind of behavior this animation will take at their upper limit:
 
 * Use previous values and increment it: _BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE_
 * Restart from initial value: _BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE_
