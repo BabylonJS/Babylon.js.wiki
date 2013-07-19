@@ -90,6 +90,6 @@ materialSphere1.wireframe = true;
 
 
 ## Next step
-Great, your scene is better than ever with those materials! Later we will see how to use advanced technics with materials, but for now, we have to learn how to use cameras.
+Great, your scene is better than ever with those materials! Later we will see how to use advanced technics with materials, but for now, we have to learn [how to use cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/04 - Materials/04 - Materials.zip)
