@@ -76,7 +76,7 @@ var keys = [];
 ```
 
 Next, two important step:
-* adding the animation array to the animation object:
+* Adding the animation array to the animation object:
 
 ```javascript
 animationBox.setKeys(keys);
