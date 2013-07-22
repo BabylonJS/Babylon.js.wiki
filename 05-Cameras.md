@@ -54,6 +54,6 @@ Apply gravity to Free camera: later in those tutorials ;)
 
 
 ## Next step
-Now you can control how to see your scene, how to move around your meshes. To give your scene a more realistic effect, we are going to see how to manage lights. See you soon.
+Now you can control how to see your scene, how to move around your meshes. To give your scene a more realistic effect, we are going to see [how to manage lights](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights). See you soon.
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/05 - Cameras/05 - Cameras.zip)
