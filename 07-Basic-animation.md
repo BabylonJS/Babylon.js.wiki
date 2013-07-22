@@ -97,6 +97,6 @@ And you are done! Don't hesitate to combine many animation for one object by pus
 
 
 ## Next step
-Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then go back to learn all about Sprites.
+Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then go back to learn all about [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/07 - Basic Animation/07 - BasicAnimation.zip)
