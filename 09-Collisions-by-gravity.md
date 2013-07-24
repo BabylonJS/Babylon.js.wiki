@@ -7,7 +7,7 @@ _Final result_
 
 ## How can I do this ?
 
-To replicate this movement, we have to do this in 3 simple step:
+To replicate this movement, we have to do this in 3 simple steps:
 
 **1 - Define and apply gravity**
 
