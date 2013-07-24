@@ -85,6 +85,6 @@ player.cellIndex = 44;
 ## Next step
 Don’t hesitate to use sprites in your scene: they are not resource intensive, and they really can help keeping high frame rate in your application.
 
-Now you know how to create a complete simple dynamic scene and it is going to be important to talk about collisions.
+Now you know how to create a complete simple dynamic scene and it is going to be important to talk about [collisions](https://github.com/BabylonJS/Babylon.js/wiki/09-Collisions-by-gravity).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/08 - Sprites/08 - Sprites.zip)
