@@ -92,7 +92,7 @@ function createSceneTuto(engine) {
 
 Now you can add all the meshes you want! Have a look on basic elements you can create:
 
-* Create a box
+* _Create a box_
 
 ```javascript
 var box = BABYLON.Mesh.CreateBox("Box", 6.0, scene);
@@ -100,7 +100,7 @@ var box = BABYLON.Mesh.CreateBox("Box", 6.0, scene);
 
 Parameters are: name, size of the box, the scene to attach the mesh.
 
-* Create a sphere
+* _Create a sphere_
 
 ```javascript
 var sphere = BABYLON.Mesh.CreateSphere("Sphere", 10.0, 10.0, scene);
@@ -108,7 +108,7 @@ var sphere = BABYLON.Mesh.CreateSphere("Sphere", 10.0, 10.0, scene);
 
 Parameters are: name, number of segments (highly detailed or not), size, scene to attach the mesh. Beware to adapt the number of segments to the size of your mesh ;)
 
-* Create a plane
+* _Create a plane_
 
 ```javascript
 var plan = BABYLON.Mesh.CreatePlane("Plane", 50.0, scene);
@@ -116,8 +116,24 @@ var plan = BABYLON.Mesh.CreatePlane("Plane", 50.0, scene);
 
 Parameters are: name, size, and scene to attach the mesh.
 
+* _Create a cylinder_
 
-Now you have a scene with 3 new objects in it, but the default position of meshes is vector zero (x=0, y=0, z=0), so how can you move them? Simply by giving them a new 3D point, a “Vector3” (Look at [this video ](http://youtu.be/7DK8aA2qee8)for a vector tutorial).
+```javascript
+var cylinder = BABYLON.Mesh.CreateCylinder("cylinder", 3, 3, 6, scene, false);
+```
+
+Parameters are: name, height, diameter, tessellation(highly detailed or not), scene, updatable.
+
+* _Create a torus_
+
+```javascript
+var torus = BABYLON.Mesh.CreateTorus("torus", 5, 1, 10, scene, false);
+```
+
+Parameters are: name, diameter, thickness, tessellation(highly detailed or not), scene, updatable.
+
+
+Now you have a scene with 5 new objects in it, but the default position of meshes is vector zero (x=0, y=0, z=0), so how can you move them? Simply by giving them a new 3D point, a “Vector3” (Look at [this video ](http://youtu.be/7DK8aA2qee8)for a vector tutorial).
 So if you want to move your box:
 
 ```javascript
