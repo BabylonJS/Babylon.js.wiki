@@ -122,7 +122,7 @@ Parameters are: name, size, and scene to attach the mesh.
 var cylinder = BABYLON.Mesh.CreateCylinder("cylinder", 3, 3, 6, scene, false);
 ```
 
-Parameters are: name, height, diameter, tessellation(highly detailed or not), scene, updatable.
+Parameters are: name, height, diameter, tessellation (highly detailed or not), scene, updatable.
 
 * _Create a torus_
 
@@ -130,7 +130,7 @@ Parameters are: name, height, diameter, tessellation(highly detailed or not), sc
 var torus = BABYLON.Mesh.CreateTorus("torus", 5, 1, 10, scene, false);
 ```
 
-Parameters are: name, diameter, thickness, tessellation(highly detailed or not), scene, updatable.
+Parameters are: name, diameter, thickness, tessellation (highly detailed or not), scene, updatable.
 
 
 Now you have a scene with 5 new objects in it, but the default position of meshes is vector zero (x=0, y=0, z=0), so how can you move them? Simply by giving them a new 3D point, a “Vector3” (Look at [this video ](http://youtu.be/7DK8aA2qee8)for a vector tutorial).
