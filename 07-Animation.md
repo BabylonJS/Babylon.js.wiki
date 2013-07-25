@@ -6,7 +6,12 @@ Your scene is beginning to look great, but it is very static. To put dynamic in 
 _Final result_
 
 ## How can I do this ?
-The animation engine is based on objects called Animation (!!). An Animation is defined by various properties and a collection of keys. Every key represents the value of the Animation at a given time.
+
+There is two different ways of doing animations in your scene. The first possibility is to define a collection of keys and saying your object situation at each key. The second one is for more complex animations, when you change animation code at run time.
+
+**1 - Basic animation**
+
+The animation is based on objects called Animation (!!). An Animation is defined by various properties and a collection of keys. Every key represents the value of the Animation at a given time.
 To achieve our today’s scene, we begin by creating our environment:
 
 ```javascript
@@ -94,6 +99,19 @@ scene.beginAnimation(box, 0, 100, true);
 You can also choose to only play a part of the animation (here from 0 to 100), and choose to loop this animation (here is true).
 
 And you are done! Don't hesitate to combine many animation for one object by pushing different transformation ;)
+
+**2 - Complex animation**
+
+The complex animation let you choose everything at each frame of the animation (each tick). The code computed at run time must be located in this function:
+```javascript
+scene.registerBeforeRender(function () {
+	//Your code here
+});
+```
+
+This function can be very useful for complex animation like games, where characters have to move depending on many parameters.
+
+Don’t hesitate to combine those two types of animations: if well done it’s very powerful.
 
 
 ## Next step
