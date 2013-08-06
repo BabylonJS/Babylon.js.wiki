@@ -149,6 +149,6 @@ particleSystem.stop();
 ## Next step
 Your scene is now looking good, and real. Don’t hesitate to use particles, they are not resource intensive and your scene is becoming a lot more realistic.
 
-Stay with us, because we are going to learn a new very intersting thing: loading your scene from Blender.
+Stay with us, because we are going to learn a new very intersting thing: [loading your scene from Blender](https://github.com/BabylonJS/Babylon.js/wiki/13-Blender).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/12 - Particles/12 - Particles.zip)
