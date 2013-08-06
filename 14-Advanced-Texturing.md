@@ -72,6 +72,6 @@ To talk about multi materials, you have a strong blog post on David Catuhe’s b
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 
 ## Next step
-Now your scene looks like a professional one. But we can go deeper, by learning how you can replace the default background by a wonderful sky, in the next tutorial about environment.
+Now your scene looks like a professional one. But we can go deeper, by learning how you can replace the default background by a wonderful sky, in the next tutorial about [environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14 - Advanced Texturing.zip)
