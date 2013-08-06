@@ -12,4 +12,4 @@ The main idea is to export your scene to a .babylon format, and load it in your 
 
 Everything you need to know for Blender is on [David Catuhe's blog](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/28/babylon-js-how-to-load-a-babylon-file-produced-with-blender.aspx)
 
-Once you konw that, you could manipulate complex meshes, and I'm pretty sure you will be interested in learning advanced texture techniques.
+Once you konw that, you could manipulate complex meshes, and I'm pretty sure you will be interested in learning [advanced texture techniques](https://github.com/BabylonJS/Babylon.js/wiki/14-Advanced-Texturing).
