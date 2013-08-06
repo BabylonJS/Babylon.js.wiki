@@ -66,7 +66,7 @@ You can also change the loop or autoplay parameter with a boolean variable.
 
 Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want that your mesh looks different depending of height, or depth, or… E.g. you can see below a map with multi materials texture (sand, rock, and snow).
 
-![multimap](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-5.png)
+![multimap](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/0513.image_5F00_thumb_5F00_69C156E1.png)
 
 To talk about multi materials, you have a strong blog post on David Catuhe’s blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
