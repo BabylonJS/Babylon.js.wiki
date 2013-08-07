@@ -26,8 +26,8 @@ Then create as much boxes as you want:
 As we seen earlier, you can now position all the boxes on the scene
 ```javascript
 //Positioning the boxes
-box1.position.x = -20;
-box2.position.x = -10;
+box1.position = new BABYLON.Vector3(-20,0,0);
+box2.position.x = -10; // same as: box2.position = new BABYLON.Vector3(-20,0,0);
 box3.position.x = 0;
 ```
 
@@ -35,10 +35,10 @@ And now, with the same ease of coding, you can rotate on all axes, and rescale i
 * Rotation (angles are in radians)
 ```javascript
     //Rotate the box around the x axis
-    box1.rotation.x = Math.PI/2;
+    box1.rotation.x = Math.PI/4; // or box1.rotation = new BABYLON.Vector3(Math.PI/4,0,0);
 
     //Rotate the box around the y axis
-    box2.rotation.y = Math.PI;
+    box2.rotation.y = Math.PI/6;
 ```
 
 * Scaling
