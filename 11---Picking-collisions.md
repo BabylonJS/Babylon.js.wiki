@@ -42,6 +42,6 @@ Fast, and easy, isn’t it?
 ## Next step
 This collision method is convenient in a lot of situations: once you have to use mouse events, think using those functions to increase your application’s development.
 
-Now you should know everything about collisions, so it’s time to move on to a classic effect in 3D : particles.
+Now you should know everything about collisions, so it’s time to move on to a classic effect in 3D : [particles](https://github.com/BabylonJS/Babylon.js/wiki/12-Particles).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/11 - Collisions PickResult/11 - Collisions PickResult.zip)
