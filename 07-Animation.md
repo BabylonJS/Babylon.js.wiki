@@ -1,7 +1,7 @@
 ## What you could expect
 Your scene is beginning to look great, but it is very static. To put dynamic in it, we are going to learn how to move your meshes as you decide.
 
-![Elements](http://www.babylonjs.com/tutorials/07 - Basic Animation/07.png)
+![Elements](http://www.babylonjs.com/tutorials/07 - Animation/07.png)
 
 _Final result_
 
