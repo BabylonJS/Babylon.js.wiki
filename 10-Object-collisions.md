@@ -56,6 +56,6 @@ We defined a precise point in our scene, and if our balloon intersects this poin
 ## Next step
 With those two functions, your scene is becoming a lot more dynamic: you can define a specific reaction to your object, and begin to introduce physics notions in your scene.
 
-In our next tutorial, you will discover how to check collisions between your scene and the mouse.
+In our next tutorial, you will discover how to [check collisions between your scene and the mouse](https://github.com/BabylonJS/Babylon.js/wiki/11---Picking-collisions).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/10 - Collisions Intersect/10 - Collisions Intersect.zip)
