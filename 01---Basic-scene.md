@@ -52,7 +52,7 @@ Now we have an empty web page, ready to display 3D! Let magic happen by adding t
 <script src="babylon.js"></script>
 <script src="hand.js"></script>
 ```
-(if you don't already got those files, you can find them here: https://github.com/BabylonJS/Babylon.js)
+(if you don't already got those files, you can find them here: https://github.com/BabylonJS/Babylon.js, and here: http://handjs.codeplex.com/)
 
 Then finally, at the end of our web page(after```</body>```, load the engine and create your scene! A scene is composed by:
 * The Babylon engine
