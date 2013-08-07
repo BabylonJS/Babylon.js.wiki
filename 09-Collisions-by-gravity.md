@@ -58,6 +58,6 @@ Now, your camera is going to fall on y-axis until it collide our ground.
 
 
 ## Next step
-Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh? Because this is exactly the purpose of our next tutorial.
+Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh? Because this is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09 - Collisions Gravity.zip)
