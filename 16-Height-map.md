@@ -71,6 +71,7 @@ Here is one another example that you can achieve in BabylonJS with height maps:
 ![HeightMap5](http://www.babylonjs.com/tutorials/16 - Height map/16-4.png)
 
 * **Tips**
+
 When the user is manipulating the camera, it can be awkward if he can see under the ground, or if he zooms-out outside the skybox. So to avoid that kind of situation, we can constrain the camera movement:
 
 ```javascript
