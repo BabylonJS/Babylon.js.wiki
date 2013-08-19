@@ -42,4 +42,4 @@ At least, remember that this shadow generator can only be used with one light: i
 ## Next step
 You should have a beautiful scene now, but except from your 3D models, your world is pretty flat, and that’s a shame for your scene. So in next tutorial, we are going to transform your flat ground into beautiful mountains.
 
-Download source code [HERE](http://www.babylonjs.com/tutorials/15 - Environment/15 - Environment.zip)
+Download source code [HERE](http://www.babylonjs.com/tutorials/17 - Shadows/17 - Shadows.zip)
