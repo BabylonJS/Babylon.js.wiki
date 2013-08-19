@@ -95,6 +95,6 @@ var camerasBorderFunction = function () {
 
 
 ## Next step
-Now that you are becoming a real professional about Babylon, maybe it’s time to go deeper in the code to manipulate complex shaders, mesh, or texture. You can also participate to this project by going in our Github page: [https://github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js)
+Well done, you scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows). Shadows will give to your scene a beautiful rendering effect, don't forget it !
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/16 - Height map/16 - Height map.zip)
