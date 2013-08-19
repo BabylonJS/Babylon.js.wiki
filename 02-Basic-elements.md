@@ -103,7 +103,7 @@ Parameters are: name, size of the box, the scene to attach the mesh.
 * _Create a sphere_
 
 ```javascript
-var sphere = BABYLON.Mesh.CreateSphere("Sphere", 10.0, 10.0, scene);
+var sphere = BABYLON.Mesh.CreateSphere("Sphere", 10.0, 3.0, scene);
 ```
 
 Parameters are: name, number of segments (highly detailed or not), size, scene to attach the mesh. Beware to adapt the number of segments to the size of your mesh ;)
