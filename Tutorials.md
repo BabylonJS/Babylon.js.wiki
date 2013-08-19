@@ -16,3 +16,4 @@ You will find here tutorials about specific parts of babylon.js.
 1. [Advanced Texturing](https://github.com/BabylonJS/Babylon.js/wiki/14-Advanced-Texturing)
 1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment)
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
+1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
