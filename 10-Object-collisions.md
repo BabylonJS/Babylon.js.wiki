@@ -40,7 +40,7 @@ If you want more information about this second parameter, you can have a look to
 
 * **Intersect point**
 
-The first function you can use is “intersectsPoint()” with a specific point, like this:
+The other function you can use is “intersectsPoint()” with a specific point, like this:
 
 ```javascript
 var pointToIntersect = new BABYLON.Vector3(10, -5, 0);
