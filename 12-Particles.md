@@ -10,7 +10,7 @@ _Final result_
 To perform this magic trick, the first thing to do is to create a new object, which will be our emitter. In our case, a box will be our rendering object, representing our fountain.
 
 ```javascript
-var fountain = BABYLON.Mesh.CreateBox("foutain", 1.0, scene);
+var fountain = BABYLON.Mesh.CreateBox("fountain", 1.0, scene);
 ```
 
 The emitter acts as the source of the particles, and its location in 3D space determines where they are generated and whence they proceed. So pay attention to the location/rotation of this object.
