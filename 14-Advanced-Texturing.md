@@ -31,7 +31,7 @@ Bump mapping is a technique in computer graphics to make a rendered surface look
 
 The bump texture simulates bumps and dents using a map called a normal map.
 
-![normalMap](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
+![normalMap](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/normalMap.jpg)
 
 _A normal map_
 
@@ -43,7 +43,7 @@ bumpMaterial.bumpTexture = new BABYLON.Texture("normalMap.jpg", scene);
 
 That’s it, the bump texture disturbs the normal to produce a result like this, where you should recognize our normal map:
 
-![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
+![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
 
  
 * **Video**
@@ -54,7 +54,7 @@ ecran.material.diffuseTexture = new BABYLON.VideoTexture("video",
 ["Scenes/Flat2009/babylonjs.mp4", "Scenes/Flat2009/babylonjs.webm"], 256, scene, true);
 ```
 
-![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-4.png)
+![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
 
 The _VideoTexture_ object accepts an array of videos (to take in account various codecs) and once a video can be loaded, it uses it as content source.
 The internal video DOM object is accessible via VideoTexture.video property to allow you to control the status of the video (play/pause/stop).
