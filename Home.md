@@ -9,6 +9,6 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 4. [Using multi-materials](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 5. [Creating a convincing world for your game with custom shaders, height maps and skyboxes] (http://blogs.msdn.com/b/eternalcoding/archive/2013/08/06/babylon-js-creating-a-convincing-world-for-your-game-with-custom-shaders-height-maps-and-skyboxes.aspx)
 
-To go further, you can also have a look to tutorials: [Tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
+To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
 The list of exported entites from Blender is described [here.](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
