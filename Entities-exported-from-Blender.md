@@ -59,6 +59,7 @@ The [Blender export plugin](http://blogs.msdn.com/b/eternalcoding/archive/2013/0
  * Check collisions
  * Billboard
  * Receive and cast shadows
+ * Bones (armatures) and bones' animations
  * Animations
   * Position
   * Rotation
