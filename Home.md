@@ -14,3 +14,5 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
 The list of exported entites from Blender is described [here.](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
+
+Finally, you can discover what we plan to add to babylon.js on our [roadmap](https://github.com/BabylonJS/Babylon.js/wiki/Roadmap)
