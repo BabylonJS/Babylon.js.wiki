@@ -7,5 +7,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * Sandbox mode / Drag'n'drop support
  * Continuous update of octrees using webworkers
  * Support for a physic engine
+ * LOD system
+ * Base64 JSON encoding (http://jsperf.com/json-vs-base64)
  * Separation between mesh and transform node (https://github.com/BabylonJS/Babylon.js/issues/46)
  * Support for ContextLost and ContextRestore (https://github.com/BabylonJS/Babylon.js/issues/36)
