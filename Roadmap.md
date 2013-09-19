@@ -4,6 +4,8 @@ Here are the next updates we will *probably* add to babylon.js:
  * Incremental loading
 * vNext:
  * Post-process effects
+ * Sandbox mode / Drag'n'drop support
+ * Continuous update of octrees using webworkers
  * Support for a physic engine
  * Separation between mesh and transform node (https://github.com/BabylonJS/Babylon.js/issues/46)
  * Support for ContextLost and ContextRestore (https://github.com/BabylonJS/Babylon.js/issues/36)
