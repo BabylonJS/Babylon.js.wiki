@@ -61,6 +61,3 @@ The [Blender export plugin](http://blogs.msdn.com/b/eternalcoding/archive/2013/0
  * Receive and cast shadows
  * Bones (armatures) and bones' animations
  * Animations
-  * Position
-  * Rotation
-  * Scaling
