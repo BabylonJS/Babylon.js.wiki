@@ -20,4 +20,4 @@ You will find here tutorials about specific parts of babylon.js.
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
 
 # Other useful informations
-1. https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations
+1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
