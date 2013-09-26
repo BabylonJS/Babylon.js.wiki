@@ -1,5 +1,3 @@
-# Handling rotations and positions
-
 Babylon.js provides many way to locate and rotate your meshs.
 
 The basic way to define the position of a mesh is the following:
