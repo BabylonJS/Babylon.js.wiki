@@ -11,7 +11,7 @@ mesh.rotation = new BABYLON.Vector3(x, y, z); // Euler
 mesh.rotationQuaternion = new BABYLON.Quaternion(x, y, z, w); // Quaternion
 ```
 
-The rotation is apply on the object local space.
+The rotation is apply on the object local space. ```rotationQuaternion``` will be used if both properties are set.
 
 If you want to apply a translation of the local space you have to use the following code:
 ```javascript
