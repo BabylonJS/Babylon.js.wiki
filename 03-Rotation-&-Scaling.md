@@ -44,14 +44,14 @@ And now, with the same ease of coding, you can rotate on all axes, and rescale i
 * Scaling
 ```javascript
 //Scaling of 2x on the x axis
-    Box3.scaling.x = 2;
+    box3.scaling.x = 2;
 ```
 
 Another Babylon’s feature is moving an object, relatively to another by creating a link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will be combined with the child’s transformations.
 ```javascript
 //Positioning the box3 relative to the box1
-    Box3.parent = box1;
-    Box3.position.z = -10;
+    box3.parent = box1;
+    box3.position.z = -10;
 ```
 
 ## Next step
