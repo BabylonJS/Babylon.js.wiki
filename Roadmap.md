@@ -3,6 +3,7 @@ Here are the next updates we will *probably* add to babylon.js:
 * v1.5.0:
  * Incremental loading
 * vNext:
+ * Web service for exporting file formats to .babylon files
  * Post-process effects
  * Sandbox mode / Drag'n'drop support
  * Continuous update of octrees using webworkers
