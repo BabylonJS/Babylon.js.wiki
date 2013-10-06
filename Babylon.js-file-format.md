@@ -70,6 +70,33 @@ A camera is defined by the following JSON:
 }
 
 ##  Lights
+A light is defined by the following JSON:
+
+{
+
+"name": string,
+
+"id": string,
+
+"type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
+
+"position": vector3,
+
+"direction": vector3,
+
+"angle": float (for spot lights),
+
+"exponent": float (for spot lights),
+
+"groundColor": color3 (for hemispheric lights),
+
+"intensity": float,
+
+"diffuse": color3,
+
+"specular": color3
+
+}
 
 ##  Materials
 
