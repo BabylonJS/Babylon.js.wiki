@@ -15,29 +15,29 @@ The global structure of a .babylon file is the following:
 
 {
 
-    "autoClear": boolean,
+    "_autoClear_": boolean,
 
-    "clearColor": color3,
+    "_clearColor_": color3,
 
-    "ambientColor": color3,
+    "_ambientColor_": color3,
 
-    "gravity": vector3,
+    "_gravity_": vector3,
 
-    "cameras": array of Cameras (see below),
+    "_cameras_": array of Cameras (see below),
 
-    "activeCamera": string,
+    "_activeCamera_": string,
 
-    "lights": array of Lights (see below),
+    "_lights_": array of Lights (see below),
 
-    "materials": array of Materials (see below),
+    "_materials_": array of Materials (see below),
 
-    "meshes": array of Meshes (see below),
+    "_meshes_": array of Meshes (see below),
 
-    "multiMaterials": array of MultiMaterials (see below),
+    "_multiMaterials_": array of MultiMaterials (see below),
 
-    "shadowGenerators": array of ShadowGenerators (see below),
+    "_shadowGenerators_": array of ShadowGenerators (see below),
 
-    "skeletons": array of Skeletons (see below)
+    "_skeletons_": array of Skeletons (see below)
 
 }
 
@@ -46,29 +46,29 @@ A camera is defined by the following JSON:
 
 {
 
-    "name": string,
+    "_name_": string,
 
-    "id": string,
+    "_id_": string,
 
-    "position": vector3,
+    "_position_": vector3,
 
-    "target": vector3,
+    "_target_": vector3,
 
-    "fov": float,
+    "_fov_": float,
 
-    "minZ": float,
+    "_minZ_": float,
 
-    "maxZ": float,
+    "_maxZ_": float,
             
-    "speed": float,
+    "_speed_": float,
 
-    "inertia": float,
+    "_inertia_": float,
 
-    "checkCollisions": boolean,
+    "_checkCollisions_": boolean,
 
-    "applyGravity": boolean,
+    "_applyGravity_": boolean,
 
-    "ellipsoid": vector3
+    "_ellipsoid_": vector3
 
 }
 
@@ -77,27 +77,27 @@ A light is defined by the following JSON:
 
 {
 
-    "name": string,
+    "_name_": string,
 
-    "id": string,
+    "_id_": string,
 
-    "type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
+    "_type_": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
 
-    "position": vector3,
+    "_position_": vector3,
 
-    "direction": vector3,
+    "_direction_": vector3,
 
-    "angle": float (for spot lights),
+    "_angle_": float (for spot lights),
 
-    "exponent": float (for spot lights),
+    "_exponent_": float (for spot lights),
 
-    "groundColor": color3 (for hemispheric lights),
+    "_groundColor_": color3 (for hemispheric lights),
 
-    "intensity": float,
+    "_intensity_": float,
 
-    "diffuse": color3,
+    "_diffuse_": color3,
 
-    "specular": color3
+    "_specular_": color3
 
 }
 
@@ -106,37 +106,37 @@ A material is defined by the following JSON:
 
 {
 
-    "name": string,
+    "_name_": string,
 
-    "id": string,
+    "_id_": string,
 
-    "ambient": color3,
+    "_ambient_": color3,
 
-    "diffuse": color3,
+    "_diffuse_": color3,
 
-    "specular": color3,
+    "_specular_": color3,
 
-    "specularPower": float,
+    "_specularPower_": float,
 
-    "emissive": color3,
+    "_emissive_": color3,
 
-    "alpha": float,
+    "_alpha_": float,
 
-    "backFaceCulling": boolean,
+    "_backFaceCulling_": boolean,
 
-    "diffuseTexture": Texture (see below),
+    "_diffuseTexture_": Texture (see below),
 
-    "ambientTexture": Texture (see below),
+    "_ambientTexture_": Texture (see below),
 
-    "opacityTexture": Texture (see below),
+    "_opacityTexture_": Texture (see below),
 
-    "reflectionTexture": Texture (see below),
+    "_reflectionTexture_": Texture (see below),
 
-    "emissiveTexture": Texture (see below),
+    "_emissiveTexture_": Texture (see below),
 
-    "specularTexture": Texture (see below),
+    "_specularTexture_": Texture (see below),
 
-    "bumpTexture": Texture (see below),
+    "_bumpTexture_": Texture (see below),
 
 }
 
