@@ -35,9 +35,39 @@ The global structure of a .babylon file is the following:
 "shadowGenerators": array of ShadowGenerators (see below),
 
 "skeletons": array of Skeletons (see below)
+
 }
 
 ##  Cameras
+A camera is defined by the following JSON:
+
+{
+
+"name": string,
+
+"id": string,
+
+"position": vector3,
+
+"target": vector3,
+
+"fov": float,
+
+"minZ": float,
+
+"maxZ": float,
+            
+"speed": float,
+
+"inertia": float,
+
+"checkCollisions": boolean,
+
+"applyGravity": boolean,
+
+"ellipsoid": vector3
+
+}
 
 ##  Lights
 
