@@ -1,5 +1,7 @@
 **Babylon.js** uses a JSON file format for describing complete scenes.
 
+You can find the complete loader code here: https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.sceneLoader.js
+
 ##  Basic types
 .babylon files uses the following convention for basic types:
 * **Vector3**: An array of 3 floats ([x, y, z]). Example: [1.1, 2.2, 3.3]
@@ -13,29 +15,29 @@ The global structure of a .babylon file is the following:
 
 {
 
-"autoClear": boolean,
+    "autoClear": boolean,
 
-"clearColor": color3,
+    "clearColor": color3,
 
-"ambientColor": color3,
+    "ambientColor": color3,
 
-"gravity": vector3,
+    "gravity": vector3,
 
-"cameras": array of Cameras (see below),
+    "cameras": array of Cameras (see below),
 
-"activeCamera": string,
+    "activeCamera": string,
 
-"lights": array of Lights (see below),
+    "lights": array of Lights (see below),
 
-"materials": array of Materials (see below),
+    "materials": array of Materials (see below),
 
-"meshes": array of Meshes (see below),
+    "meshes": array of Meshes (see below),
 
-"multiMaterials": array of MultiMaterials (see below),
+    "multiMaterials": array of MultiMaterials (see below),
 
-"shadowGenerators": array of ShadowGenerators (see below),
+    "shadowGenerators": array of ShadowGenerators (see below),
 
-"skeletons": array of Skeletons (see below)
+    "skeletons": array of Skeletons (see below)
 
 }
 
@@ -44,29 +46,29 @@ A camera is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"position": vector3,
+    "position": vector3,
 
-"target": vector3,
+    "target": vector3,
 
-"fov": float,
+    "fov": float,
 
-"minZ": float,
+    "minZ": float,
 
-"maxZ": float,
+    "maxZ": float,
             
-"speed": float,
+    "speed": float,
 
-"inertia": float,
+    "inertia": float,
 
-"checkCollisions": boolean,
+    "checkCollisions": boolean,
 
-"applyGravity": boolean,
+    "applyGravity": boolean,
 
-"ellipsoid": vector3
+    "ellipsoid": vector3
 
 }
 
@@ -75,27 +77,27 @@ A light is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
+    "type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
 
-"position": vector3,
+    "position": vector3,
 
-"direction": vector3,
+    "direction": vector3,
 
-"angle": float (for spot lights),
+    "angle": float (for spot lights),
 
-"exponent": float (for spot lights),
+    "exponent": float (for spot lights),
 
-"groundColor": color3 (for hemispheric lights),
+    "groundColor": color3 (for hemispheric lights),
 
-"intensity": float,
+    "intensity": float,
 
-"diffuse": color3,
+    "diffuse": color3,
 
-"specular": color3
+    "specular": color3
 
 }
 
@@ -104,37 +106,37 @@ A material is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"ambient": color3,
+    "ambient": color3,
 
-"diffuse": color3,
+    "diffuse": color3,
 
-"specular": color3,
+    "specular": color3,
 
-"specularPower": float,
+    "specularPower": float,
 
-"emissive": color3,
+    "emissive": color3,
 
-"alpha": float,
+    "alpha": float,
 
-"backFaceCulling": boolean,
+    "backFaceCulling": boolean,
 
-"diffuseTexture": Texture (see below),
+    "diffuseTexture": Texture (see below),
 
-"ambientTexture": Texture (see below),
+    "ambientTexture": Texture (see below),
 
-"opacityTexture": Texture (see below),
+    "opacityTexture": Texture (see below),
 
-"reflectionTexture": Texture (see below),
+    "reflectionTexture": Texture (see below),
 
-"emissiveTexture": Texture (see below),
+    "emissiveTexture": Texture (see below),
 
-"specularTexture": Texture (see below),
+    "specularTexture": Texture (see below),
 
-"bumpTexture": Texture (see below),
+    "bumpTexture": Texture (see below),
 
 }
 
@@ -143,35 +145,35 @@ A texture is defined by the following JSON:
 
 {
 
-"name": string (filename),
+    "name": string (filename),
 
-"level": float (between 0 and 1),
+    "level": float (between 0 and 1),
 
-"hasAlpha": boolean,
+    "hasAlpha": boolean,
 
-"coordinatesMode": int (0 = explicit, 1 spherical, 2 = planar, 3 = cubic, 4 = projection, 5 = skybox),
+    "coordinatesMode": int (0 = explicit, 1 spherical, 2 = planar, 3 = cubic, 4 = projection, 5 = skybox),
 
-"uOffset": float,
+    "uOffset": float,
 
-"vOffset": float,
+    "vOffset": float,
 
-"uScale": float,
+    "uScale": float,
 
-"vScale": float,
+    "vScale": float,
                 
-"uAng": float,
+    "uAng": float,
 
-"vAng": float,
+    "vAng": float,
 
-"wAng": float,
+    "wAng": float,
 
-"wrapU": boolean,
+    "wrapU": boolean,
 
-"wrapV": boolean,
+    "wrapV": boolean,
 
-"coordinatesIndex": int,
+    "coordinatesIndex": int,
 
-"animations": array of Animations (see below, can be omitted)
+    "animations": array of Animations (see below, can be omitted)
 
 }
 
@@ -180,11 +182,11 @@ A multiMaterial is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"materials": array of int (which are the indices of refered materials)
+    "materials": array of int (which are the indices of refered materials)
 
 }
 
@@ -193,49 +195,49 @@ A mesh is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"materialId": string,
+    "materialId": string,
 
-"position": vector3,
+    "position": vector3,
 
-"rotation": vector3 (can be omitted),
+    "rotation": vector3 (can be omitted),
 
-"rotationQuaternion": vector4 (can be omitted),
+    "rotationQuaternion": vector4 (can be omitted),
 
-"scaling": vector3,
+    "scaling": vector3,
 
-"isVisible": boolean,
+    "isVisible": boolean,
 
-"isEnabled": boolean,
+    "isEnabled": boolean,
 
-"checkCollisions": boolean,
+    "checkCollisions": boolean,
 
-"billboardMode": int (0 = None, 1 = X, 2 = Y, 4 = Z, 7 = All),
+    "billboardMode": int (0 = None, 1 = X, 2 = Y, 4 = Z, 7 = All),
 
-"receiveShadows": boolean,
+    "receiveShadows": boolean,
 
-"positions": array of floats (3 per vertex),
+    "positions": array of floats (3 per vertex),
 
-"normals": array of floats (3 per vertex),
+    "normals": array of floats (3 per vertex),
 
-"uvs": array of floats (2 per vertex),
+    "uvs": array of floats (2 per vertex),
 
-"uvs2": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
+    "uvs2": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
 
-"colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
+    "colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
 
-"matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
+    "matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
 
-"matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
+    "matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
 
-"indices": array of ints (3 per face),
+    "indices": array of ints (3 per face),
 
-"subMeshes": array of SubMeshes (see below),
+    "subMeshes": array of SubMeshes (see below),
 
-"animations": array of Animations (see below, can be omitted)
+    "animations": array of Animations (see below, can be omitted)
 }
 
 ## SubMeshes
@@ -243,15 +245,15 @@ A subMesh is defined by the following JSON:
 
 {
 
-"materialIndex": int,
+    "materialIndex": int,
 
-"verticesStart": int,
+    "verticesStart": int,
 
-"verticesCount": int,
+    "verticesCount": int,
 
-"indexStart": int,
+    "indexStart": int,
 
-"indexCount": int
+    "indexCount": int
 
 }
 
@@ -260,25 +262,25 @@ An animation can be defined by the following JSON:
 
 {
 
-"dataType": int (0 = float, 1 = vector3, 2 = quaternion, 3 = matrix),
+    "dataType": int (0 = float, 1 = vector3, 2 = quaternion, 3 = matrix),
 
-"framePerSecond": int,
+    "framePerSecond": int,
 
-"loopBehavior": int (0 = relative, 1 = cycle, 2 = constant),
+    "loopBehavior": int (0 = relative, 1 = cycle, 2 = constant),
 
-"name": string,
+    "name": string,
 
-"property": string,
+    "property": string,
 
-"keys": array of AnimationKeys (see below),
+    "keys": array of AnimationKeys (see below),
 
-"autoAnimate": boolean,
+    "autoAnimate": boolean,
 
-"autoAnimateFrom": int,
+    "autoAnimateFrom": int,
 
-"autoAnimateTo": int,
+    "autoAnimateTo": int,
 
-"autoAnimateLoop": boolean
+    "autoAnimateLoop": boolean
 
 }
 
@@ -287,13 +289,13 @@ A shadowGenerator is defined by the following JSON:
 
 {
 
-"useVarianceShadowMap": boolean,
+    "useVarianceShadowMap": boolean,
 
-"mapSize": int (between 64 and 2048, must be a power of 2),
+    "mapSize": int (between 64 and 2048, must be a power of 2),
 
-"lightId": string,
+    "lightId": string,
 
-"renderList": array of string (which are IDs of meshes)
+    "renderList": array of string (which are IDs of meshes)
 }
 
 
@@ -302,9 +304,9 @@ An animationKey is defined by the following JSON:
 
 {
 
-"frame": int,
+    "frame": int,
 
-"values": array of float (depending of animated value)
+    "values": array of float (depending of animated value)
 
 }
 
@@ -313,11 +315,11 @@ A skeleton is defined by the following JSON:
 
 {
 
-"name": string,
+    "name": string,
 
-"id": string,
+    "id": string,
 
-"bones": array of Bones (see below)
+    "bones": array of Bones (see below)
 
 }
 
@@ -326,18 +328,18 @@ A bone is defined by the following JSON:
 
 {
 
-"parentBoneIndex": int, 
+    "parentBoneIndex": int, 
 
-"name": string,
+    "name": string,
 
-"matrix": matrix,
+    "matrix": matrix,
 
-"animations": array of Animations (must be of matrix type)
+    "animations": array of Animations (must be of matrix type)
 
 }
 
 ##  Example
-Here is an example of .babylon file:
+Here is a simple example of .babylon file:
 ```
 {
     "autoClear": true,
