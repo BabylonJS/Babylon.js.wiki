@@ -13,7 +13,7 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 
 To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
-The list of exported entites from Blender is described [here.](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
+The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
 
 If you are interested by the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format)
 
