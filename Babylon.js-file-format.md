@@ -3,6 +3,7 @@
 ##  Basic types
 .babylon files uses the following convention for basic types:
 * Vector3: An array of 3 floats ([x, y, z]). Example: [1.1, 2.2, 3.3]
+* Vector4: An array of 4 floats ([x, y, z, w]). Example: [1.1, 2.2, 3.3, 4.4]
 * Color3: An array of 3 floats between 0 and 1 ([r, g, b]). Example: [0.2, 0.3, 0.5]
 * Matrix: An array of 16 floats exposed with row first convention
 * Boolean: true or false
@@ -168,16 +169,151 @@ A texture is defined by the following JSON:
 
 "wrapV": boolean,
 
-"coordinatesIndex": int
+"coordinatesIndex": int,
+
+"animations": array of Animations (see below, can be omitted)
 
 }
-##  Meshes 
 
 ## MultiMaterials 
+A multiMaterial is defined by the following JSON:
+
+{
+
+"name": string,
+
+"id": string,
+
+"materials": array of int (which are the indices of refered materials)
+
+}
+
+##  Meshes 
+A mesh is defined by the following JSON:
+
+{
+
+"name": string,
+
+"id": string,
+
+"materialId": string,
+
+"position": vector3,
+
+"rotation": vector3 (can be omitted),
+
+"rotationQuaternion": vector4 (can be omitted),
+
+"scaling": vector3,
+
+"isVisible": boolean,
+
+"isEnabled": boolean,
+
+"checkCollisions": boolean,
+
+"billboardMode": int (0 = None, 1 = X, 2 = Y, 4 = Z, 7 = All),
+
+"receiveShadows": boolean,
+
+"positions": array of floats (3 per vertex),
+
+"normals": array of floats (3 per vertex),
+
+"uvs": array of floats (2 per vertex),
+
+"uvs2": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
+
+"colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
+
+"matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
+
+"matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
+
+"indices": array of ints (3 per face),
+
+"subMeshes": array of SubMeshes (see below),
+
+"animations": array of Animations (see below, can be omitted)
+}
+
+## SubMeshes
+A subMesh is defined by the following JSON:
+
+{
+
+"materialIndex": int,
+
+"verticesStart": int,
+
+"verticesCount": int,
+
+"indexStart": int,
+
+"indexCount": int
+
+}
+
+## Animations
+An animation can be defined by the following JSON:
+
+{
+
+"dataType": int (0 = float, 1 = vector3, 2 = quaternion, 3 = matrix),
+
+"framePerSecond": int,
+
+"loopBehavior": int (0 = relative, 1 = cycle, 2 = constant),
+
+"name": string,
+
+"property": string,
+
+"keys": array of AnimationKeys (see below),
+
+"autoAnimate": boolean,
+
+"autoAnimateFrom": int,
+
+"autoAnimateTo": int,
+
+"autoAnimateLoop": boolean
+
+}
 
 ## ShadowGenerators
+A shadowGenerator is defined by the following JSON:
+
+{
+
+"useVarianceShadowMap": boolean,
+
+"mapSize": int (between 64 and 2048, must be a power of 2),
+
+"lightId": string,
+
+"renderList": array of string (which are IDs of meshes)
+}
+
+
+## AnimationKeys
+An animationKey is defined by the following JSON:
+
+{
+
+"frame": int,
+
+"values": array of float (depending of animated value)
+
+}
 
 ## Skeletons
+A skeleton is defined by the following JSON:
+
+{
+
+}
 
 ##  Example
 Here is an example of .babylon file:
