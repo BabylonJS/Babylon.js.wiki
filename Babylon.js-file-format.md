@@ -313,6 +313,27 @@ A skeleton is defined by the following JSON:
 
 {
 
+"name": string,
+
+"id": string,
+
+"bones": array of Bones (see below)
+
+}
+
+## Bones
+A bone is defined by the following JSON:
+
+{
+
+"parentBoneIndex": int, 
+
+"name": string,
+
+"matrix": matrix,
+
+"animations": array of Animations (must be of matrix type)
+
 }
 
 ##  Example
