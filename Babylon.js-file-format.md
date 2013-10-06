@@ -21,7 +21,7 @@ The global structure of a .babylon file is the following:
 
     "ambientColor": color3,
 
-    "gravity": vector3,
+    "gravity": vector3 (usually [0,-9,0]),
 
     "cameras": array of Cameras (see below),
 
@@ -54,7 +54,7 @@ A camera is defined by the following JSON:
 
     "target": vector3,
 
-    "fov": float,
+    "fov": float (in radians),
 
     "minZ": float,
 
@@ -62,7 +62,7 @@ A camera is defined by the following JSON:
             
     "speed": float,
 
-    "inertia": float,
+    "inertia": float (between 0 and 1),
 
     "checkCollisions": boolean,
 
