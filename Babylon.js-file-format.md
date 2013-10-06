@@ -284,6 +284,17 @@ An animation can be defined by the following JSON:
 
 }
 
+## AnimationKeys
+An animationKey is defined by the following JSON:
+
+{
+
+    "frame": int,
+
+    "values": array of float (depending of animated value)
+
+}
+
 ## ShadowGenerators
 A shadowGenerator is defined by the following JSON:
 
@@ -296,18 +307,6 @@ A shadowGenerator is defined by the following JSON:
     "lightId": string,
 
     "renderList": array of string (which are IDs of meshes)
-}
-
-
-## AnimationKeys
-An animationKey is defined by the following JSON:
-
-{
-
-    "frame": int,
-
-    "values": array of float (depending of animated value)
-
 }
 
 ## Skeletons
