@@ -99,7 +99,78 @@ A light is defined by the following JSON:
 }
 
 ##  Materials
+A material is defined by the following JSON:
 
+{
+
+"name": string,
+
+"id": string,
+
+"ambient": color3,
+
+"diffuse": color3,
+
+"specular": color3,
+
+"specularPower": float,
+
+"emissive": color3,
+
+"alpha": float,
+
+"backFaceCulling": boolean,
+
+"diffuseTexture": Texture (see below),
+
+"ambientTexture": Texture (see below),
+
+"opacityTexture": Texture (see below),
+
+"reflectionTexture": Texture (see below),
+
+"emissiveTexture": Texture (see below),
+
+"specularTexture": Texture (see below),
+
+"bumpTexture": Texture (see below),
+
+}
+
+##  Textures
+A texture is defined by the following JSON:
+
+{
+
+"name": string (filename),
+
+"level": float (between 0 and 1),
+
+"hasAlpha": boolean,
+
+"coordinatesMode": int (0 = explicit, 1 spherical, 2 = planar, 3 = cubic, 4 = projection, 5 = skybox),
+
+"uOffset": float,
+
+"vOffset": float,
+
+"uScale": float,
+
+"vScale": float,
+                
+"uAng": float,
+
+"vAng": float,
+
+"wAng": float,
+
+"wrapU": boolean,
+
+"wrapV": boolean,
+
+"coordinatesIndex": int
+
+}
 ##  Meshes 
 
 ## MultiMaterials 
