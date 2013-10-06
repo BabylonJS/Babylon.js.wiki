@@ -1,4 +1,4 @@
-**Babylon.js** uses a JSON file format for describing complete scenes.
+**Babylon.js** uses a JSON file format for describing scenes.
 
 You can find the complete loader code here: https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.sceneLoader.js
 
