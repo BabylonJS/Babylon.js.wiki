@@ -15,4 +15,6 @@ To go further, you can also have a look to [tutorials](https://github.com/Babylo
 
 The list of exported entites from Blender is described [here.](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
 
+If you are interested by the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format)
+
 Finally, you can discover what we plan to add to babylon.js on our [roadmap](https://github.com/BabylonJS/Babylon.js/wiki/Roadmap)
