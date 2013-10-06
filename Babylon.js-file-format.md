@@ -2,11 +2,11 @@
 
 ##  Basic types
 .babylon files uses the following convention for basic types:
-* Vector3: An array of 3 floats ([x, y, z]). Example: [1.1, 2.2, 3.3]
-* Vector4: An array of 4 floats ([x, y, z, w]). Example: [1.1, 2.2, 3.3, 4.4]
-* Color3: An array of 3 floats between 0 and 1 ([r, g, b]). Example: [0.2, 0.3, 0.5]
-* Matrix: An array of 16 floats exposed with row first convention
-* Boolean: true or false
+* **Vector3**: An array of 3 floats ([x, y, z]). Example: [1.1, 2.2, 3.3]
+* **Vector4**: An array of 4 floats ([x, y, z, w]). Example: [1.1, 2.2, 3.3, 4.4]
+* **Color3**: An array of 3 floats between 0 and 1 ([r, g, b]). Example: [0.2, 0.3, 0.5]
+* **Matrix**: An array of 16 floats exposed with row first convention
+* **Boolean**: true or false
 
 ##  Global structure
 The global structure of a .babylon file is the following:
