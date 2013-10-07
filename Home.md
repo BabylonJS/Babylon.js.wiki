@@ -10,6 +10,7 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 5. [Creating a convincing world for your game with custom shaders, height maps and skyboxes] (http://blogs.msdn.com/b/eternalcoding/archive/2013/08/06/babylon-js-creating-a-convincing-world-for-your-game-with-custom-shaders-height-maps-and-skyboxes.aspx)
 6. [Entities exported from Blender](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
 7. [Caching the resources in IndexedDB](https://github.com/BabylonJS/Babylon.js/wiki/Caching-the-resources-in-IndexedDB)
+8. [Creating a small 3D game with babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/10/07/understanding-deviceorientation-events-by-creating-a-small-3d-game-with-babylon-js.aspx)
 
 To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
