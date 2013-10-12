@@ -119,10 +119,10 @@ Parameters are: name, size, and scene to attach the mesh.
 * _Create a cylinder_
 
 ```javascript
-var cylinder = BABYLON.Mesh.CreateCylinder("cylinder", 3, 3, 6, scene, false);
+var cylinder = BABYLON.Mesh.CreateCylinder("cylinder", 2, 3, 3, 6, scene, false);
 ```
 
-Parameters are: name, height, diameter, tessellation (highly detailed or not), scene, updatable.
+Parameters are: name, height, diameterTop, diameterBottom, tessellation (highly detailed or not), scene, updatable.
 
 * _Create a torus_
 
