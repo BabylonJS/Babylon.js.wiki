@@ -34,3 +34,30 @@ BABYLON.SceneLoader.ImportMesh("him", "Scenes/Dude/", "Dude.babylon", scene, fun
 ```
 
 A complete running example can be found [here](http://www.babylonjs.com/index.html?BONES)
+
+### Cloning bones
+Bones and skeletons can be cloned (This is the case of the rabbits in the previous link).
+
+Here is a sample of how to load and clone a mesh and its skeleton:
+
+```Javascript
+BABYLON.SceneLoader.ImportMesh("Rabbit", "Scenes/Rabbit/", "Rabbit.babylon", scene, function (newMeshes, particleSystems, skeletons) {
+        var rabbit = newMeshes[1];
+        
+        rabbit.scaling = new BABYLON.Vector3(0.4, 0.4, 0.4);
+        shadowGenerator.getShadowMap().renderList.push(rabbit);
+
+        var rabbit2 = rabbit.clone("rabbit2");
+        var rabbit3 = rabbit.clone("rabbit2");
+
+        rabbit2.position = new BABYLON.Vector3(-50, 0, -20);
+        rabbit2.skeleton = rabbit.skeleton.clone("clonedSkeleton");
+
+        rabbit3.position = new BABYLON.Vector3(50, 0, -20);
+        rabbit3.skeleton = rabbit.skeleton.clone("clonedSkeleton2");
+
+        scene.beginAnimation(skeletons[0], 0, 100, true, 0.8);
+        scene.beginAnimation(rabbit2.skeleton, 73, 100, true, 0.8);
+        scene.beginAnimation(rabbit3.skeleton, 0, 72, true, 0.8);       
+    });
+```
