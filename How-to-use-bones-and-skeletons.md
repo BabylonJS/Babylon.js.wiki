@@ -1,4 +1,3 @@
-## How to use bones and skeletons
 Babylon.js supports bones animations for your meshes.
 
 ![Bones](http://www.babylonjs.com/Screenshots/bones.jpg)
@@ -34,3 +33,4 @@ BABYLON.SceneLoader.ImportMesh("him", "Scenes/Dude/", "Dude.babylon", scene, fun
 });
 ```
 
+A complete running example can be found [here](http://www.babylonjs.com/index.html?BONES)
