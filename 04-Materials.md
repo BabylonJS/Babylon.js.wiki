@@ -78,6 +78,9 @@ In this example, a texture have some alpha, and back-face culling need to be tur
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-2.png)
 
+```javascript
+materialSphere1.backFaceCulling = false;
+```
 
 * **WireFrame**
 
