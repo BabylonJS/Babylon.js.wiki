@@ -11,7 +11,7 @@ BABYLON.Skeleton = function (name, id, scene)
 BABYLON.Bone = function (name, skeleton, parentBone, matrix)
 ```
 
-To add a new bone to a skeleton just create a new bone and add it to ```skeleton.bones``` array.
+Inside a skeleton, bones can be found into the ```skeleton.bones``` array.
 
 A bone can contains [animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation) to animate its ```matrix``` property.
 
