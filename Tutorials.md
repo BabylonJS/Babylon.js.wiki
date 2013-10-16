@@ -21,3 +21,4 @@ You will find here tutorials about specific parts of babylon.js.
 
 # Other useful informations
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
+2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
