@@ -2,7 +2,7 @@ Here are the next updates we will *probably* add to babylon.js:
 
 * v1.5.3:
  * Web service for exporting file formats to .babylon files
- * Support for hierarchy between cameras,lights and meshes
+ * Support for hierarchy between cameras, lights and meshes
 * vNext:
  * Post-process effects
  * Sandbox mode / Drag'n'drop support
