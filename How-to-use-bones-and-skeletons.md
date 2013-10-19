@@ -18,11 +18,11 @@ A bone can contains [animations](https://github.com/BabylonJS/Babylon.js/wiki/07
 ### Preparing mesh
 A skeleton can be applied to a mesh through the ```mesh.skeleton``` property.
 
-You must note that babylon.js supports up to 4 bones influences per vertex.
+You must note that babylon.js supports up to **4 bones influences per vertex**.
 
-But the mesh must also have new vertices data:
-* Matrices weights: 4 floats to weight bones matrices
-* Matrices indices: 4 floats to index bones matrices
+The mesh must also have additional vertices data:
+* _Matrices weights_: 4 floats to weight bones matrices
+* _Matrices indices_: 4 floats to index bones matrices
 
 The final matrix applied to each vertex is computed as follow: 
 ```
