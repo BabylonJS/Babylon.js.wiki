@@ -15,7 +15,21 @@ Inside a skeleton, bones can be found into the ```skeleton.bones``` array.
 
 A bone can contains [animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation) to animate its ```matrix``` property.
 
+### Preparing mesh
 A skeleton can be applied to a mesh through the ```mesh.skeleton``` property.
+
+You must note that babylon.js supports up to 4 bones influences per vertex.
+
+But the mesh must also have new vertices data:
+* Matrices weights: 4 floats to weight bones matrices
+* Matrices indices: 4 floats to index bones matrices
+
+The final matrix applied to each vertex is computed as follow: 
+```
+finalMatrix = worldMatrix * (bonesMatrices[index0] * weight0 + bonesMatrices[index1] * weight1 + bonesMatrices[index2] * weight2 + bonesMatrices[index3] * weight3)
+```
+
+On low-end hardwares, the maximum bones influences per vertex is reduced to 3.
 
 ### Loading bones
 Skeletons and bones can be loaded from .babylon files (FBX and Blender exporter support bones generation).
