@@ -29,7 +29,7 @@ The final matrix applied to each vertex is computed as follow:
 finalMatrix = worldMatrix * (bonesMatrices[index0] * weight0 + bonesMatrices[index1] * weight1 + bonesMatrices[index2] * weight2 + bonesMatrices[index3] * weight3)
 ```
 
-On low-end hardwares, the maximum bones influences per vertex is reduced to 3.
+On low-end hardware, the maximum bones influences per vertex is reduced to 3.
 
 ### Loading bones
 Skeletons and bones can be loaded from .babylon files (FBX and Blender exporter support bones generation).
