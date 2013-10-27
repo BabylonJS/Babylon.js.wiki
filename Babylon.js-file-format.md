@@ -72,7 +72,15 @@ A camera is defined by the following JSON:
 
     "ellipsoid": vector3,
 
-    "animations": array of Animations (see below, can be omitted)
+    "animations": array of Animations (see below, can be omitted),
+
+    "autoAnimate": boolean,
+
+    "autoAnimateFrom": int,
+
+    "autoAnimateTo": int,
+
+    "autoAnimateLoop": boolean
 
 }
 
@@ -243,7 +251,15 @@ A mesh is defined by the following JSON:
 
     "subMeshes": array of SubMeshes (see below),
 
-    "animations": array of Animations (see below, can be omitted)
+    "animations": array of Animations (see below, can be omitted),
+
+    "autoAnimate": boolean,
+
+    "autoAnimateFrom": int,
+
+    "autoAnimateTo": int,
+
+    "autoAnimateLoop": boolean
 }
 
 ## SubMeshes
