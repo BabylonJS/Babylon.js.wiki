@@ -52,6 +52,8 @@ A camera is defined by the following JSON:
 
     "parentId": string,
 
+    "lockedTargetId": string,
+
     "position": vector3,
 
     "target": vector3,
