@@ -6,6 +6,8 @@ Here are the next updates we will *probably* add to babylon.js:
 * vNext:
  * Lens flares
  * Post-process effects
+ * Multi-views
+ * Paths
  * Sandbox mode / Drag'n'drop support
  * Continuous update of octrees using webworkers
  * Support for a physic engine
