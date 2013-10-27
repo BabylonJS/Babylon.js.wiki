@@ -50,6 +50,8 @@ A camera is defined by the following JSON:
 
     "id": string,
 
+    "parentId": string,
+
     "position": vector3,
 
     "target": vector3,
@@ -68,7 +70,9 @@ A camera is defined by the following JSON:
 
     "applyGravity": boolean,
 
-    "ellipsoid": vector3
+    "ellipsoid": vector3,
+
+    "animations": array of Animations (see below, can be omitted)
 
 }
 
@@ -198,6 +202,8 @@ A mesh is defined by the following JSON:
     "name": string,
 
     "id": string,
+
+    "parentId": string,
 
     "materialId": string,
 
