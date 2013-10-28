@@ -4,11 +4,12 @@ Here are the next updates we will *probably* add to babylon.js:
  * Web service for exporting file formats to .babylon files
  * Lens flares
  * Post-process effects
- * Paths
+ * Position paths
 * vNext:
  * Multi-views
  * Sandbox mode / Drag'n'drop support
  * Continuous update of octrees using webworkers
+ * Collisions on webworkers
  * Support for a physic engine
  * LOD system
  * Binary file format
