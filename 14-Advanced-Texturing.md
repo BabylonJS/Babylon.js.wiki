@@ -71,6 +71,9 @@ Using a dedicated texture, multi materials can be assigned to one single mesh. I
 To talk about multi materials, you have a strong blog post on David Catuhe’s blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 
+You can also have a look to this article to know more about textures:
+[http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
+
 ## Next step
 Now your scene looks like a professional one. But we can go deeper, by learning how you can replace the default background by a wonderful sky, in the next tutorial about [environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment).
 
