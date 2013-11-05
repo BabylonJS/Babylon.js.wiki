@@ -22,4 +22,4 @@ You will find here tutorials about specific parts of babylon.js.
 # Advanced features
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
 2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
-3. https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses
+3. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
