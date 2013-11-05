@@ -1,0 +1,156 @@
+Postprocesses allow you to create 2D effects on top of your scene.
+A postprocess is linked to a camera and can be part of a chain of postprocesses where each postprocess use the result of the previous one as input for its own processing.
+
+# Base postprocess
+Every postprocess is based upon ```BABYLON.PostProcess``` which constructor is:
+```
+BABYLON.PostProcess = function (name, fragmentUrl, parameters, samplers, ratio, camera, samplingMode)
+```
+
+We will get back to _fragmentUrl_, _parameters _and _samplers _parameters.
+
+The ratio is used to define the size of the postprocess (0.5 means that your postprocess will have a width = canvas.width * 0.5 and a height = canvas.height * 0.5).
+
+The camera is the camera where you want to attach your postprocess.
+
+The samplingMode can be one of the following:
+* BABYLON.Texture.NEAREST_SAMPLINGMODE
+* BABYLON.Texture.BILINEAR_SAMPLINGMODE
+* BABYLON.Texture.TRILINEAR_SAMPLINGMODE
+
+# Builtin postprocesses
+Babylon.js comes with a set of ready to use postprocesses.
+* Pass: Do nothing. Used to copy the framebuffer into a postprocess for further use
+```
+var postProcess = new BABYLON.PassPostProcess("Scene copy", 1.0, camera);
+```
+
+* Black and white: apply a black and white effect:
+```
+var postProcess = new BABYLON.BlackAndWhitePostProcess("bandw", 1.0, scene.activeCamera);
+```
+
+* Blur: apply a directional blur:
+```
+var postProcess = new BABYLON.BlurPostProcess("Horizontal blur", new BABYLON.Vector2(1.0, 0), blurWidth, 0.25, camera);
+```
+
+* Convolution: apply a kernel matrix to every pixel:
+```
+var sepiaKernelMatrix = BABYLON.Matrix.FromValues(
+                    0.393, 0.349, 0.272, 0,
+                    0.769, 0.686, 0.534, 0,
+                    0.189, 0.168, 0.131, 0,
+                    0, 0, 0, 0
+                );
+var postProcess = new BABYLON.ConvolutionPostProcess("Sepia", sepiaKernelMatrix, 1.0, camera);
+```
+
+* FXAA: apply a full screen antialiasing filter:
+```
+var postProcess = new BABYLON.FxaaPostProcess("fxaa", 1.0, camera);
+```
+
+* Refraction: apply a refraction texture:
+```
+var postProcess = new BABYLON.RefractionPostProcess("Refraction", "refMap.jpg", new BABYLON.Color3(1.0, 1.0, 1.0), 0.5, 0.5, 1.0, camera);
+```
+The constructor of this postprocess is the following:
+```
+BABYLON.RefractionPostProcess = function (name, refractionTextureUrl, color, depth, colorLevel, ratio, camera, samplingMode)
+```
+_refractionTextureUrl_ is the URL of the refraction map. The luminance of every pixel is used to define the refraction level (white = min, black = max)
+_color_ is the base color of the refraction (used to taint the rendering)
+_depth_ is the simulated refraction depth
+_colorLevel_ is the coefficient of the base color (0 to remove base color tainting)
+
+# Custom postprocesses
+You can also develop your own postprocess using ```BABYLON.PostProcess``` object.
+
+To do so you need to create a .fragment.fx file where you will code the GLSL shader used for every pixel of the screen:
+
+```GLSL
+#ifdef GL_ES
+precision mediump float;
+#endif
+
+// Samplers
+varying vec2 vUV;
+uniform sampler2D textureSampler;
+
+// Parameters
+uniform vec2 screenSize;
+uniform float highlightThreshold;
+
+float highlights(vec3 color)
+{
+	return smoothstep(highlightThreshold, 1.0, dot(color, vec3(0.3, 0.59, 0.11)));
+}
+
+void main(void) 
+{
+	vec2 texelSize = vec2(1.0 / screenSize.x, 1.0 / screenSize.y);
+	vec4 baseColor = texture2D(textureSampler, vUV + vec2(-1.0, -1.0) * texelSize) * 0.25;
+	baseColor += texture2D(textureSampler, vUV + vec2(1.0, -1.0) * texelSize) * 0.25;
+	baseColor += texture2D(textureSampler, vUV + vec2(1.0, 1.0) * texelSize) * 0.25;
+	baseColor += texture2D(textureSampler, vUV + vec2(-1.0, 1.0) * texelSize) * 0.25;
+	
+	baseColor.a = highlights(baseColor.rgb);
+
+	gl_FragColor = baseColor;
+}
+```
+Your shader must define the following values:
+* Precision must be set to mediump
+* A varying vUV must be used to read texture coordinates
+* The first sampler must be named textureSampler
+
+Once you created your sampler, you can create a postprocess:
+```
+var postProcess = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postprocesses/downsample", ["screenSize", "highlightThreshold"], null, 0.25, camera, BABYLON.Texture.BILINEAR_SAMPLINGMODE);
+```
+
+You have to specify:
+* A name
+* The URL of the shader coder
+* A list of your uniforms parameters
+* A list of additionnal samplers
+* The ratio
+* The parent camera
+* The sampling mode
+
+You can set up things before the postprocess is applied by specifying a onApply function:
+```
+postProcess.onApply = function (effect) {
+    effect.setFloat2("screenSize", postProcess1.width, postProcess1.height);
+    effect.setFloat("highlightThreshold", 0.90);
+};
+```
+
+Please note that you can also used the output of a previous postprocess as source for one of your own sampler:
+```
+effect.setTextureFromPostProcess("sceneSampler", postProcess0);
+```
+
+# Chaining postprocesses
+You can chain postprocesses on a specific camera. They are processed using the creation order. For instance here is the code used to simulate a bloom effect:
+```
+var blurWidth = 1.0;
+
+var postProcess0 = new BABYLON.PassPostProcess("Scene copy", 1.0, camera);
+var postProcess1 = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postprocesses/downsample", ["screenSize", "highlightThreshold"], null, 0.25, camera, BABYLON.Texture.BILINEAR_SAMPLINGMODE);
+postProcess1.onApply = function (effect) {
+    effect.setFloat2("screenSize", postProcess1.width, postProcess1.height);
+    effect.setFloat("highlightThreshold", 0.90);
+};
+var postProcess2 = new BABYLON.BlurPostProcess("Horizontal blur", new BABYLON.Vector2(1.0, 0), blurWidth, 0.25, camera);
+var postProcess3 = new BABYLON.BlurPostProcess("Vertical blur", new BABYLON.Vector2(0, 1.0), blurWidth, 0.25, camera);
+var postProcess4 = new BABYLON.PostProcess("Final compose", "./Scenes/Customs/postprocesses/compose", ["sceneIntensity", "glowIntensity", "highlightIntensity"], ["sceneSampler"], 1, camera);
+postProcess4.onApply = function (effect) {
+    effect.setTextureFromPostProcess("sceneSampler", postProcess0);
+    effect.setFloat("sceneIntensity", 0.5);
+    effect.setFloat("glowIntensity", 0.4);
+    effect.setFloat("highlightIntensity", 1.0);
+};
+```
+
