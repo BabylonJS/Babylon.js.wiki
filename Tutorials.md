@@ -19,6 +19,7 @@ You will find here tutorials about specific parts of babylon.js.
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
 
-# Other useful informations
+# Advanced features
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
 2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
+3. https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses
