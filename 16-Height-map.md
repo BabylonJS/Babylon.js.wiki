@@ -15,8 +15,8 @@ Those mountains are very easy to generate with BabylonJS, with only one function
 var groundMaterial = new BABYLON.StandardMaterial("ground", scene);
 groundMaterial.diffuseTexture = new BABYLON.Texture("Earth__land.jpg", scene);
 
-var ground = BABYLON.Mesh.CreatePlane("skyBox", 200.0, scene);
-ground.material = groundMaterial;
+var groundPlane = BABYLON.Mesh.CreatePlane("groundPlane", 200.0, scene);
+groundPlane.material = groundMaterial;
 ```
 
 ![HeightMap2](http://www.babylonjs.com/tutorials/16 - Height map/16-1.png)
