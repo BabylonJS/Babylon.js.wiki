@@ -23,3 +23,4 @@ You will find here tutorials about specific parts of babylon.js.
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
 2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
 3. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
+4. [How to merge meshes](https://github.com/BabylonJS/Babylon.js/wiki/How-to-merge-meshes)
