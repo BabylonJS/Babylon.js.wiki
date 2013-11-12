@@ -14,7 +14,7 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
     var savedNormal = [];
     var newMesh = new BABYLON.Mesh(meshName, scene);
     var UVKind = true;
-    var UV2kind = true;
+    var UV2Kind = true;
     var ColorKind = true;
     var MatricesIndicesKind = true;
     var MatricesWeightsKind = true;
@@ -23,7 +23,7 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
         if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.UVKind]))
             UVKind = false;
         if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.UV2Kind]))
-            UV2kind = false;
+            UV2Kind = false;
         if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.ColorKind]))
             ColorKind = false;
         if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.MatricesIndicesKind]))
