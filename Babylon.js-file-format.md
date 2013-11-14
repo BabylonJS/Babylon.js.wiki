@@ -225,6 +225,8 @@ A mesh is defined by the following JSON:
 
     "scaling": vector3,
 
+    "infiniteDistance": boolean,
+
     "isVisible": boolean,
 
     "isEnabled": boolean,
