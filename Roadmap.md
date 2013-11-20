@@ -4,6 +4,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * Lens flares
  * Multi-views
 * vNext:
+ * Sprites collisions
  * Position paths
  * Flat shading
  * Sandbox mode / Drag'n'drop support
