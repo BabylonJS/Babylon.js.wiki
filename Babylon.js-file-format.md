@@ -37,7 +37,11 @@ The global structure of a .babylon file is the following:
 
     "shadowGenerators": array of ShadowGenerators (see below),
 
-    "skeletons": array of Skeletons (see below)
+    "skeletons": array of Skeletons (see below),
+
+    "particleSystems": array of ParticleSystems (see below),
+
+    "lensFlareSystems": array of LensFlareSystems (see below)
 
 }
 
@@ -360,6 +364,65 @@ A bone is defined by the following JSON:
     "matrix": matrix,
 
     "animations": array of Animations (must be of matrix type)
+
+}
+
+## Particle system
+A bone is defined by the following JSON:
+
+{
+
+     "emitterId": string,
+
+     "gravity": vector3,
+
+     "direction1": vector3,
+
+     "direction2": vector3,
+
+     "minEmitBox": vector3,
+
+     "maxEmitBox": vector3,
+
+     "color1": color3,
+
+     "color2": color3,
+
+     "colorDead": color3,
+
+     "deadAlpha": float,
+
+     "emitRate": float,
+
+     "updateSpeed": float,
+
+     "targetStopFrame": int,
+
+     "minEmitPower": int,
+
+     "maxEmitPower": float,
+
+     "minLifeTime": float,
+
+     "maxLifeTime": float,
+
+     "minSize": float,
+
+     "maxSize": float,
+
+     "minAngularSpeed": float,
+
+     "maxAngularSpeed": float,
+
+     "textureName": string,
+
+     "blendMode": int,
+
+     "capacity": int,
+
+     "textureMask": color4,
+
+     "linkToEmitter": bool
 
 }
 
