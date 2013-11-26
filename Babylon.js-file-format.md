@@ -438,6 +438,22 @@ A lens flare system is defined by the following JSON:
      "flares": array of LensFlares (see below)
 
 }
+
+## LensFlares
+A lens flare is defined by the following JSON:
+
+{
+
+     "position": float,
+
+     "size": float,
+
+     "color": color3,
+
+     "textureName": string
+
+}
+
 ##  Example
 Here is a simple example of .babylon file:
 ```
