@@ -367,8 +367,8 @@ A bone is defined by the following JSON:
 
 }
 
-## Particle system
-A bone is defined by the following JSON:
+## ParticleSystems
+A particle system is defined by the following JSON:
 
 {
 
@@ -426,6 +426,18 @@ A bone is defined by the following JSON:
 
 }
 
+## LensFlareSystems
+A lens flare system is defined by the following JSON:
+
+{
+
+     "emitterId": string,
+
+     "borderLimit": int,
+
+     "flares": array of LensFlares (see below)
+
+}
 ##  Example
 Here is a simple example of .babylon file:
 ```
