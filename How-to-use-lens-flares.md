@@ -25,3 +25,9 @@ To create a flare, you must specify the following parameters:
 * Position (a floating value between -1 and 1). A value of 0 is located on the emitter. A value greater than 0 is beyond the emitter and a value lesser than 0 is behind the emitter
 * Color
 * Texture
+
+Babylon.js can also detect occlusions for you. A mesh can occlude the lens flares if the following conditions are met:
+* has a material
+* isVisible === true
+* isEnabled() === true
+* checkCollisions === true
