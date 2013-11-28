@@ -8,7 +8,7 @@ To do so, you have to first create a LensFlareSystem:
 var lensFlareSystem = new BABYLON.LensFlareSystem("lensFlareSystem", light0, scene);
 ```
 
-The second parameter defined the source (the emitter) of the lens flares (it can be a camera, a light or a mesh).
+The second parameter defines the source (the emitter) of the lens flares (it can be a camera, a light or a mesh).
 
 Then, you can add flares to your system with the following code:
 ```javascript
