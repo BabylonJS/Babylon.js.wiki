@@ -25,3 +25,4 @@ You will find here tutorials about specific parts of babylon.js.
 3. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
 4. [How to merge meshes](https://github.com/BabylonJS/Babylon.js/wiki/How-to-merge-meshes)
 5. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
+6. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
