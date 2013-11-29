@@ -65,4 +65,4 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/LensFlare/babylon.lensFlare.js"></script>
 <script src="Babylon/LensFlare/babylon.lensFlareSystem.js"></script>
 ```
-2. Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/JSKompactor.exe) with the following command (batch)[https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/jscompaktor.bat]
+2. Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/JSKompactor.exe) with the following command [batch](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/jscompaktor.bat)
