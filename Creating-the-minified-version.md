@@ -6,6 +6,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Tools/babylon.math.js"></script>
 <script src="Babylon/Tools/babylon.database.js"></script>
 <script src="Babylon/Tools/babylon.tools.js"></script>
+<script src="Babylon/Collisions/babylon.pickingInfo.js"></script>
 <script src="Babylon/babylon.engine.js"></script>
 <script src="Babylon/babylon.node.js"></script>
 <script src="Babylon/Culling/babylon.boundingSphere.js"></script>
