@@ -1,13 +1,12 @@
 Here are the next updates we will *probably* add to babylon.js:
 
-* v1.7.0:
- * Lens flares
- * Multi-views
+* v1.8.0:
+ * Blend material
+ * Position paths
+ * Sandbox mode / Drag'n'drop support
 * vNext:
  * Sprites collisions
- * Position paths
  * Flat shading
- * Sandbox mode / Drag'n'drop support
  * Continuous update of octrees using webworkers
  * Collisions on webworkers
  * Support for a physic engine
