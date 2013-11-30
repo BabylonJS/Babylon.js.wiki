@@ -1,7 +1,6 @@
 Here are the next updates we will *probably* add to babylon.js:
 
 * v1.8.0:
- * Blend material
  * Position paths
  * Sandbox mode / Drag'n'drop support
 * vNext:
