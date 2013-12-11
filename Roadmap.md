@@ -1,9 +1,9 @@
 Here are the next updates we will *probably* add to babylon.js:
 
 * v1.8.0:
- * Position paths
  * Sandbox mode / Drag'n'drop support
 * vNext:
+ * Position paths
  * Sprites collisions
  * Flat shading
  * Continuous update of octrees using webworkers
