@@ -45,7 +45,7 @@ Only directional ligths can cast shadows:
 var light = new BABYLON.DirectionalLight("dir01", new BABYLON.Vector3(-1, -2, -1), scene);
 ```
 
-You must also define a position for your light (because Bablon.js must define a point of view to create the shadow map):
+You must also define a position for your light (because Babylon.js must define a point of view to create the shadow map):
 
 ```
 light.position = new BABYLON.Vector3(20, 40, 20);
