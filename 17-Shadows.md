@@ -38,6 +38,20 @@ It is _True_ by default, because it is useful to decrease the aliasing of the sh
 
 At least, remember that this shadow generator can only be used with one light: if you want to generate more than one shadow, then you have to create more than one shadow generator.
 
+## About the light
+Only directional ligths can cast shadows:
+
+```
+var light = new BABYLON.DirectionalLight("dir01", new BABYLON.Vector3(-1, -2, -1), scene);
+```
+
+You must also define a position for your light (because Bablon.js must define a point of view to create the shadow map):
+
+```
+light.position = new BABYLON.Vector3(20, 40, 20);
+```
+
+Please note that you should have to move the position to define the area where the shadows are seen.
 
 ## Next step
 Now that you are becoming a real professional about Babylon, maybe it’s time to go deeper in the code to manipulate complex shaders, mesh, or texture. You can also participate to this project by going in our Github page: [https://github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js)
