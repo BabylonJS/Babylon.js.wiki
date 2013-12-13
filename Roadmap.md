@@ -3,6 +3,7 @@ Here are the next updates we will *probably* add to babylon.js:
 * v1.8.0:
  * Sandbox mode / Drag'n'drop support
 * vNext:
+ * Support for transform nodes in Blender
  * Position paths
  * Sprites collisions
  * Flat shading
