@@ -75,3 +75,31 @@ BABYLON.SceneLoader.ImportMesh("Rabbit", "Scenes/Rabbit/", "Rabbit.babylon", sce
         scene.beginAnimation(rabbit3.skeleton, 0, 72, true, 0.8);       
     });
 ```
+### Cloning Complex Models 
+More complex models, such as the Dude, contain submeshes. When cloning you must iterate and clone the submeshes as well. Here is an example of how to clone a more complex model:
+
+```Javascript
+BABYLON.SceneLoader.ImportMesh("him", "Dude/", "dude.babylon", scene, function (newMeshes, particleSystems, skeletons) {
+
+    newMeshes[0].position = new BABYLON.Vector3(0, 0, 5);  // The original dude
+    scene.beginAnimation(skeletons[0], 0, 120, 1.0, true);
+
+    dudes = [];
+
+    for (i = 0; i < 10; i++) { // 10 clones
+        var xrand = Math.floor(Math.random() * 501) - 250;
+        var zrand = Math.floor(Math.random() * 501) - 250;
+
+        var c = [];
+
+        for (j = 1; j < newMeshes.length; j++) {
+            c[j] = newMeshes[j].clone("c" + j);
+            c[j].position = new BABYLON.Vector3(xrand, 0, zrand);
+            c[j].skeleton = newMeshes[j].skeleton.clone();
+            scene.beginAnimation(c[j].skeleton, 0, 120, 1.0, true);
+        }
+        dudes[i] = c;
+    }
+}
+```
+
