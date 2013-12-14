@@ -20,36 +20,36 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
     var MatricesWeightsKind = true;
 
     for (i = 0; i != arrayObj.length ; i++) {
-        if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.UVKind]))
+        if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.UVKind]))
             UVKind = false;
-        if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.UV2Kind]))
+        if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.UV2Kind]))
             UV2Kind = false;
-        if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.ColorKind]))
+        if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.ColorKind]))
             ColorKind = false;
-        if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.MatricesIndicesKind]))
+        if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.MatricesIndicesKind]))
             MatricesIndicesKind = false;
-        if (!arrayObj[i].mesh.isVerticesDataPresent([BABYLON.VertexBuffer.MatricesWeightsKind]))
+        if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.MatricesWeightsKind]))
             MatricesWeightsKind = false;
     }
 
     for (i = 0; i != arrayObj.length ; i++) {
         var ite = 0;
         var iter = 0;
-        arrayPos[i] = arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.PositionKind);
-        arrayNormal[i] = arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.NormalKind);
+        arrayPos[i] = arrayObj[i].getVerticesData(BABYLON.VertexBuffer.PositionKind);
+        arrayNormal[i] = arrayObj[i].getVerticesData(BABYLON.VertexBuffer.NormalKind);
         if (UVKind)
-            arrayUv = arrayUv.concat(arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.UVKind));
+            arrayUv = arrayUv.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.UVKind));
         if (UV2Kind)
-            arrayUv2 = arrayUv2.concat(arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.UV2Kind));
+            arrayUv2 = arrayUv2.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.UV2Kind));
         if (ColorKind)
-            arrayColor = arrayColor.concat(arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.ColorKind));
+            arrayColor = arrayColor.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.ColorKind));
         if (MatricesIndicesKind)
-            arrayMatricesIndices = arrayMatricesIndices.concat(arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.MatricesIndicesKind));
+            arrayMatricesIndices = arrayMatricesIndices.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.MatricesIndicesKind));
         if (MatricesWeightsKind)
-            arrayMatricesWeights = arrayMatricesWeights.concat(arrayObj[i].mesh.getVerticesData(BABYLON.VertexBuffer.MatricesWeightsKind));
+            arrayMatricesWeights = arrayMatricesWeights.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.MatricesWeightsKind));
 
         var maxValue = savedPosition.length / 3;
-        var worldMatrix = arrayObj[i].mesh.getWorldMatrix();
+        var worldMatrix = arrayObj[i].getWorldMatrix();
 
         while (ite < arrayPos[i].length) {
             var vertex = new BABYLON.Vector3.TransformCoordinates(new BABYLON.Vector3(arrayPos[i][ite], arrayPos[i][ite + 1], arrayPos[i][ite + 2]), worldMatrix);
@@ -66,17 +66,17 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
             iter = iter + 3;
         }
         if (i > 0) {
-            var tmp = arrayObj[i].mesh.getIndices();
+            var tmp = arrayObj[i].getIndices();
             for (it = 0 ; it != tmp.length; it++) {
                 tmp[it] = tmp[it] + maxValue;
             }
             arrayIndice = arrayIndice.concat(tmp);
         }
         else {
-            arrayIndice = arrayObj[i].mesh.getIndices();
+            arrayIndice = arrayObj[i].getIndices();
         }
 
-        arrayObj[i].mesh.dispose(false);
+        arrayObj[i].dispose(false);
     }
 
     newMesh.setVerticesData(savedPosition, BABYLON.VertexBuffer.PositionKind, false);
