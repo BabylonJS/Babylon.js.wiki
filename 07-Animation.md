@@ -100,7 +100,27 @@ You can also choose to only play a part of the animation (here from 0 to 100), a
 
 And you are done! Don't hesitate to combine many animation for one object by pushing different transformation ;)
 
-**2 - Complex animation**
+**2 - Controlling animations**
+
+Each animation has a property called ```currentFrame``` that indicates the current animation key.
+
+You can also define the functions used to interpolate between keys. By default these functions are the following:
+
+```
+BABYLON.Animation.prototype.floatInterpolateFunction = function (startValue, endValue, gradient) {
+    return startValue + (endValue - startValue) * gradient;
+};
+
+BABYLON.Animation.prototype.quaternionInterpolateFunction = function (startValue, endValue, gradient) {
+    return BABYLON.Quaternion.Slerp(startValue, endValue, gradient);
+};
+
+BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, endValue, gradient) {
+    return BABYLON.Vector3.Lerp(startValue, endValue, gradient);
+};
+```
+
+**3 - Complex animation**
 
 The complex animation let you choose everything at each frame of the animation (each tick). The code computed at run time must be located in this function:
 ```javascript
