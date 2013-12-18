@@ -241,6 +241,14 @@ A mesh is defined by the following JSON:
 
     "receiveShadows": boolean,
 
+    "physicsImpostor": int (0 = None, 1 = Box, 2 = Sphere),
+
+    "physicsMass": float,
+
+    "physicsFriction": float,
+
+    "physicsRestitution": float,
+
     "positions": array of floats (3 per vertex),
 
     "normals": array of floats (3 per vertex),
