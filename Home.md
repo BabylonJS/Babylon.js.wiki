@@ -14,6 +14,7 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 7. [Caching the resources in IndexedDB](https://github.com/BabylonJS/Babylon.js/wiki/Caching-the-resources-in-IndexedDB)
 8. [Creating a small 3D game with babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/10/07/understanding-deviceorientation-events-by-creating-a-small-3d-game-with-babylon-js.aspx)
 9. [Using the incremental loading system](https://github.com/BabylonJS/Babylon.js/wiki/Converting-a-.babylon-file-to-.incremental.babylon-file)
+10. [Using the physics engine](http://blogs.msdn.com/b/eternalcoding/archive/2013/12/19/create-wonderful-interactive-games-for-the-web-using-webgl-and-a-physics-engine-babylon-js-amp-cannon-js.aspx)
 
 To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
