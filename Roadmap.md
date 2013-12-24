@@ -2,6 +2,8 @@ Here are the next updates we will *probably* add to babylon.js:
 
 * v1.9.0:
  * .babylon file serialization
+ * Check why blender does not export bones when skeletons are hidden
+ * Support for mesh and compound physics impostors
 * vNext:
  * Position paths
  * Sprites collisions
