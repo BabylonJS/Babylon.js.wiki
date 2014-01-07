@@ -4,6 +4,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * .babylon file serialization
  * Check why blender does not export bones when skeletons are hidden
  * Support for mesh and compound physics impostors
+ * Update physics blog to take in account applyImpulse function
  * Fix infiniteDistance behavior with mesh and camera which have parent
 * vNext:
  * Position paths
