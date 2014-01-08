@@ -6,6 +6,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * Support for mesh and compound physics impostors
  * Update physics blog to take in account applyImpulse function
  * Fix infiniteDistance behavior with mesh and camera which have parent
+ * Fix parent removal 
 * vNext:
  * Position paths
  * Sprites collisions
