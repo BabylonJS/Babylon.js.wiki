@@ -1,12 +1,14 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+* v1.8.5:
+ * Support for mesh and compound physics impostors
+ * Update physics blog to take in account applyImpulse function
+ * Fix parent removal 
+ * Cache system for view matrix
 * v1.9.0:
  * .babylon file serialization
  * Check why blender does not export bones when skeletons are hidden
- * Support for mesh and compound physics impostors
- * Update physics blog to take in account applyImpulse function
  * Fix infiniteDistance behavior with mesh and camera which have parent
- * Fix parent removal 
 * vNext:
  * Position paths
  * Sprites collisions
