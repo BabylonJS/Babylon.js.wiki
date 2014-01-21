@@ -4,35 +4,56 @@ A postprocess is linked to a camera and can be part of a chain of postprocesses 
 # Base postprocess
 Every postprocess is based upon ```BABYLON.PostProcess``` which constructor is:
 ```
-BABYLON.PostProcess = function (name, fragmentUrl, parameters, samplers, ratio, camera, samplingMode)
+BABYLON.PostProcess = function (name, fragmentUrl, parameters, samplers, ratio, camera, samplingMode, engine, reusable)
 ```
 
 We will get back to _fragmentUrl_, _parameters _and _samplers _parameters.
 
 The ratio is used to define the size of the postprocess (0.5 means that your postprocess will have a width = canvas.width * 0.5 and a height = canvas.height * 0.5).
 
-The camera is the camera where you want to attach your postprocess.
+**Warning: The camera parameter is deprecated, it will keep compatibility with your applications using the old system of postprocesses.**
 
 The samplingMode can be one of the following:
 * BABYLON.Texture.NEAREST_SAMPLINGMODE
-* BABYLON.Texture.BILINEAR_SAMPLINGMODE
+* BABYLON.Texture.BILINEAR_SAMPLINGMODE (**default**)
 * BABYLON.Texture.TRILINEAR_SAMPLINGMODE
+
+The engine is the engine where you want to attach your postprocess.
+
+The parameter reusable defined if you're postprocess can be reusable serval time on the same camera (default is false).
+
+# Attach postprocess
+Depending on how you have defined a postprocess can be attached to one or more times with the same camera. 
+Same instance can be attached to multiple camera.
+
+A camera has two methods:
+#### **attachPostProcess**
+
+```
+NUMBER function(PostProcess postProcess [,NUMBER atIndice])
+```
+
+#### **detachPostProcess**
+
+```
+NUMBER function(PostProcess postProcess [,NUMBER[] atIndices])
+```
 
 # Builtin postprocesses
 Babylon.js comes with a set of ready to use postprocesses.
 * Pass: Do nothing. Used to copy the framebuffer into a postprocess for further use
 ```
-var postProcess = new BABYLON.PassPostProcess("Scene copy", 1.0, camera);
+var postProcess = new BABYLON.PassPostProcess("Scene copy", 1.0, null, null, engine, true);
 ```
 
 * Black and white: apply a black and white effect:
 ```
-var postProcess = new BABYLON.BlackAndWhitePostProcess("bandw", 1.0, scene.activeCamera);
+var postProcess = new BABYLON.BlackAndWhitePostProcess("bandw", 1.0, null, null, engine, true);
 ```
 
 * Blur: apply a directional blur:
 ```
-var postProcess = new BABYLON.BlurPostProcess("Horizontal blur", new BABYLON.Vector2(1.0, 0), blurWidth, 0.25, camera);
+var postProcess = new BABYLON.BlurPostProcess("Horizontal blur", new BABYLON.Vector2(1.0, 0), blurWidth, 0.25, null, null, engine, true);
 ```
 
 * Convolution: apply a kernel matrix to every pixel:
@@ -43,21 +64,21 @@ var sepiaKernelMatrix = BABYLON.Matrix.FromValues(
                     0.189, 0.168, 0.131, 0,
                     0, 0, 0, 0
                 );
-var postProcess = new BABYLON.ConvolutionPostProcess("Sepia", sepiaKernelMatrix, 1.0, camera);
+var postProcess = new BABYLON.ConvolutionPostProcess("Sepia", sepiaKernelMatrix, 1.0, null, null, engine, true);
 ```
 
 * FXAA: apply a full screen antialiasing filter:
 ```
-var postProcess = new BABYLON.FxaaPostProcess("fxaa", 1.0, camera);
+var postProcess = new BABYLON.FxaaPostProcess("fxaa", 1.0, null, null, engine, true);
 ```
 
 * Refraction: apply a refraction texture:
 ```
-var postProcess = new BABYLON.RefractionPostProcess("Refraction", "refMap.jpg", new BABYLON.Color3(1.0, 1.0, 1.0), 0.5, 0.5, 1.0, camera);
+var postProcess = new BABYLON.RefractionPostProcess("Refraction", "refMap.jpg", new BABYLON.Color3(1.0, 1.0, 1.0), 0.5, 0.5, 1.0, null, null, engine, true);
 ```
 The constructor of this postprocess is the following:
 ```
-BABYLON.RefractionPostProcess = function (name, refractionTextureUrl, color, depth, colorLevel, ratio, camera, samplingMode)
+BABYLON.RefractionPostProcess = function (name, refractionTextureUrl, color, depth, colorLevel, ratio, null, samplingMode, engine, reusable)
 ```
 _refractionTextureUrl_ is the URL of the refraction map. The luminance of every pixel is used to define the refraction level (white = min, black = max)
 _color_ is the base color of the refraction (used to taint the rendering)
@@ -107,7 +128,7 @@ Your shader must define the following values:
 
 Once you created your sampler, you can create a postprocess:
 ```
-var postProcess = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postprocesses/downsample", ["screenSize", "highlightThreshold"], null, 0.25, camera, BABYLON.Texture.BILINEAR_SAMPLINGMODE);
+var postProcess = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postprocesses/downsample", ["screenSize", "highlightThreshold"], null, 0.25, null, BABYLON.Texture.BILINEAR_SAMPLINGMODE, engine, true);
 ```
 
 You have to specify:
@@ -116,8 +137,10 @@ You have to specify:
 * A list of your uniforms parameters
 * A list of additionnal samplers
 * The ratio
-* The parent camera
+* The parent camera (deprecated)
 * The sampling mode
+* The engine
+* Can be reusable
 
 You can set up things before the postprocess is applied by specifying a onApply function:
 ```
