@@ -45,15 +45,15 @@ Many information are in the parameters:
 
 1. Type of this change. Here you say what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
-  * _BABYLON.Animation.ANIMATIONTYPE_FLOAT_
-  * _BABYLON.Animation.ANIMATIONTYPE_VECTOR3_
-  * _BABYLON.Animation.ANIMATIONTYPE_QUATERNION_
+  * _BABYLON.Animation.ANIMATIONTYPE_FLOAT
+  * _BABYLON.Animation.ANIMATIONTYPE_VECTOR3
+  * _BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
 5.Finally, you have to advise what kind of behavior this animation will take at their upper limit:
 
-* Use previous values and increment it: _BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE_
-* Restart from initial value: _BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE_
-* Keep their final value: _BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT_
+* Use previous values and increment it: _BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
+* Restart from initial value: _BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
+* Keep their final value: _BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT
 
 Now that we have our Animation object, it is time to say how those values will be modified. In our case, we want to scale our box, but not in a linear way: it must be faster when it became larger, and slower when it became thinner. So:
 
@@ -94,7 +94,7 @@ box1.animations.push(animationBox);
 
 Finally, you can launch your animation in one line of code, at any time in your application:
 ```javascript
-scene.beginAnimation(box, 0, 100, true);
+scene.beginAnimation(box1, 0, 100, true);
 ```
 You can also choose to only play a part of the animation (here from 0 to 100), and choose to loop this animation (here is true).
 
