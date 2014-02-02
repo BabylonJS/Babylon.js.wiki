@@ -32,7 +32,7 @@ Each time you call it with the same vector, it will move your mesh whereas setPo
 Finally if you want to apply a global rotation (meaning around global axis and not local axis), you can use this code:
 ```javascript
 var rotationToApply = BABYLON.Quaternion.RotationYawPitchRoll(y, x, z);
-mesh.rotationQuaternion = rotationToApply.multiply(mesh.rotationQuaternion);
+mesh.rotationQuaternion = mesh.rotationQuaternion.multiply(rotationToApply);
 ```
 
 
