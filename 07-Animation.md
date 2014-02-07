@@ -45,15 +45,15 @@ Many information are in the parameters:
 
 1. Type of this change. Here you say what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
-  * _BABYLON.Animation.ANIMATIONTYPE_FLOAT
-  * _BABYLON.Animation.ANIMATIONTYPE_VECTOR3
-  * _BABYLON.Animation.ANIMATIONTYPE_QUATERNION
+  * BABYLON.Animation.ANIMATIONTYPE_FLOAT
+  * BABYLON.Animation.ANIMATIONTYPE_VECTOR3
+  * BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
 5.Finally, you have to advise what kind of behavior this animation will take at their upper limit:
 
-* Use previous values and increment it: _BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
-* Restart from initial value: _BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
-* Keep their final value: _BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT
+* Use previous values and increment it: BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
+* Restart from initial value: BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
+* Keep their final value: BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT
 
 Now that we have our Animation object, it is time to say how those values will be modified. In our case, we want to scale our box, but not in a linear way: it must be faster when it became larger, and slower when it became thinner. So:
 
