@@ -29,7 +29,7 @@ mesh.locallyTranslate(new BABYLON.Vector3(x, y, z));
 ```
 Each time you call it with the same vector, it will move your mesh whereas setPositionWithLocalVector will move it only the first time. http://jsfiddle.net/gwenaelhagenmuller/35uFf/12/
 
-For your convenience, we also added mesh.rotate and mesh.translate to add a rotation or a translation to a mesh (both in local and world space):
+For your convenience, we also added ```mesh.rotate``` and ```mesh.translate``` to add a rotation or a translation to a mesh (both in local and world space):
 ```javascript
 mesh.rotate(BABYLON.Axis.X, 1.0, BABYLON.Space.LOCAL);
 mesh.translate(BABYLON.Axis.X, 1.0, BABYLON.Space.WORLD);
