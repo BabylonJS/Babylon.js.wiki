@@ -11,13 +11,14 @@ Here is a sample importer object:
 ```javascript
     BABYLON.SceneLoader.RegisterPlugin({
         extensions: ".babylon",
-        importMesh: function (scene, data, rootUrl, then) {
+        importMesh: function (meshesNames, scene, data, rootUrl, then) {
         },
         load: function (scene, data, rootUrl, then) {
         }
     });
 ```
 
+* ```meshesNames``` is the names of meshes to import
 * ```scene``` parameter is the scene to load data into
 * ```data``` paramter is the string representation of the file to load
 * ```rootUrl``` defines the root URL of your assets
