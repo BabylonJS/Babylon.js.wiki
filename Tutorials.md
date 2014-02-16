@@ -18,11 +18,3 @@ You will find here tutorials about specific parts of babylon.js.
 1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment)
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
-
-# Advanced features
-1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
-2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
-3. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
-4. [How to merge meshes](https://github.com/BabylonJS/Babylon.js/wiki/How-to-merge-meshes)
-5. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
-6. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
