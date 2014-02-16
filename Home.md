@@ -20,6 +20,15 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 
 To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
+# Advanced features
+1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
+2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
+3. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
+4. [How to merge meshes](https://github.com/BabylonJS/Babylon.js/wiki/How-to-merge-meshes)
+5. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
+6. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
+
+# Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
 
 If you are interested by the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format)
