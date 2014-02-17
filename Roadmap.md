@@ -4,6 +4,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * New FBX exporter
  * New Collada importer
  * Integration into 3ds Max
+ * Axis display per mesh
 * vNext:
  * Position paths
  * Sprites collisions
