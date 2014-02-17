@@ -21,9 +21,9 @@ Here is a sample importer object:
 ```
 
 * ```meshesNames``` is the names of meshes to import
-* ```scene``` parameter is the scene to load data into
-* ```data``` paramter is the string representation of the file to load
+* ```scene``` is the scene to load data into
+* ```data``` is the string representation of the file to load
 * ```rootUrl``` defines the root URL of your assets
-* ```meshes``` parameter is the list of imported meshes
-* ```particleSystems``` parameter is the list of imported particle systems
-* ```skeletons``` parameter is the list of imported skeletons
+* ```meshes``` is the list of imported meshes
+* ```particleSystems``` is the list of imported particle systems
+* ```skeletons``` is the list of imported skeletons
