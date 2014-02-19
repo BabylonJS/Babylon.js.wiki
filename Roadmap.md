@@ -6,6 +6,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * New Collada importer plugin
  * Babylon exporter into 3ds Max
  * Axis display per mesh
+ * Merge meshes
 * vNext:
  * Position paths
  * Sprites collisions
