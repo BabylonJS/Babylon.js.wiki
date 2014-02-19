@@ -51,6 +51,8 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
             arrayMatricesWeights = arrayMatricesWeights.concat(arrayObj[i].getVerticesData(BABYLON.VertexBuffer.MatricesWeightsKind));
 
         var maxValue = savedPosition.length / 3;
+
+        arrayObj[i].computeWorldMatrix(true);
         var worldMatrix = arrayObj[i].getWorldMatrix();
 
         while (ite < arrayPos[i].length) {
