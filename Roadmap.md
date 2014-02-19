@@ -7,6 +7,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * Babylon exporter into 3ds Max
  * Axis display per mesh
  * Merge meshes
+ * Visibility per camera
 * vNext:
  * Position paths
  * Sprites collisions
