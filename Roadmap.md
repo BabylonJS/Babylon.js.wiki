@@ -8,6 +8,7 @@ Here are the next updates we will *probably* add to babylon.js:
  * Axis display per mesh
  * Merge meshes
  * Visibility per camera
+ * DDS support
 * vNext:
  * Position paths
  * Sprites collisions
