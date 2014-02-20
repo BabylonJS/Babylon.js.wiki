@@ -13,6 +13,8 @@ mesh.rotationQuaternion = new BABYLON.Quaternion(x, y, z, w); // Quaternion
 
 The rotation is computed in the object local space. ```rotation``` will be used if ```rotationQuaternion```  property is null (This is the default behavior). ```rotationQuaternion``` is used if both are set.
 
+**You MUST use rotationQuaternion when creating physics objects**
+
 If you want to apply a translation of the local space you have to use the following code:
 ```javascript
 mesh.setPositionWithLocalVector(new BABYLON.Vector3(x, y, z));
