@@ -36,3 +36,5 @@ For your convenience, we also added ```mesh.rotate``` and ```mesh.translate``` t
 mesh.rotate(BABYLON.Axis.X, 1.0, BABYLON.Space.LOCAL);
 mesh.translate(BABYLON.Axis.X, 1.0, BABYLON.Space.WORLD);
 ```
+
+Please note that ```mesh.rotate``` generates quaternion and then uses ```mesh.rotationQuaternion```.
