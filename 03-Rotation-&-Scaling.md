@@ -54,6 +54,14 @@ Another Babylon’s feature is moving an object, relatively to another by creati
     box3.position.z = -10;
 ```
 
+## Notes
+Hierarchies are evaluated on every frame.
+So any rotations, or translations/positions made to the parent prior to assigning it to children will also be applied to the children when parent is assigned.
+ 
+All rotations, or translations/positions made after assigning a parent to a child will be maintained with the child in relation to the parent.
+ 
+Basically in simple terms, don't rotate or move a child until after you've assigned it to the parent, and keep in mind that additional rotations will be in relation to the parent after the parent rotations are applied to the child.
+
 ## Next step
 Now you know how to create and move object on a scene, but all your meshes looks the same way…! Not for long if you read next tutorial about textures.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
 
