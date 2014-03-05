@@ -18,3 +18,4 @@ You will find here tutorials about specific parts of babylon.js.
 1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment)
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
+1. [Creating a 3D WebGL procedural QR Code maze with physics](http://blogs.msdn.com/b/davrous/archive/2014/02/19/coding4fun-tutorial-creating-a-3d-webgl-procedural-qrcode-maze-with-babylon-js.aspx)
