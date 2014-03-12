@@ -76,6 +76,12 @@ The emissive is the color produced by the object. You can specify a solid color 
 materialSphere1.emissiveTexture = new BABYLON.Texture("grass.png", scene);
 ```
 
+* **Ambient**
+
+The ambient can be seen as a second level of diffuse. The produced color is multiplied to the diffuse color. This is especially useful if you want to use light maps baked into textures.. You can specify a solid color with ```ambientColor``` property or you can use a texture:
+```javascript
+materialSphere1.ambientTexture = new BABYLON.Texture("grass.png", scene);
+```
 * **Specular**
 
 The specular is the color produced by a light reflecting on a surface. You can specify a solid color with ```specularColor``` property or you can use a texture:
