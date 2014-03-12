@@ -83,6 +83,8 @@ The specular is the color produced by a light reflecting on a surface. You can s
 materialSphere1.specularTexture = new BABYLON.Texture("grass.png", scene);
 ```
 
+The size of the reflection is defined by the ```specularPower``` property.
+
 * **Back-Face Culling**
 
 “Back-face culling” determines whether a polygon of a graphical object is visible or not. In short, if active, Babylon engine won’t render hidden face of this material. It’s true by default, but can be swapped to false if you need to.
