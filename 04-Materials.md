@@ -48,9 +48,9 @@ To apply some alpha to a material, written in percent (%):
 materialSphere1.alpha = 0.5;
 ```
 
-* **Texture**
+* **Diffuse**
 
-One of the most important feature on materials is texturing. You can apply a texture on every material, by giving an image path.
+The diffuse is the native color of the object when it is lighted. You can specify a solid color with ```diffuseColor``` property or you can use a texture:
 ```javascript
 materialSphere1.diffuseTexture = new BABYLON.Texture("grass.png", scene);
 ```
