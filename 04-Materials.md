@@ -69,6 +69,19 @@ And if your texture have some alpha, simply specify it:
 materialSphere1.diffuseTexture.hasAlpha = true;
 ```
 
+* **Emissive**
+
+The emissive is the color produced by the object. You can specify a solid color with ```emissiveColor``` property or you can use a texture:
+```javascript
+materialSphere1.emissiveTexture = new BABYLON.Texture("grass.png", scene);
+```
+
+* **Specular**
+
+The specular is the color produced by a light reflecting on a surface. You can specify a solid color with ```specularColor``` property or you can use a texture:
+```javascript
+materialSphere1.specularTexture = new BABYLON.Texture("grass.png", scene);
+```
 
 * **Back-Face Culling**
 
