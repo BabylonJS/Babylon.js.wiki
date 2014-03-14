@@ -23,7 +23,7 @@ function createSceneTuto(engine) {
     sphere2.position.x = -30;
 ```
 
-So far, you only have some grey-colored meshes. To apply a material on them, you have to create a new material object like this:
+So far, you only have some grey-colored meshes. To apply a material to them, you will need to create a new material object like this:
 ```javascript
 var materialSphere1 = new BABYLON.StandardMaterial("texture1", scene);
 ```
@@ -82,7 +82,7 @@ materialSphere1.diffuseTexture.vScale = 5.0;
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-1.png)
 
-And if your texture has some alpha,you will need to specify it:
+And if your texture has some alpha, you will need to specify it:
 ```javascript
 materialSphere1.diffuseTexture.hasAlpha = true;
 ```
