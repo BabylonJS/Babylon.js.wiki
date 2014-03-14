@@ -66,7 +66,6 @@ Or, you can use a texture:
 materialSphere1.diffuseTexture = new BABYLON.Texture("grass.png", scene);
 ```
 
-----------
 **More About Textures:** Be sure to use the correct path to your image (relative or absolute path). Supported image formats include JPG, PNG, JPEG, BMP, GIF… (every image format supported by your browser).
 
 If you want to translate (offset) your texture on your mesh, you can use the “uOffset” and “vOffset” properties:
@@ -89,7 +88,6 @@ materialSphere1.diffuseTexture.hasAlpha = true;
 
 All of these texture settings apply to the other StandardMaterial properties as well. (.emissiveTexture, .ambientTexture, .specularTexture)  I will remind you.  Now let's continue talking about the other StandardMaterial properties.
 
-----------
 
 * **Emissive**
 
