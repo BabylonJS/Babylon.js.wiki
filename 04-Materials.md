@@ -1,5 +1,5 @@
 ## What you could expect
-Now that you can create different meshes everywhere in the scene, we are going to give those meshes some materials, to define how a mesh looks like.
+Now that you can create different meshes everywhere in the scene, we are going to give those meshes some materials, to define how a mesh looks.
 
 ![Elements](http://www.babylonjs.com/tutorials/04 - Materials/04.png)
 
@@ -23,7 +23,7 @@ function createSceneTuto(engine) {
     sphere2.position.x = -30;
 ```
 
-For now, you only have some grey-lighted meshes. To apply a material on it, you have to create a new material object like this:
+So far, you only have some grey-colored meshes. To apply a material on them, you have to create a new material object like this:
 ```javascript
 var materialSphere1 = new BABYLON.StandardMaterial("texture1", scene);
 ```
@@ -32,31 +32,49 @@ And apply this material to the object of your choice, e.g.:
 ```javascript
 sphere1.material = materialSphere1;
 ```
-Or, shortly:
+Or, create and apply all in one step:
 ```javascript
 sphere1.material = new BABYLON.StandardMaterial("texture1", scene);
 ```
 
-“I tested my scene, and …nothing changed…”?
-Exact, because this material is the default one, you have to customize it as you want. You won’t change the mesh itself, but the material.
-So how can I shape my material to give the perfect look to my object?
+“I tested my scene, and …nothing changed…”
+
+Exactly, because this material is the default one. You have to customize it as you like. You won’t change the mesh itself, but just the material.
+
+“So how can I adjust my material to give the perfect look to my object?”
+
+That is done by setting the properties on the material.  Let's see what they are:
 
 * **Transparency** (alpha channel)
 
-To apply some alpha to a material, written in percent (%):
+Alpha compositing is an interesting and useful process.  Fully explaining it... is beyond the scope of this document, although you might want to read [the wikipedia page about it](http://en.wikipedia.org/wiki/Alpha_compositing).  You will encounter even more uses for it when you enjoy the BabylonJS particle system, and BabylonJS sprites system. 
+
+ Alpha transparency, written in percent (%), can be applied to a material in this way:
 ```javascript
 materialSphere1.alpha = 0.5;
 ```
 
 * **Diffuse**
 
-The diffuse is the native color of the object when it is lighted. You can specify a solid color with ```diffuseColor``` property or you can use a texture:
+The diffuse is the native color of the object material once it is lit with a light. You can specify a solid color with the ```diffuseColor``` property:
+```javascript
+materialSphere1.diffuseColor = new BABYLON.Color3(1.0, 0.2, 0.7);
+```
+
+Or, you can use a texture:
 ```javascript
 materialSphere1.diffuseTexture = new BABYLON.Texture("grass.png", scene);
 ```
 
-Don’t forgot to check the right path of your image (relative or absolute path). About image format support, it can be JPG, PNG, JPEG, BMP,…(every image format available on your browser).
-If you want to translate your texture on your mesh, you can use “uOffset” and “vOffset”. And if you want to repeat an image pattern (e.g. grass texture), you can use “uScale” and “vScale”:
+----------
+**More About Textures:** Be sure to use the correct path to your image (relative or absolute path). Supported image formats include JPG, PNG, JPEG, BMP, GIF… (every image format supported by your browser).
+
+If you want to translate (offset) your texture on your mesh, you can use the “uOffset” and “vOffset” properties:
+```javascript
+materialSphere1.diffuseTexture.uOffset = 1.5;
+materialSphere1.diffuseTexture.vOffset = 0.5;
+```
+And if you want to repeat/tile an image pattern (e.g. grass texture), you can use the “uScale” and “vScale” properties:
 ```javascript
 materialSphere1.diffuseTexture.uScale = 5.0;
 materialSphere1.diffuseTexture.vScale = 5.0;
@@ -64,38 +82,64 @@ materialSphere1.diffuseTexture.vScale = 5.0;
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-1.png)
 
-And if your texture have some alpha, simply specify it:
+And if your texture has some alpha,you will need to specify it:
 ```javascript
 materialSphere1.diffuseTexture.hasAlpha = true;
 ```
 
+All of these texture settings apply to the other StandardMaterial properties as well. (.emissiveTexture, .ambientTexture, .specularTexture)  I will remind you.  Now let's continue talking about the other StandardMaterial properties.
+
+----------
+
 * **Emissive**
 
-The emissive is the color produced by the object. You can specify a solid color with ```emissiveColor``` property or you can use a texture:
+The emissive is the color produced by the object itself. You can specify a solid color with the ```emissiveColor``` property:
+```javascript
+materialSphere1.emissiveColor = new BABYLON.Color3(1, .2, .7);
+```
+
+Or, you can use a texture:
 ```javascript
 materialSphere1.emissiveTexture = new BABYLON.Texture("grass.png", scene);
 ```
+See the **More About Textures** section above.  Change occurrences of 'diffuse' to 'emissive', of course.
 
 * **Ambient**
 
-The ambient can be seen as a second level of diffuse. The produced color is multiplied to the diffuse color. This is especially useful if you want to use light maps baked into textures.. You can specify a solid color with ```ambientColor``` property or you can use a texture:
+The ambient can be seen as a second level of diffuse. The produced color is multiplied to the diffuse color. This is especially useful if you want to use light maps baked into textures. You can specify a solid color with the ```ambientColor``` property:
+```javascript
+materialSphere1.ambientColor = new BABYLON.Color3(1, 0.2, 0.7);
+```
+Or, you can use a texture:
 ```javascript
 materialSphere1.ambientTexture = new BABYLON.Texture("grass.png", scene);
 ```
+See the **More About Textures** section above.  Change occurrences of 'diffuse' to 'ambient', of course.
+
 * **Specular**
 
-The specular is the color produced by a light reflecting on a surface. You can specify a solid color with ```specularColor``` property or you can use a texture:
+The specular is the color produced by a light reflecting from a surface. You can specify a solid color with the ```specularColor``` property:
+```javascript
+materialSphere1.specularColor = new BABYLON.Color3(1.0, 0.2, 0.7);
+```
+Or, you can use a texture:
 ```javascript
 materialSphere1.specularTexture = new BABYLON.Texture("grass.png", scene);
 ```
+Again, see the **More About Textures** section far above.  Change occurrences of 'diffuse' to 'specular', of course.
 
-The size of the reflection is defined by the ```specularPower``` property.
+The specular property has one more setting.  The size/intensity of the specular reflection can be set using the ```specularPower``` property:
+```javascript
+materialSphere1.specularPower = 32;
+```
+
+There, we have visited the primary color and texture properties of StandardMaterial.  But we are not done yet.  Here are a few more handy properties.
 
 * **Back-Face Culling**
 
-“Back-face culling” determines whether a polygon of a graphical object is visible or not. In short, if active, Babylon engine won’t render hidden face of this material. It’s true by default, but can be swapped to false if you need to.
+Simply put, “Back-face culling” determines whether or not a StandardMaterial is visible from its back side (from behind).  TRUE = NOT visible.  More precisely, this rendering-speed-optimization technique determines if a polygon of a graphical object is visible or not. If set to TRUE or boolean 1, the  Babylon engine won’t render hidden face(s) of this material. It is set TRUE by default, but can be changed to false as wanted. You may want to read more about back-face culling at [the wikipedia page about it](http://en.wikipedia.org/wiki/Back_face_culling).  
 
-In this example, a texture have some alpha, and back-face culling need to be turned to false to see the inside face:
+In this example, the texture has some alpha, and back-face culling is set to false for the front sphere... in order to see its black inside face:
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-2.png)
 
@@ -105,15 +149,14 @@ materialSphere1.backFaceCulling = false;
 
 * **WireFrame**
 
-You can see your object in Wireframe by writing:
+You can see your object in wireframe mode... by using:
 ```javascript
 materialSphere1.wireframe = true;
  ```
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-3.png)
 
+Download source code for this tutorial... [HERE](http://www.babylonjs.com/tutorials/04 - Materials/04 - Materials.zip)
 
 ## Next step
-Great, your scene is better than ever with those materials! Later we will see how to use advanced technics with materials, but for now, we have to learn [how to use cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras).
-
-Download source code [HERE](http://www.babylonjs.com/tutorials/04 - Materials/04 - Materials.zip)
+Great, your scene is looking better than ever with those materials! Later we will see how to use advanced techniques with materials.  But for now, we have to learn [how to use cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras).
