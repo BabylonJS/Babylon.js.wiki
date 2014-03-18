@@ -53,7 +53,10 @@ If you want to display a movie in your scene, Babylon engine have a special text
 ecran.material.diffuseTexture = new BABYLON.VideoTexture("video", 
 ["Scenes/Flat2009/babylonjs.mp4", "Scenes/Flat2009/babylonjs.webm"], 256, scene, true);
 ```
-
+Even though we are working with advanced material techniques, _VideoTexture_ is a type of StandardMaterial. It must have a light. As a handy alternative or video illumination assistant, you may want to set an _emissiveColor_ on the base material of the mesh.
+```javascript
+ecran.material.emissiveColor = new BABYLON.Color3(1,1,1);
+```
 ![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
 
 The _VideoTexture_ object accepts an array of videos (to take in account various codecs) and once a video can be loaded, it uses it as content source.
