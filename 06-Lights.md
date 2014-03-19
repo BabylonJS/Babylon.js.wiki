@@ -13,7 +13,7 @@ IDEA: Maybe you could build a light-experimenting laboratory. You could create a
 ```javascript
 var ground = BABYLON.Mesh.CreateGround("gnd", 80, 80, 1, scene);
 ```
-...make IT slightly bigger than your lab. Give IT a StandardMaterial and a tiny bit of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  I could go-on ALL DAY!  Fun!  But lets get back to talking about lights.
+...make IT slightly bigger than your lab. Give IT a StandardMaterial and a tiny bit of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  I could go-on ALL DAY!  But let's get back to talking about lights.
 
 Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
 
@@ -99,4 +99,4 @@ Currently, we do not have a top-notch demo with source code for all the BabylonJ
 ## Next Step ##
 With the use of Babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can ANIMATE light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
-Guess what!  The NEXT tutorial... is about ANIMATION! [Click this and LETS GO!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
+Guess what!  The NEXT tutorial... is about ANIMATION! [Click this and LET'S GO!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
