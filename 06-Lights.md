@@ -7,9 +7,9 @@ _A pretty sphere with multiple lights_
 
 ## How can I do this ?
 
-You are already an expert at creating a basic scene from the previous tutorials, so we will jump right into the meat'n'potatoes of using BabylonJS's fun and powerful lights.  Maybe you could build a light-experimenting laboratory.  
+You are already an expert at creating a basic scene from the previous tutorials, so we will jump right into the meat'n'potatoes of using BabylonJS's fun and powerful lights.  
 
-You could create a large box, give it some dark StandardMaterial and set its .backFaceCulling = false.  Put your camera(s) inside the box, and start playing with lights... inside your new lighting laboratory.  Create some smaller meshes inside, too.  Fun!
+IDEA: Maybe you could build a light-experimenting laboratory. You could create a large box, give it some dark StandardMaterial and set its .backFaceCulling = false.  Put your camera(s) inside the box, and start playing with lights... inside your new lighting laboratory.  Create some smaller meshes inside, too.  Fun!
 
 Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
 
@@ -17,7 +17,7 @@ During this tutorial, I will show you how to use every kind of light that is sup
 
 ## Activating/Deactivating Lights ##
 
-Every light can be deactivated by setting its *isEnabled* property to false or boolean 0.  But you can also control the global intensity of any light... using the *intensity* property.
+Every light can be deactivated by setting its *isEnabled* property to false or boolean 0.  But you can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to insane.  You might want to keep the intensity property values set below 2 for beginner experimenting.
 
 Here we go... with our 4 cool BablylonJS light types:
 
