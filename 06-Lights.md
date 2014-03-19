@@ -96,6 +96,31 @@ _White/black hemispheric light - upward pixels white (diffuse), downward pixels 
 
 Currently, we do not have a top-notch demo with source code for all the BabylonJS lights.  But one is being written right this very minute!  Check back soon!
 
+### Extra Information About BabylonJS One-Line Constructors: ###
+Here is an example of a BabylonJS One-Line Constructor:
+```javascript
+var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new BABYLON.Vector3(0, -1, 0), 0.8, 2, scene);
+```
+That ONE-LINE is all it takes to create a spot light.  We want BabylonJS scene item creation... to be as quick and simple as possible.  We also want the scene item to be SEEN/OPERATING with just one line of programming.  The Spot Light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in ONE LINE of code.  Each 'arg' of the one-line constructor... is setting a 'necessary initial property' on the scene item. By doing that, we KNOW that it will turn-on/operate with JUST that one line.
+
+There are some properties which we set... 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' FOR you.  We also set the light's *isEnabled* to boolean TRUE.
+
+I want you to know two important things.  First, ALL properties on a spot light or ANY BabylonJS scene item, can be set AFTER the object has been constructed.  Second, if you so choose, you can null-out the args in the one-line constructor, and then set all the initial necessary properties YOURSELF... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
+
+```javascript
+var light0 = new BABYLON.SpotLight("", new BABYLON.Vector3.Zero(), new BABYLON.Vector3.Zero(), 0, 0, scene);
+light0.name = "My Slowly and Discretely Constructed Spot Light"
+light0.position = new BABYLON.Vector3(0, 30, -10);
+light0.direction = new BABYLON.Vector3(0, -1, 0);
+light0.angle = 0.8;
+light0.exponent = 2;
+light0.intensity = 0.5;
+light0.diffuse = new BABYLON.Color3(1, 1, 1);
+light0.specular = new BABYLON.Color3(1, 1, 1);
+light0.isEnabled = TRUE;
+```
+Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you CAN do constructing in this way, if you so choose.  We would never want to put any limits on coders and artists... our friends.
+
 ## Next Step ##
 With the use of Babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can ANIMATE light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
