@@ -1,7 +1,8 @@
 ## What you could expect
-Now that you learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about BabylonJS lights.
+Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about BabylonJS lights.
 
 ![Elements](http://www.babylonjs.com/Screenshots/testlight.jpg)
+
 _A pretty sphere with multiple lights_
 
 ## How can I do this ?
@@ -33,6 +34,7 @@ light0.diffuse = new BABYLON.Color3(1, 0, 0);
 light0.specular = new BABYLON.Color3(1, 1, 1);
 ```
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/8484.image_5F00_thumb_5F00_53D78E00.png)
+
 _Red diffuse point light with white specular_
 
 - **The Directional Light**
@@ -46,6 +48,7 @@ light0.specular = new BABYLON.Color3(1, 1, 1);
 ```
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/1563.image_5F00_1ECD8F81.png)
+
 _Red diffuse directional light with white specular_
 
 - **The Spot Light**
@@ -55,7 +58,8 @@ A spot light is defined by a position (2nd arg), a direction (3rd arg), an angle
 The angle defines the size (field of illumination) of the spotlight's conical beam (in radians), and the exponent defines the speed of the decay of the light with distance (the light's 'reach distance' or 'falloff rate').  And just like the other lights, you can control the color of the light with the *diffuse* and *specular* properties:
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/7723.image_5F00_thumb_5F00_11F5CA14.png)
-_A simple drawing showing the shape of a spot light_
+
+ _A simple drawing showing the shape of a spot light_
 
 ```javascript
 var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new BABYLON.Vector3(0, -1, 0), 0.8, 2, scene);
@@ -64,6 +68,7 @@ light0.specular = new BABYLON.Color3(1, 1, 1);
 ```
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/1738.image_5F00_thumb_5F00_18AB6448.png)
+
 _A red diffuse spot light with white specular, a 0.8 radians-wide cone, and an exponent of 2_
 
 - **The Hemispheric Light**
@@ -82,6 +87,7 @@ light0.groundColor = new BABYLON.Color3(0, 0, 0);
 ```
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/4760.image_5F00_thumb_5F00_058CC84D.png)
+
 _White/black hemispheric light - upward pixels white (diffuse), downward pixels black (groundColor)_
 
 Currently, we do not have a top-notch demo with source code for all the BabylonJS lights.  But one is being written right this very minute!  Check back soon!
@@ -89,4 +95,4 @@ Currently, we do not have a top-notch demo with source code for all the BabylonJ
 ## Next Step ##
 With the use of Babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can ANIMATE light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
-Guess what!  The NEXT tutorial... is about ANIMATION!   [Click this and LETS GO!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation).
+Guess what!  The NEXT tutorial... is about ANIMATION! [Click this and LETS GO!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
