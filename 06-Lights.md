@@ -15,13 +15,13 @@ var ground = BABYLON.Mesh.CreateGround("gnd", 80, 80, 1, scene);
 ```
 ...make IT slightly bigger than your lab. Give IT a StandardMaterial and a tiny bit of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  I could go-on ALL DAY!  But let's get back to talking about lights.
 
-Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
+Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a single StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
 
 During this tutorial, I will show you how to use every kind of light that is supported by babylon.js.
 
 ## Activating/Deactivating Lights ##
 
-Every light can be deactivated by setting its *isEnabled* property to false or boolean 0.  But you can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to insane.  You might want to keep the intensity property values set below 2 for beginner experimenting.
+Every light can be deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to *.  You might want to keep the intensity property values set below 2 for beginner experimenting.
 
 Here we go... with our 4 cool BablylonJS light types:
 
@@ -103,7 +103,7 @@ var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new
 ```
 That ONE-LINE is all it takes to create a spot light.  We want BabylonJS scene item creation... to be as quick and simple as possible.  We also want the scene item to be SEEN/OPERATING with just one line of programming.  The Spot Light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in ONE LINE of code.  Each 'arg' of the one-line constructor... is setting a 'necessary initial property' on the scene item. By doing that, we KNOW that it will turn-on/operate with JUST that one line.
 
-There are some properties which we set... 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' FOR you.  We also set the light's *isEnabled* to boolean TRUE.
+There are some properties which we set... 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' FOR you.  We also call the light's *setEnabled(true)* method.
 
 I want you to know two important things.  First, ALL properties on a spot light or ANY BabylonJS scene item, can be set AFTER the object has been constructed.  Second, if you so choose, you can null-out the args in the one-line constructor, and then set all the initial necessary properties YOURSELF... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
 
@@ -117,7 +117,7 @@ light0.exponent = 2;
 light0.intensity = 0.5;
 light0.diffuse = new BABYLON.Color3(1, 1, 1);
 light0.specular = new BABYLON.Color3(1, 1, 1);
-light0.isEnabled = TRUE;
+light0.setEnabled(1);
 ```
 Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you CAN do constructing in this way, if you so choose.  We would never want to put any limits on coders and artists... our friends.
 
