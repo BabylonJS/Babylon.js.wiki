@@ -21,7 +21,7 @@ During this tutorial, I will show you how to use every kind of light that is sup
 
 ## Activating/Deactivating Lights ##
 
-Every light can be deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to *.  You might want to keep the intensity property values set below 2 for beginner experimenting.
+Every light can be activated or deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to *.  You might want to keep the intensity property values set below 2 for beginner experimenting.
 
 Here we go... with our 4 cool BablylonJS light types:
 
