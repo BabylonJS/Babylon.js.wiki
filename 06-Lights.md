@@ -13,7 +13,7 @@ IDEA: Maybe you could build a light-experimenting laboratory. You could create a
 ```javascript
 var ground = BABYLON.Mesh.CreateGround("gnd", 80, 80, 1, scene);
 ```
-...make IT slightly bigger than your lab. Give IT a StandardMaterial and a small amount of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  I could go-on ALL DAY!  But let's get back to talking about lights.
+...make it slightly bigger than your lab. Give ita StandardMaterial and a small amount of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  But let's get back to talking about lights.
 
 Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a single StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
 
@@ -23,7 +23,7 @@ During this tutorial, I will show you how to use every kind of light that is sup
 
 Every light can be activated or deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to *.  You might want to keep the intensity property values set below 2 for beginner experimenting.
 
-Here we go... with our 4 cool BablylonJS light types:
+Here we go... with our 4 cool Babylon.js light types:
 
 
 - **The Point Light**
