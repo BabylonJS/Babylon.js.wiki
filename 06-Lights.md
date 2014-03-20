@@ -1,5 +1,5 @@
 ## What you could expect
-Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about BabylonJS lights.
+Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about Babylon.js lights.
 
 ![Elements](http://www.babylonjs.com/Screenshots/testlight.jpg)
 
@@ -7,7 +7,7 @@ _A pretty sphere with multiple lights_
 
 ## How can I do this ?
 
-You are already an expert at creating a basic scene from the previous tutorials, so we will jump right into the meat'n'potatoes of using BabylonJS's fun and powerful lights.  
+You are already an expert at creating a basic scene from the previous tutorials, so we will jump right into the meat'n'potatoes of using Babylon.js's fun and powerful lights.  
 
 IDEA: Maybe you could build a light-experimenting laboratory. You could create a large box, give it some dark StandardMaterial with a small amount of .emissiveColor so you can see in there... when you have no lights turned-on.  Set its .backFaceCulling = false so your lights will shine on the walls, floor, and ceiling.  Put your camera(s) inside the box, and start playing with lights... inside your new lighting laboratory.  Create some smaller meshes inside, too.  You might want to try our secret... 
 ```javascript
