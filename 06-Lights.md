@@ -79,7 +79,7 @@ _A red diffuse spot light with white specular, a 0.8 radians-wide cone, and an e
 
 A hemispheric light is an easy way to simulate realistic ambient environment light. A hemispheric light is defined by a direction to the sky (the 2nd arg in the constructor) and by 3 colors: one for the diffuse (the sky color - for pixels/faces facing upward), one for the ground (the color for pixels/faces facing downward), and one for the specular.
 
-NOTE: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to ANY direction.  So my use of 'upward' and 'downward' could be ANY direction as well.  They are dependent upon your choice for that 'direction to the sky'.  BabylonJS lets you operate in a 'topsy-turvy' world, if you so choose.  
+NOTE: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to ANY direction.  So my use of 'upward' and 'downward' could be ANY direction as well.  They are dependent upon your choice for that 'direction to the sky'.  Babylon.js lets you operate in a 'topsy-turvy' world, if you so choose.  
 
 Now back to creating the interesting hemispheric light:
 
@@ -94,18 +94,18 @@ light0.groundColor = new BABYLON.Color3(0, 0, 0);
 
 _White/black hemispheric light - upward pixels white (diffuse), downward pixels black (groundColor)_
 
-Currently, we do not have a top-notch demo with source code for all the BabylonJS lights.  But one is being written right this very minute!  Check back soon!
+Currently, we do not have a top-notch demo with source code for all the Babylon.js lights.  But one is being written right this very minute!  Check back soon!
 
-### Extra Information About BabylonJS One-Line Constructors: ###
+### Extra Information About Babylon.js One-Line Constructors: ###
 Here is an example of a BabylonJS One-Line Constructor:
 ```javascript
 var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new BABYLON.Vector3(0, -1, 0), 0.8, 2, scene);
 ```
-That ONE-LINE is all it takes to create a spot light.  We want BabylonJS scene item creation... to be as quick and simple as possible.  We also want the scene item to be SEEN/OPERATING with just one line of programming.  The Spot Light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in ONE LINE of code.  Each 'arg' of the one-line constructor... is setting a 'necessary initial property' on the scene item. By doing that, we KNOW that it will turn-on/operate with JUST that one line.
+That ONE-LINE is all it takes to create a spot light.  We want Babylon.js scene item creation... to be as quick and simple as possible.  We also want the scene item to be SEEN/OPERATING with just one line of programming.  The Spot Light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in ONE LINE of code.  Each 'arg' of the one-line constructor... is setting a 'necessary initial property' on the scene item. By doing that, we KNOW that it will turn-on/operate with JUST that one line.
 
 There are some properties which we set... 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' FOR you.  We also call the light's *setEnabled(true)* method.
 
-I want you to know two important things.  First, ALL properties on a spot light or ANY BabylonJS scene item, can be set AFTER the object has been constructed.  Second, if you so choose, you can null-out the args in the one-line constructor, and then set all the initial necessary properties YOURSELF... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
+I want you to know two important things.  First, ALL properties on a spot light or ANY Babylon.js scene item, can be set AFTER the object has been constructed.  Second, if you so choose, you can null-out the args in the one-line constructor, and then set all the initial necessary properties YOURSELF... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
 
 ```javascript
 var light0 = new BABYLON.SpotLight("", new BABYLON.Vector3.Zero(), new BABYLON.Vector3.Zero(), 0, 0, scene);
