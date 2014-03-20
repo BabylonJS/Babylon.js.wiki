@@ -119,7 +119,7 @@ light0.diffuse = new BABYLON.Color3(1, 1, 1);
 light0.specular = new BABYLON.Color3(1, 1, 1);
 light0.setEnabled(1);
 ```
-Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you CAN do constructing in this way, if you so choose.  We would never want to put any limits on coders and artists... our friends.
+Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you CAN do constructing in this way, if you so choose.
 
 ## Next Step ##
 With the use of Babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can ANIMATE light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
