@@ -1,5 +1,5 @@
 ## What you could expect
-Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about Babylon.js lights.
+Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about babylon.js lights.
 
 ![Elements](http://www.babylonjs.com/Screenshots/testlight.jpg)
 
@@ -7,23 +7,15 @@ _A pretty sphere with multiple lights_
 
 ## How can I do this ?
 
-You are already an expert at creating a basic scene from the previous tutorials, so we will jump right into the meat'n'potatoes of using Babylon.js's fun and powerful lights.  
-
-IDEA: Maybe you could build a light-experimenting laboratory. You could create a large box, give it some dark StandardMaterial with a small amount of .emissiveColor so you can see in there... when you have no lights turned-on.  Set its .backFaceCulling = false so your lights will shine on the walls, floor, and ceiling.  Put your camera(s) inside the box, and start playing with lights... inside your new lighting laboratory.  Create some smaller meshes inside, too.  You might want to try our secret... 
-```javascript
-var ground = BABYLON.Mesh.CreateGround("gnd", 80, 80, 1, scene);
-```
-...make it slightly bigger than your lab. Give ita StandardMaterial and a small amount of .emissiveColor... and maybe a .diffuseTexture of hardwoodfloor.jpg!  But let's get back to talking about lights.
-
-Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you want but know that a single StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
+Lights are used to produce the diffuse and specular color received by each pixel. This color is then used by materials to determine the final color of every pixel.  Babylon.js allows you to create and register as many lights as you choose, but know that a single StandardMaterial can only handle 4 simultaneous lights (the first four enabled lights of the scene's lights list).
 
 During this tutorial, I will show you how to use every kind of light that is supported by babylon.js.
 
 ## Activating/Deactivating Lights ##
 
-Every light can be activated or deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light... using the *intensity* property. It takes a floating point number in the range of 0 to *.  You might want to keep the intensity property values set below 2 for beginner experimenting.
+Every light can be activated or deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light by using the *intensity* property. It uses a floating point value (such as 1.5). An example near the end of this tutorial shows how to use both the *intensity* property and the *setEnabled()* method.
 
-Here we go... with our 4 cool Babylon.js light types:
+Here we go... with our 4 cool babylon.js light types:
 
 
 - **The Point Light**
@@ -59,7 +51,7 @@ _Red diffuse directional light with white specular_
 
 A spot light is defined by a position (2nd arg), a direction (3rd arg), an angle (4th arg), and an exponent (5th arg). These values define a cone of light starting from the position, emitting toward the direction. 
 
-The angle defines the size (field of illumination) of the spotlight's conical beam (in radians), and the exponent defines the speed of the decay of the light with distance (the light's 'reach distance' or 'falloff rate').  And just like the other lights, you can control the color of the light with the *diffuse* and *specular* properties:
+The angle defines the size (field of illumination) of the spotlight's conical beam (in radians), and the exponent defines the speed of the decay of the light with distance (the light's 'reach distance' or 'falloff rate').  Just like the other lights, you can control the color of the light with the *diffuse* and *specular* properties:
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/7723.image_5F00_thumb_5F00_11F5CA14.png)
 
@@ -79,9 +71,9 @@ _A red diffuse spot light with white specular, a 0.8 radians-wide cone, and an e
 
 A hemispheric light is an easy way to simulate realistic ambient environment light. A hemispheric light is defined by a direction to the sky (the 2nd arg in the constructor) and by 3 colors: one for the diffuse (the sky color - for pixels/faces facing upward), one for the ground (the color for pixels/faces facing downward), and one for the specular.
 
-NOTE: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to ANY direction.  So my use of 'upward' and 'downward' could be ANY direction as well.  They are dependent upon your choice for that 'direction to the sky'.  Babylon.js lets you operate in a 'topsy-turvy' world, if you so choose.  
+NOTE: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to any direction.  So, my use of 'upward' and 'downward' could be any direction as well.  They are dependent upon your choice for that 'direction to the sky'.  
 
-Now back to creating the interesting hemispheric light:
+Now, back to creating the interesting hemispheric light:
 
 ```javascript
 var light0 = new BABYLON.HemisphericLight("Hemi0", new BABYLON.Vector3(0, 1, 0), scene);
@@ -94,18 +86,29 @@ light0.groundColor = new BABYLON.Color3(0, 0, 0);
 
 _White/black hemispheric light - upward pixels white (diffuse), downward pixels black (groundColor)_
 
-Currently, we do not have a top-notch demo with source code for all the Babylon.js lights.  But one is being written right this very minute!  Check back soon!
+Our [web site](http://www.babylonjs.com/) has a nice lights demo in the Features Tests section, and the source code to its scene creation function... can be found [right here](https://github.com/BabylonJS/Babylon.js/blob/master/Samples/Scenes/Customs/lights_test.js).  Use this function along with the basic scene knowledge you have gathered in previous tutorials, and you can experiment with our lights feature test... at home.
+
+You may want to click the 'raw' button before highlighting and copying that function.  Then you can paste a copy into a text editor, and maybe save it as  'scene_tuto.js' (see tutorial #2 for a reminder).  Remember to change the line in your basic scene... 
+
+```javascript
+scene = createSceneTuto(engine);
+```
+to instead be...
+
+```javascript
+scene = CreateLightsTestScene(engine);
+```
 
 ### Extra Information About Babylon.js One-Line Constructors: ###
-Here is an example of a BabylonJS One-Line Constructor:
+Here is an example of a babylon.js one-line constructor:
 ```javascript
 var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new BABYLON.Vector3(0, -1, 0), 0.8, 2, scene);
 ```
-That ONE-LINE is all it takes to create a spot light.  We want Babylon.js scene item creation... to be as quick and simple as possible.  We also want the scene item to be SEEN/OPERATING with just one line of programming.  The Spot Light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in ONE LINE of code.  Each 'arg' of the one-line constructor... is setting a 'necessary initial property' on the scene item. By doing that, we KNOW that it will turn-on/operate with JUST that one line.
+That one-line is all it takes to create a spot light.  We want babylon.js scene item creation... to be as quick and simple as possible.  We also want the scene item to be seen/operating with just one line of programming.  The spot light is a rather powerful scene item, and it takes quite a few arguments (args) in the constructor... in order for it to appear and operate in one line of code.  Each 'arg' of the one-line constructor is setting a 'necessary initial property' on the scene item. By doing that, we know that it will turn-on/operate with just that one line.
 
-There are some properties which we set... 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' FOR you.  We also call the light's *setEnabled(true)* method.
+There are some properties which we set 'behind-the-scenes'.  One such property is *intensity*.  We 'default' that property to a float 1.0 value.  We set that 'necessary initial property' for you.  We also call the light's *setEnabled(true)* method.
 
-I want you to know two important things.  First, ALL properties on a spot light or ANY Babylon.js scene item, can be set AFTER the object has been constructed.  Second, if you so choose, you can null-out the args in the one-line constructor, and then set all the initial necessary properties YOURSELF... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
+I want you to know two important things.  First, all properties on a spot light or on any babylon.js scene item... can be set after the object has been constructed.  Second, if you so choose, you can null-out (set to zero/empty) the args in the one-line constructor, and then set all of the necessary initial properties yourself... property by property.  You have already seen the fast/simple way to construct the spot light scene item.  Below is an example of the slower and less-simple way to construct a spot light.
 
 ```javascript
 var light0 = new BABYLON.SpotLight("", new BABYLON.Vector3.Zero(), new BABYLON.Vector3.Zero(), 0, 0, scene);
@@ -119,9 +122,9 @@ light0.diffuse = new BABYLON.Color3(1, 1, 1);
 light0.specular = new BABYLON.Color3(1, 1, 1);
 light0.setEnabled(1);
 ```
-Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you CAN do constructing in this way, if you so choose.
+Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you can do constructing in this way, if you so choose.
 
 ## Next Step ##
-With the use of Babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can ANIMATE light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
+With the use of babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can animate light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
-Guess what!  The NEXT tutorial... is about ANIMATION! [Click this and LET'S GO!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
+Guess what!  The next tutorial... is about animation! [Click this and let's go!](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
