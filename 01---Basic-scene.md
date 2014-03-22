@@ -5,12 +5,12 @@ In this tutorial, we are going to create a basic 3D scene with BabylonJS.
 _Final result_
 
 ## How can I do this ?
-You can develop this scene very easily in 2 simple step.
+You can develop this scene very easily in 2 simple steps.
 
 Before you start, be sure to have a WebGL compatible browser (e.g. “IE 11” on Windows 8.1).
 
 
-### The web part
+### The Web Part
 First of all, create a basic HTML5 web page (Visual Studio is your friend):
 
 ```html
@@ -25,7 +25,7 @@ First of all, create a basic HTML5 web page (Visual Studio is your friend):
 </html>
 ```
 
-Then add a canvas element to the scene and a bit of CSS. This canvas is an HTML5 element, wich will be used to draw our scene.
+Then add a canvas element to the scene and a bit of CSS. The canvas is an HTML5 element, which will be used to draw our scene.
 * In the ```<body>``` part:
 ```html
 <div id="rootDiv">
@@ -46,15 +46,15 @@ Then add a canvas element to the scene and a bit of CSS. This canvas is an HTML5
 </style>
 ```
 
-### The JavaScript part
+### The JavaScript Part
 Now we have an empty web page, ready to display 3D! Let magic happen by adding the Babylon JavaScript source code in the ```<head>``` section:
 ```javascript
 <script src="babylon.js"></script>
 <script src="hand.js"></script>
 ```
-(if you don't already got those files, you can find them here: https://github.com/BabylonJS/Babylon.js, and here: http://handjs.codeplex.com/)
+(if you don't already have those files, you can find them here: https://github.com/BabylonJS/Babylon.js, and here: http://handjs.codeplex.com/)
 
-Then finally, at the end of our web page(after```</body>```, load the engine and create your scene! A scene is composed by:
+Then finally, at the end of our web page(after```</body>```, load the engine and create your scene! A scene is composed of:
 * The Babylon engine
 * A scene object
 * A camera
@@ -67,7 +67,7 @@ Loading the engine…
 
 <script type="text/javascript">
 
-  // Get the Canvas element from our HTML below
+  // Get the canvas element from our HTML below
   var canvas = document.getElementById("renderCanvas");
   // Load BABYLON 3D engine
   var engine = new BABYLON.Engine(canvas, true);
