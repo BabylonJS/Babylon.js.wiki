@@ -1,12 +1,12 @@
 ## What you could expect
-This time you are going to learn how to move and rotate any kind of objects that you created in our last tutorial.
+This time you are going to learn how to scale and rotate any kind of objects that you created in our last tutorial.
 ![Elements](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03.png)
 
 _Final result_
 
 ## How can I do this ?
-For this scene, we won’t change anything in the structure: changes are only on the scene file, in the function called “createSceneTuto”.
-As usual, we are beginning the function by writing basic elements of a scene:
+For this scene, we won’t change anything in the structure: changes are only done to the scene file, in the function called “createSceneTuto”.
+As usual, we are beginning the function by writing the basic elements of a scene:
 ```javascript
 function createSceneTuto(engine) {
     var scene = new BABYLON.Scene(engine);
@@ -14,16 +14,16 @@ function createSceneTuto(engine) {
     var camera = new BABYLON.ArcRotateCamera("Camera", 0, 0.8, 100, new BABYLON.Vector3.Zero(), scene);
 ```
 
-Then create as much boxes as you want:
+Then create as many boxes as you want:
 ```javascript
-//Creation of 3 boxs and 2 spheres
+//Creation of 3 boxes and 2 spheres
     var box1 = BABYLON.Mesh.CreateBox("Box1", 6.0, scene);
     var box2 = BABYLON.Mesh.CreateBox("Box2", 6.0, scene);
     var box3 = BABYLON.Mesh.CreateBox("Box3", 6.0, scene);
 	[…]
 ```
 
-As we seen earlier, you can now position all the boxes on the scene
+As we saw earlier, you can now position all the boxes in the scene
 ```javascript
 //Positioning the boxes
 box1.position = new BABYLON.Vector3(-20,0,0);
@@ -31,7 +31,7 @@ box2.position.x = -10; // same as: box2.position = new BABYLON.Vector3(-20,0,0);
 box3.position.x = 0;
 ```
 
-And now, with the same ease of coding, you can rotate on all axes, and rescale in any size! For example:
+And now, with the same ease of coding, you can rotate on all axes, and scale to any size! For example:
 * Rotation (angles are in radians)
 ```javascript
     //Rotate the box around the x axis
@@ -47,9 +47,9 @@ And now, with the same ease of coding, you can rotate on all axes, and rescale i
     box3.scaling.x = 2;
 ```
 
-Another Babylon’s feature is moving an object, relatively to another by creating a link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will be combined with the child’s transformations.
+Another Babylon feature is moving an object, relatively to another, by creating a link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will also be applied to the child’s transformations.
 ```javascript
-//Positioning the box3 relative to the box1
+//Positioning box3 relative to box1
     box3.parent = box1;
     box3.position.z = -10;
 ```
@@ -63,6 +63,6 @@ All rotations, or translations/positions made after assigning a parent to a chil
 Basically in simple terms, don't rotate or move a child until after you've assigned it to the parent, and keep in mind that additional rotations will be in relation to the parent after the parent rotations are applied to the child.
 
 ## Next step
-Now you know how to create and move object on a scene, but all your meshes looks the same way…! Not for long if you read next tutorial about textures.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
+Now you know how to create and move objects in a scene, but all your meshes have the same 'skin'! Not for long if you read the next tutorial about materials and textures.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03 - Rotation and scaling.zip)
