@@ -63,6 +63,6 @@ All rotations, or translations/positions made after assigning a parent to a chil
 Basically in simple terms, don't rotate or move a child until after you've assigned it to the parent, and keep in mind that additional rotations will be in relation to the parent after the parent rotations are applied to the child.
 
 ## Next step
-Now you know how to create and move objects in a scene, but all your meshes have the same 'skin'! Not for long if you read the next tutorial about materials and textures.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
+Now you know how to create and move objects in a scene, but all your meshes have the same 'skin'! Not for long if you read the next tutorial about materials.  [Go to Tuto 04](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03 - Rotation and scaling.zip)
