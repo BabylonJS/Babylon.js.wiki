@@ -15,8 +15,8 @@ During this tutorial, I will show you how to use every kind of light that is sup
 
 Every light can be activated or deactivated by calling its *setEnabled(true/false)* method.  You can also control the global intensity of any light by using the *intensity* property. It uses a floating point value (such as 1.5). An example near the end of this tutorial shows how to use both the *intensity* property and the *setEnabled()* method.
 
+## Lights types##
 Here we go... with our 4 cool babylon.js light types:
-
 
 - **The Point Light**
 
@@ -113,7 +113,7 @@ to instead be...
 scene = CreateLightsTestScene(engine);
 ```
 
-### Extra Information About Babylon.js One-Line Constructors: ###
+## Extra Information About Babylon.js One-Line Constructors: ##
 Here is an example of a babylon.js one-line constructor:
 ```javascript
 var light0 = new BABYLON.SpotLight("Spot0", new BABYLON.Vector3(0, 30, -10), new BABYLON.Vector3(0, -1, 0), 0.8, 2, scene);
