@@ -35,7 +35,7 @@ _Red diffuse point light with white specular_
 
 - **The Directional Light**
 
-A directional light is defined by a direction (what a surprise!). The light is emitted from everywhere... toward a specific direction, and has an infinite range.  Like a point light, you can control the color of the light with the *diffuse* and *specular* properties:
+A directional light is defined by a direction (what a surprise!). The light is emitted from everywhere... toward a specific direction, and has an infinite range.  By default, the directional light is created at origin (0,0,0) position.  Like a point light, you can control the color of the light with the *diffuse* and *specular* properties:
 
 ```javascript
 var light0 = new BABYLON.DirectionalLight("Dir0", new BABYLON.Vector3(0, -1, 0), scene);
@@ -47,11 +47,25 @@ light0.specular = new BABYLON.Color3(1, 1, 1);
 
 _Red diffuse directional light with white specular_
 
+Note: The _direction_ property can be somewhat confusing, and it has one unique rule.  Think of a light's _direction_ as a position or location in space. If you want your light's direction to aim-at scene location (-5, 10, 15), you can set it to that value... in its constructor:
+```javascript
+var light0 = new BABYLON.DirectionalLight("Dir0", new BABYLON.Vector3(-5, 10, 15), scene);
+```
+Or, you can do it later, with:
+```javascript
+light0.direction = new BABYLON.Vector3(-5, 10, 15);
+```
+Considering that the _direction_ property is really a location or position, you can actually aim it directly at a mesh that you want to light-up:
+```javascript
+light0.direction = myMesh.position;
+```
+Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information applies to all babylon.js lights that use the _direction_ property.
+
 - **The Spot Light**
 
 A spot light is defined by a position (2nd arg), a direction (3rd arg), an angle (4th arg), and an exponent (5th arg). These values define a cone of light starting from the position, emitting toward the direction. 
 
-The angle defines the size (field of illumination) of the spotlight's conical beam (in radians), and the exponent defines the speed of the decay of the light with distance (the light's 'reach distance' or 'falloff rate').  Just like the other lights, you can control the color of the light with the *diffuse* and *specular* properties:
+The angle defines the size (field of illumination) of the spotlight's conical beam (in radians), and the exponent defines the speed of the decay of the light with distance (the light's 'reach distance').  Just like the other lights, you can control the color of the light with the *diffuse* and *specular* properties:
 
 ![](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/7723.image_5F00_thumb_5F00_11F5CA14.png)
 
@@ -71,7 +85,7 @@ _A red diffuse spot light with white specular, a 0.8 radians-wide cone, and an e
 
 A hemispheric light is an easy way to simulate realistic ambient environment light. A hemispheric light is defined by a direction to the sky (the 2nd arg in the constructor) and by 3 colors: one for the diffuse (the sky color - for pixels/faces facing upward), one for the ground (the color for pixels/faces facing downward), and one for the specular.
 
-NOTE: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to any direction.  So, my use of 'upward' and 'downward' could be any direction as well.  They are dependent upon your choice for that 'direction to the sky'.  
+Note: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to any direction.  So, my use of 'upward' and 'downward' could be any direction as well.  They are dependent upon your choice for that 'direction to the sky'.  
 
 Now, back to creating the interesting hemispheric light:
 
