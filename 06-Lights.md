@@ -47,7 +47,7 @@ light0.specular = new BABYLON.Color3(1, 1, 1);
 
 _Red diffuse directional light with white specular_
 
-Note: The _direction_ property can be somewhat confusing, and it has one unique rule.  Think of a light's _direction_ as a position or location in space. If you want your light's direction to aim-at scene location (-5, 10, 15), you can set it to that value... in its constructor:
+Note: The _direction_ property can be somewhat confusing, and it has one unique rule.  Think of a light's _direction_ as a location in space. If you want your light's direction to aim-at scene location (-5, 10, 15), you can set it to that value... in its constructor:
 ```javascript
 var light0 = new BABYLON.DirectionalLight("Dir0", new BABYLON.Vector3(-5, 10, 15), scene);
 ```
