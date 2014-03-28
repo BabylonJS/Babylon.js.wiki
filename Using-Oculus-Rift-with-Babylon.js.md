@@ -28,7 +28,7 @@ The ```BABYLON.OculusOrientedCamera.BuildOculusStereoCamera``` function takes th
 * Initial Oculus Rift settings. If undefined, Babylon.js will use default values: ```BABYLON.OculusController.CameraSettings_OculusRiftDevKit2013_Metric```
 
 ### Complete sample
-Here is a complete sample that load the Espilit demo and introduce an Oculus Rift camera:
+Here is a complete sample that loads the Espilit demo and introduces an Oculus Rift camera:
 ```javascript
 document.addEventListener("DOMContentLoaded", function () {
     onload();
