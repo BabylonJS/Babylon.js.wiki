@@ -138,6 +138,20 @@ light0.setEnabled(1);
 ```
 Using this 'long method' of scene item constructing... is rarely necessary or wanted.  But we thought you should know that you can do constructing in this way, if you so choose.
 
+## Normals and Backfaces - Seeing the Light: ##
+You may have heard words like '_normals_' and '_backfaces_' spoken or written, during your 3D travels.  We will not be deeply examining those two terms in this tutorial, but I am going to try to explain how normals and backfaces... affect lights.  
+
+The picture below will help you understand how lights interact with normals and backfaces.  The picture shows two planes and two lights.  One light is a spot light, the other is a point light.  The arrows show the direction of the lighting normals, and these arrows are not visible in a standard scene.  They are used in the picture to help illustrate the concept of normals, as are the diamond and cone shapes for the two lights.  Let's look at the picture carefully.
+
+![](http://urbanproductions.com/wingy/babylon/misc/normals03.jpg)
+ _A blue back-faced plane and a blue front-faced plane, with a spot light and point light_
+
+As you can see, when a standard babylon.js plane has its backface lit (the left plane), the lights have no affect, because its normals are not facing toward the lights.  Conversely, when a standard plane has its frontface lit (the right plane), both lights work perfectly to light the plane, because its normals are facing toward the lights.  
+
+It is also interesting to note that neither plane blocks the lights.  You can see that the arrows on the left plane, are lit by the lights. The plane is not blocking the light rays.  The only way that any mesh can block light rays in babylon.js, is with the use of a ShadowGenerator or two.  The tutorial about shadows... is number 17 in the babylon.js basic series of tutorials.  
+
+As a last note, I want you to know that the left plane's material.backFaceCulling = false.  Whether it is set to true or false, there will be no change in how lights affect backfaces.  The lights are primarily concerned about the direction of the lighting normals (the arrows).  The standard babylon.js plane (and ground) has its lighting normals aimed toward the frontface.
+
 ## Next Step ##
 With the use of babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can animate light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
