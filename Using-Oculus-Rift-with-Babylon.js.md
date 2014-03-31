@@ -12,7 +12,7 @@ To be able to explore your scene using your Oculus Rift, you just have to add on
 ```javascript
 var originCamera = scene.activeCamera;
 BABYLON.OculusOrientedCamera.BuildOculusStereoCamera(scene, "Oculus", canvas, originCamera.minZ,
-originCamera.maxZ, originCamera.position, { yaw: 3, pitch: 0, roll: 0 }, true, true, true);
+originCamera.maxZ, originCamera.position, { yaw: 3, pitch: 0, roll: 0 }, false, true, true);
 ```
 
 The ```BABYLON.OculusOrientedCamera.BuildOculusStereoCamera``` function takes the following parameters:
