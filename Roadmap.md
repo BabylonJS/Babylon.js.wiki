@@ -1,14 +1,7 @@
 Here are the next updates we will *probably* add to babylon.js:
 
-* v1.10.0:
- * New FBX exporter
- * New plugin system for importing scene
- * New Collada importer plugin
- * Babylon exporter into 3ds Max
- * Axis display per mesh
- * Merge meshes
- * Visibility per camera
- * DDS support
+* v1.11.0:
+ * Color3 interpolator
 * vNext:
  * Position paths
  * Sprites collisions
