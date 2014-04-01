@@ -28,6 +28,8 @@ To go further, you can also have a look to [tutorials](https://github.com/Babylo
 5. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
 6. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
 7. [How to create your own file importer](https://github.com/BabylonJS/Babylon.js/wiki/Creating-your-own-file-importer)
+8. [How to use OculusOrientedCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-Oculus-Rift-with-Babylon.js)
+9. [How to use VirtualJoysticksCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-VirtualJoysticksCamera-with-Babylon.js)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
