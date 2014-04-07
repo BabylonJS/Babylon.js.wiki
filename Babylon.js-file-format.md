@@ -54,6 +54,8 @@ A camera is defined by the following JSON:
 
     "id": string,
 
+    "tags": string,
+
     "parentId": string,
 
     "lockedTargetId": string,
@@ -99,6 +101,8 @@ A light is defined by the following JSON:
 
     "id": string,
 
+    "tags": string,
+
     "type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
 
     "position": vector3,
@@ -127,6 +131,8 @@ A material is defined by the following JSON:
     "name": string,
 
     "id": string,
+
+    "tags": string,
 
     "ambient": color3,
 
@@ -204,6 +210,8 @@ A multiMaterial is defined by the following JSON:
 
     "id": string,
 
+    "tags": string,
+
     "materials": array of int (which are the indices of refered materials)
 
 }
@@ -216,6 +224,8 @@ A mesh is defined by the following JSON:
     "name": string,
 
     "id": string,
+
+    "tags": string,
 
     "parentId": string,
 
