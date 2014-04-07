@@ -59,7 +59,7 @@ Considering that the _direction_ property is really a location or position, you 
 ```javascript
 light0.direction = myMesh.position;
 ```
-Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information applies to all babylon.js lights that use the _direction_ property.
+Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information also applies to the babylon.js spotlight, which we are about to talk about.
 
 - **The Spot Light**
 
@@ -85,9 +85,9 @@ _A red diffuse spot light with white specular, a 0.8 radians-wide cone, and an e
 
 A hemispheric light is an easy way to simulate realistic ambient environment light. A hemispheric light is defined by a direction to the sky (the 2nd arg in the constructor) and by 3 colors: one for the diffuse (the sky color - for pixels/faces facing upward), one for the ground (the color for pixels/faces facing downward), and one for the specular.
 
-Note: Above, I used the terms 'upward' and 'downward'.  But keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to any direction.  So, my use of 'upward' and 'downward' could be any direction as well.  They are dependent upon your choice for that 'direction to the sky'.  
+Above, I used the terms 'upward' and 'downward', but keep in mind that the direction to the sky (the 2nd arg in the constructor) can be set to any direction.  The direction to the sky is often straight upward (0, 1, 0). We are simulating light from a cloudy sky, but even on cloudy days, the sun crosses the sky above the clouds.  So, you could tilt this light slightly toward the east for cloudy morning skies, and slightly toward the west for cloudy evening skies.  This is a soft light that cannot produce shadows.
 
-Now, back to creating the interesting hemispheric light:
+Now, back to creating the useful and interesting hemispheric light:
 
 ```javascript
 var light0 = new BABYLON.HemisphericLight("Hemi0", new BABYLON.Vector3(0, 1, 0), scene);
