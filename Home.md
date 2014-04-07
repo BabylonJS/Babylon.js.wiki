@@ -1,7 +1,7 @@
 Welcome to the Babylon.js wiki!
 
 
-First of all, please use the official forum for your questions/thoughs: http://www.html5gamedevs.com/forum/16-babylonjs
+First of all, please use the official forum for your questions/thoughts: http://www.html5gamedevs.com/forum/16-babylonjs
 
 To discover what is Babylon.js, you should first read this blog post: [Introducing babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
 
@@ -18,7 +18,7 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 11. [Using WebGL to create games for the Windows Store](http://blogs.msdn.com/b/davrous/archive/2013/11/19/using-webgl-to-create-games-for-the-windows-store.aspx)
 12. [Designers: test & create your WebGL 3D worlds inside the Babylon.JS Sandbox & Editor](http://blogs.msdn.com/b/davrous/archive/2013/12/17/designers-test-amp-create-your-webgl-3d-worlds-inside-the-babylon-js-sandbox-amp-editor.aspx)
 
-To go further, you can also have a look to [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
+To go further, you can also have a look at [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
 # Advanced features
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
@@ -34,7 +34,7 @@ To go further, you can also have a look to [tutorials](https://github.com/Babylo
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
 
-If you are interested by the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format)
+If you are interested in the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format)
 
 If you want to contribute, please read the [naming conventions](https://github.com/BabylonJS/Babylon.js/wiki/Naming-convention)
 
