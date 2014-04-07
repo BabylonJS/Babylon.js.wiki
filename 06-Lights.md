@@ -59,7 +59,7 @@ Considering that the _direction_ property is really a location or position, you 
 ```javascript
 light0.direction = myMesh.position;
 ```
-Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information also applies to the babylon.js spotlight, which we are about to talk about.
+Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information also applies to the babylon.js spot light, which we are about to talk about.
 
 - **The Spot Light**
 
