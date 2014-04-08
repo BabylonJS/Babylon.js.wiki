@@ -49,7 +49,7 @@ Much information is in the parameters:
   * BABYLON.Animation.ANIMATIONTYPE_VECTOR3
   * BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
-5.Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it stop, will it start reversing, will it begin again, etc.):
+5. Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it continue on, will it begin again, will it stop at the last key value, etc.):
 
 * Use previous values and increment it: BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
 * Restart from initial value: BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
