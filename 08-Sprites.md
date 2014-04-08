@@ -68,7 +68,7 @@ Here is what a complete sprite image looks like:
 ![Elements](http://www.babylonjs.com/tutorials/08 - Sprites/08-2.png)
 
 This will animate our players in more than 40 positions, depending upon the situation (walking, jumping,…). Babylon's engine is automatically reading sprites on more than one line, so the engine does the work for you :)
- 
+
 If you want to begin the animation, simply call this function:
 ```javascript
 player.playAnimation(0, 40, true, 100);
