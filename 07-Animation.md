@@ -45,9 +45,9 @@ Much information is in the parameters:
 
 4. Type of change. Here you decide and enter what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
-  * BABYLON.Animation.ANIMATIONTYPE_FLOAT
-  * BABYLON.Animation.ANIMATIONTYPE_VECTOR3
-  * BABYLON.Animation.ANIMATIONTYPE_QUATERNION
+  - BABYLON.Animation.ANIMATIONTYPE_FLOAT
+  - BABYLON.Animation.ANIMATIONTYPE_VECTOR3
+  - BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
 5. Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it continue on, will it begin again, will it stop at the last key value, etc.):
 
