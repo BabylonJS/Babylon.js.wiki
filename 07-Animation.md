@@ -12,6 +12,7 @@ There are two different ways of doing animations in your scene. The first possib
 **1 - Basic animation**
 
 The animation is based on objects called Animation (!!). An Animation is defined by various properties and a collection of keys. Every key represents the value of the Animation at that key's given time.
+
 To achieve today’s animated scene, we begin by creating our environment:
 
 ```javascript
@@ -37,19 +38,19 @@ BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
 
 Much information is in the parameters:
 
-1. Name of this animation, nothing more.
+Parameter 1 - Name of this animation, nothing more.
 
-2. The property concerned. This can be any mesh property, depending upon what you want to change. Here we want to scale an object on the X axis, so it will be “scaling.x”.
+Parameter 2 - The property concerned. This can be any mesh property, depending upon what you want to change. Here we want to scale an object on the X axis, so it will be “scaling.x”.
 
-3. Frames per second requested: highest FPS possible in this animation.
+Parameter 3 - Frames per second requested: highest FPS possible in this animation.
 
-4. Type of change. Here you decide and enter what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
+Parameter 4 - Type of change. Here you decide and enter what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
   - BABYLON.Animation.ANIMATIONTYPE_FLOAT
   - BABYLON.Animation.ANIMATIONTYPE_VECTOR3
   - BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
-5. Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it continue on, will it begin again, will it stop at the last key value, etc.):
+Parameter 5. Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it continue on, will it begin again, will it stop at the last key value, etc.):
 
 * Use previous values and increment it: BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
 * Restart from initial value: BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
@@ -131,7 +132,7 @@ scene.registerBeforeRender(function () {
 
 This function can be very useful for complex animation like games, where characters have to move depending on many parameters.
 
-Don’t hesitate to combine these two types of animations: if well done, it’s very powerful.
+Don’t hesitate to combine these two types of animations. If well done, it’s very powerful.
 
 
 ## Next step
