@@ -71,14 +71,14 @@ This will animate our players in more than 40 positions, depending upon the situ
 
 If you want to begin the animation, simply call this function:
 ```javascript
-player.playAnimation(0, 40, true, 100);
+player.playAnimation(0, 43, true, 100);
 ```
 
-By calling « playAnimation » with those parameters, our player will be animated from frame 0 to frame 40. The third parameter is indicating if this animation will loop or not. And the last parameter is the delay between the frames (the smaller it is, the faster the animation).
+By calling « playAnimation » with those parameters, our player will be animated from frame 0 to frame 43. The third parameter is indicating if this animation will loop or not. And the last parameter is the delay between the frames (the smaller it is, the faster the animation).
 
 Finally, if you want to go to a specific image (e.g. the last one, when the character is not moving), just call:
 ```javascript
-player.cellIndex = 40;
+player.cellIndex = 44;
 ```
 
 ## Next step
