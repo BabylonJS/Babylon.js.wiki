@@ -47,20 +47,6 @@ light0.specular = new BABYLON.Color3(1, 1, 1);
 
 _Red diffuse directional light with white specular_
 
-Note: The _direction_ property can be somewhat confusing, and it has one unique rule.  Think of a light's _direction_ as a location in space. If you want your light's direction to aim-at scene location (-5, 10, 15), you can set it to that value... in its constructor:
-```javascript
-var light0 = new BABYLON.DirectionalLight("Dir0", new BABYLON.Vector3(-5, 10, 15), scene);
-```
-Or, you can do it later, with:
-```javascript
-light0.direction = new BABYLON.Vector3(-5, 10, 15);
-```
-Considering that the _direction_ property is really a location or position, you can actually aim it directly at a mesh that you want to light-up:
-```javascript
-light0.direction = myMesh.position;
-```
-Now for that unique [OpenGL] rule. Any light that uses a _direction_ property **must not** set that direction to (0,0,0).  The _direction_ property needs some 'magnitude'.  That is why our DirectionalLight constructor above, sets direction to (0, -1, 0).  To summarize, a light's **position** can be at (0,0,0), but **do not set its direction to (0,0,0)**.  If you do, the light will not turn-on.  This information also applies to the babylon.js spot light, which we are about to talk about.
-
 - **The Spot Light**
 
 A spot light is defined by a position (2nd arg), a direction (3rd arg), an angle (4th arg), and an exponent (5th arg). These values define a cone of light starting from the position, emitting toward the direction. 
