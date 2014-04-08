@@ -1,5 +1,5 @@
 ## What you could expect
-Your scene is beginning to look great, but it is very static. To put dynamic in it, we are going to learn how to move your meshes as you decide.
+Your scene is beginning to look great, but it is very static. To put dynamics in it, we are going to learn how to tell your computer to move your meshes in any way you choose.
 
 ![Elements](http://www.babylonjs.com/tutorials/07 - Animation/07.png)
 
@@ -7,19 +7,19 @@ _Final result_
 
 ## How can I do this ?
 
-There is two different ways of doing animations in your scene. The first possibility is to define a collection of keys and saying your object situation at each key. The second one is for more complex animations, when you change animation code at run time.
+There are two different ways of doing animations in your scene. The first possibility is to define a collection of keys and defining your object's situation at each key. The second possibility is for more complex animations, when you change animation code at run time.
 
 **1 - Basic animation**
 
-The animation is based on objects called Animation (!!). An Animation is defined by various properties and a collection of keys. Every key represents the value of the Animation at a given time.
-To achieve our today’s scene, we begin by creating our environment:
+The animation is based on objects called Animation (!!). An Animation is defined by various properties and a collection of keys. Every key represents the value of the Animation at that key's given time.
+To achieve today’s animated scene, we begin by creating our environment:
 
 ```javascript
 function createSceneTuto(engine) {
     //Basic scene
     //As usual: [scene, light, camera]
     
-    //Creation of sphere
+    //Create a box
     var box1 = BABYLON.Mesh.CreateBox("Box1", 10.0, scene);
     box1.position.x = -20;
 ```
@@ -35,21 +35,21 @@ BABYLON.Animation.ANIMATIONTYPE_FLOAT,
 BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
 ```
 
-Many information are in the parameters:
+Much information is in the parameters:
 
 1. Name of this animation, nothing more.
 
-1. The property concerned. This can be any mesh property, depending of what you want to change. Here we want to scale an object on X axis, so it will be “scaling.x”.
+2. The property concerned. This can be any mesh property, depending upon what you want to change. Here we want to scale an object on the X axis, so it will be “scaling.x”.
 
-1. Frame per second requested: highest FPS possible in this animation
+3. Frames per second requested: highest FPS possible in this animation.
 
-1. Type of this change. Here you say what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
+4. Type of change. Here you decide and enter what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
   * BABYLON.Animation.ANIMATIONTYPE_FLOAT
   * BABYLON.Animation.ANIMATIONTYPE_VECTOR3
   * BABYLON.Animation.ANIMATIONTYPE_QUATERNION
 
-5.Finally, you have to advise what kind of behavior this animation will take at their upper limit:
+5.Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it stop, will it start reversing, will it begin again, etc.):
 
 * Use previous values and increment it: BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
 * Restart from initial value: BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
@@ -80,7 +80,7 @@ var keys = [];
     });
 ```
 
-Next, two important step:
+Next, two important steps:
 * Adding the animation array to the animation object:
 
 ```javascript
@@ -96,15 +96,15 @@ Finally, you can launch your animation in one line of code, at any time in your 
 ```javascript
 scene.beginAnimation(box1, 0, 100, true);
 ```
-You can also choose to only play a part of the animation (here from 0 to 100), and choose to loop this animation (here is true).
+You can also choose to only play a part of the animation (here from 0 to 100), and choose to loop this animation (That is what we did here, due to the 'BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE' we did earlier).
 
-And you are done! Don't hesitate to combine many animation for one object by pushing different transformation ;)
+And you are done! Don't hesitate to combine many animations for one mesh object... by creating more Animations and pushing them into the mesh's _animation_ property. ;)  We have now completed an Animation for box1.scaling.x. Maybe now you want to build an Animation for box1.scaling.y, and really get box1 moving playfully.
 
 **2 - Controlling animations**
 
-Each animation has a property called ```currentFrame``` that indicates the current animation key.
+Each Animation has a property called ```currentFrame``` that indicates the current animation key.
 
-You can also define the functions used to interpolate between keys. By default these functions are the following:
+For advanced keyframe animation, you can also define the functions used to interpolate (transition) between keys. By default these functions are the following:
 
 ```
 BABYLON.Animation.prototype.floatInterpolateFunction = function (startValue, endValue, gradient) {
@@ -122,7 +122,7 @@ BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, e
 
 **3 - Complex animation**
 
-The complex animation let you choose everything at each frame of the animation (each tick). The code computed at run time must be located in this function:
+The complex animation lets you choose everything at each frame of the animation (each tick). The code computed at run time must be located in this function:
 ```javascript
 scene.registerBeforeRender(function () {
 	//Your code here
@@ -131,10 +131,10 @@ scene.registerBeforeRender(function () {
 
 This function can be very useful for complex animation like games, where characters have to move depending on many parameters.
 
-Don’t hesitate to combine those two types of animations: if well done it’s very powerful.
+Don’t hesitate to combine these two types of animations: if well done, it’s very powerful.
 
 
 ## Next step
-Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then go back to learn all about [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites).
+Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then come back and learn all about [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/07 - Animation/07 - Animation.zip)
