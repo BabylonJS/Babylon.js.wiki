@@ -2,6 +2,8 @@ If you want to merge meshes into a new one, you can use the following code:
 
 Note: Careful, when you merge cloned mesh, you need to update the world matrix of the mesh with computeWorldMatrix before calling the function.
 
+Note: This article covers the internal merging process. You can also use ```BABYLON.VertexData``` object for a simpler solution.
+
 ```Javascript
 var mergeMeshes = function (meshName, arrayObj, scene) {
     var arrayPos = [];
