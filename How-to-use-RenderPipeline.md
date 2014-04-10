@@ -34,7 +34,7 @@ Renders Pipelines are composed of serval classes.
 |**`disableEffectInPipeline(renderPipelineName, renderEffectName, cameras)`**|Disable an effect in a pipeline for a list(or unique) of cameras|
 |**`enableDisplayOnlyPass(renderPipelineName, passName, cameras)`**|Enable displaying of a specific pass used in a specific render pipeline, for a list(or unique) of cameras|
 |**`disableDisplayOnlyPass(renderPipelineName, passName, cameras)`**|Disable displaying of a specific pass used in a specific render pipeline, for a list(or unique) of cameras|
-|**`update`**|Update all the pipelines.|
+|**`update`**|Update all pipelines.|
 
 
 ### BABYLON.RenderPipeline
