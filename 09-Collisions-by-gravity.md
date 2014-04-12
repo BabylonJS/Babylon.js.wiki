@@ -1,5 +1,5 @@
 ## What you could expect
-Did you ever play to an FPS (First Person Shooter) game? We are to simulate the same camera movements: the camera is on the floor, in collision with the ground and any objects.
+Did you ever play a FPS (First Person Shooter) game? In this tutorial, we are going to simulate the same camera movements: the camera is on the floor, in collision with the ground, and potentially in collision with any objects in the scene.
 
 ![Elements](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09.png)
 
@@ -7,11 +7,11 @@ _Final result_
 
 ## How can I do this ?
 
-To replicate this movement, we have to do this in 3 simple steps:
+To replicate this movement, we have to do 3 simple steps:
 
 **1 - Define and apply gravity**
 
-The first thing to do is to define our gravity vector, defining the G force. In a classic world, on earth, the direction of the force of gravity is down on Y axis, but be free to change it!
+The first thing to do is to define our gravity vector, defining the G-force. In a classic world such as Earth, the direction of the force of gravity is down (negative) along the Y axis, but feel free to change it!
 ```javascript
 scene.gravity = new BABYLON.Vector3(0, -9.81, 0);
 ```
@@ -22,13 +22,13 @@ camera.applyGravity = true;
 ```
 
 
-**2 - Define ellipsoid**
+**2 - Define an ellipsoid**
 
-An important step is now to define the ellipsoid around our camera. This ellipsoid is representing our player’s dimensions: a collision event will be raised when a mesh will be in contact with this ellipsoid, preventing camera to be too close to this mesh:
+The next important step is to define the ellipsoid around our camera. This ellipsoid represents our player’s dimensions: a collision event will be raised when a mesh comes in contact with this ellipsoid, and preventing our camera from getting too close to this mesh:
 
 ![Ellipsoid](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09-1.jpg)
 
-This ellipsoid is the one by default, but changing values will make you taller, bigger, or smaller, thinner, depending of the axis.
+The _ellipsoid_ property on babylon.js cameras is default to size (0.5, 1, 0.5), but changing values will make you taller, bigger, smaller, thinner, it depends upon the adjusted axis.  In the example below, we will make our camera's ellipsoid a bit bigger than the default one:
 
 ```javascript
 //Set the ellipsoid around the camera (e.g. your player's size)
@@ -38,26 +38,25 @@ camera.ellipsoid = new BABYLON.Vector3(1, 1, 1);
 
 **3 - Apply collision**
 
-Finally, when those previous elements are ready, we just have to declare that we are interested in collisions:
+Once you have those previous settings completed, our final step is to declare that we are interested in sensing collisions in our scene:
+
 ```javascript
 // Enable Collisions
 scene.collisionsEnabled = true;
 ```
 
-And what are the meshes which could be in collision with our camera:
+And declare which meshes could be in collision with our camera:
 ```javascript
 ground.checkCollisions = true;
 box.checkCollisions = true;
 ```
 
-That’s it!
+That’s it!  Easy!
 
-Now, your camera is going to fall on y-axis until it collide our ground.
-
-
+Now, your camera is going to fall on the y-axis until it collides with the ground.  And, your camera will collide with the box when you move it too near to it.
 
 
 ## Next step
-Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh? Because this is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
+Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh?  Good, because that is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
 
 Download source code [HERE](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09 - Collisions Gravity.zip)
