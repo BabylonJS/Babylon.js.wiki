@@ -24,7 +24,7 @@ camera.applyGravity = true;
 
 **2 - Define an ellipsoid**
 
-The next important step is to define the ellipsoid around our camera. This ellipsoid represents our player’s dimensions: a collision event will be raised when a mesh comes in contact with this ellipsoid, and preventing our camera from getting too close to this mesh:
+The next important step is to define the ellipsoid around our camera. This ellipsoid represents our player’s dimensions: a collision event will be raised when a mesh comes in contact with this ellipsoid, preventing our camera from getting too close to this mesh:
 
 ![Ellipsoid](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09-1.jpg)
 
