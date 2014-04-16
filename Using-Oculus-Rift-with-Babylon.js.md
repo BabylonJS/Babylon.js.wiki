@@ -7,7 +7,7 @@ This driver simulates Device Orientation events from Oculus Rift data. So every 
 
 ### Using the BABYLON.OculusOrientedCamera camera
 
-To be able to explore your scene using your Oculus Rift, you just have to add only one line of code to your babylon.js project. For instance, here is how you can create an ```BABYLON.OculusOrientedCamera``` from a ```BABYLON.FreeCamera```:
+To be able to explore your scene using your Oculus Rift, you just have to add only two lines of code to your babylon.js project. For instance, here is how you can create an ```BABYLON.OculusOrientedCamera``` from a ```BABYLON.FreeCamera```:
 
 ```javascript
 var originCamera = scene.activeCamera;
