@@ -1,6 +1,6 @@
-# How to use Render Pipeline
+# How to use Post Process Render Pipeline
 
-Renders pipelines allow you to create a chain of post processes and attach it to a camera.
+Post Process Renders pipelines allow you to create a chain of post processes and attach it to a camera.
 A render pipeline can be managed by enabling and disabling some effects and displaying a specific pass for debugging.
 
 
@@ -12,10 +12,10 @@ Renders Pipelines are composed of serval classes.
 
 | Class | Description |
 |--------|--------|
-|**`BABYLON.RenderPipelineManager`**| Managing all pipelines, allow you to enable or disable an effect, displaying a pass of post process for debugging.|
-|**`BABYLON.RenderPipeline`**|Set of effects that can be ordered.|
-|**`BABYLON.RenderEffect`**|A render effect is a smart postprocess who can manage their own instances itself.|
-|**`BABYLON.RenderPass`**|A render pass is a render texture that you can use in differents render effects.|
+|**`BABYLON.PostProcessRenderPipelineManager`**| Managing all pipelines, allow you to enable or disable an effect, displaying a pass of post process for debugging.|
+|**`BABYLON.PostProcessRenderPipeline`**|Set of effects that can be ordered.|
+|**`BABYLON.PostProcessRenderEffect`**|A render effect is a smart postprocess who can manage their own instances itself.|
+|**`BABYLON.PostProcessRenderPass`**|A render pass is a render texture that you can use in differents render effects.|
 
 ## Reference
 
@@ -26,8 +26,8 @@ Renders Pipelines are composed of serval classes.
 
 | Method | Description |
 |--------|--------|
-|**`RenderPipelineManager()`**|Create a new instance of RenderPipelineManager.|
-|**`addPipeline(BABYLON.RenderPipeline renderPipeline)`**|Add a new pipeline to an instance of RenderPipelineManager.|
+|**`PostProcessRenderPipelineManager()`**|Create a new instance of PostProcessRenderPipelineManager.|
+|**`addPipeline(renderPipeline)`**|Add a new pipeline to an instance of PostProcessRenderPipelineManager.|
 |**`attachCamerasToRenderPipeline(renderPipelineName, cameras, unique)`**|Attach a render pipeline to a list(or unique) of cameras|
 |**`detachCamerasFromRenderPipeline(renderPipelineName, cameras)`**|Detach a render pipeline from a list(or unique) of cameras|
 |**`enableEffectInPipeline(renderPipelineName, renderEffectName, cameras)`**|Enable an effect in a pipeline for a list(or unique) of cameras|
@@ -43,7 +43,7 @@ Renders Pipelines are composed of serval classes.
 
 | Method | Description |
 |--------|--------|
-|**`RenderPipeline(engine, name)`**|Create a new instance of RenderPipeline.|
+|**`PostProcessRenderPipeline(engine, name)`**|Create a new instance of PostProcessRenderPipeline.|
 |**`addEffect(renderEffect)`**|Add a new render effect to the pipeline.|
 
 
@@ -53,7 +53,7 @@ Renders Pipelines are composed of serval classes.
 
 | Method | Description |
 |--------|--------|
-|**`RenderEffect(engine, name, postProcessType, ratio, samplingMode, singleInstance)`**|Create a new instance of RenderEffect.|
+|**`PostProcessRenderEffect(engine, name, postProcessType, ratio, samplingMode, singleInstance)`**|Create a new instance of PostProcessRenderEffect.|
 |**`addPass(renderPass)`**|Add a new pass to the effect.|
 |**`addRenderEffectAsPass(renderEffect)`**|Add a render effect as a pass.|
 |**`removePass(renderPass)`**|Delete a pass from the effect.|
@@ -70,7 +70,7 @@ Renders Pipelines are composed of serval classes.
 
 | Method | Description |
 |--------|--------|
-|**`RenderPass(scene, name, size, renderList, beforeRender, afterRender)`**|Create a new instance of Render Pass.|
+|**`PostProcessRenderPass(scene, name, size, renderList, beforeRender, afterRender)`**|Create a new instance of PostProcessRenderPass.|
 |**`setRenderList(meshes)`**|Update the renderList.|
 
 
@@ -91,23 +91,23 @@ var sphere = BABYLON.Mesh.CreateSphere("Sphere", 16, 3, scene);
 camera.attachControl(canvas);
 
 
-var renderPipelineManager = new BABYLON.RenderPipelineManager();
+var postProcessRenderPipelineManager = new BABYLON.PostProcessRenderPipelineManager();
 
-var standardPipeline = new BABYLON.RenderPipeline(engine, "standardPipeline");
+var postProcessStandardPipeline = new BABYLON.PostProcessRenderPipeline(engine, "standardPipeline");
 
-var blackAndWhiteEffect = new BABYLON.RenderEffect(engine, "blackAndWhite", "BABYLON.BlackAndWhitePostProcess", 1.0);
-standardPipeline.addEffect(blackAndWhiteEffect);
+var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhite", "BABYLON.BlackAndWhitePostProcess", 1.0);
+postProcessStandardPipeline.addEffect(blackAndWhiteEffect);
 
-var horizontalBlurEffect = new BABYLON.RenderEffect(engine, "horizontalBlurEffect", "BABYLON.BlurPostProcess", 1.0);
+var horizontalBlurEffect = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", "BABYLON.BlurPostProcess", 1.0);
 horizontalBlurEffect.parameters = function(effect) { 
 	effect.setFloat2("screenSize", canvas.width, canvas.height);
     effect.setVector2("direction", new BABYLON.Vector2(1.0, 0.0));
     effect.setFloat("blurWidth", 2.0);
 };
-standardPipeline.addEffect(horizontalBlurEffect);
-renderPipelineManager.addPipeline(standardPipeline);
+postProcessStandardPipeline.addEffect(horizontalBlurEffect);
+renderPipelineManager.addPipeline(postProcessStandardPipeline);
 
-renderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera);
+postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera);
 
 var renderLoop = function () {
 	renderPipelineManager.update();
