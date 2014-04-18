@@ -19,9 +19,9 @@ Renders Pipelines are composed of serval classes.
 
 ## Reference
 
-### BABYLON.RenderPipelineManager
+### BABYLON.PostProcessRenderPipelineManager
 
-<center>`new BABYLON.RenderPipelineManager();`</center><br>
+<center>`new BABYLON.PostProcessRenderPipelineManager();`</center><br>
 
 
 | Method | Description |
@@ -37,9 +37,9 @@ Renders Pipelines are composed of serval classes.
 |**`update`**|Update all pipelines.|
 
 
-### BABYLON.RenderPipeline
+### BABYLON.PostProcessRenderPipeline
 
-<center>`new BABYLON.RenderPipeline(BABYLON.Engine engine, string name);`</center><br>
+<center>`new BABYLON.PostProcessRenderPipeline(BABYLON.Engine engine, string name);`</center><br>
 
 | Method | Description |
 |--------|--------|
@@ -47,9 +47,9 @@ Renders Pipelines are composed of serval classes.
 |**`addEffect(renderEffect)`**|Add a new render effect to the pipeline.|
 
 
-### BABYLON.RenderEffect
+### BABYLON.PostProcessRenderEffect
 
-<center>`new BABYLON.RenderEffect(BABYLON.Engine engine, string name, string postProcessType, number ratio, BABYLON.Texture.SAMPLING_MODE samplingMode, bool singleInstance);`</center><br>
+<center>`new BABYLON.PostProcessRenderEffect(BABYLON.Engine engine, string name, string postProcessType, number ratio, BABYLON.Texture.SAMPLING_MODE samplingMode, bool singleInstance);`</center><br>
 
 | Method | Description |
 |--------|--------|
@@ -64,9 +64,9 @@ Renders Pipelines are composed of serval classes.
 |--------|--------|
 |**`parameters`**|Callback used for passing extra parameters on a post process.|
 
-### BABYLON.RenderPass
+### BABYLON.PostProcessRenderPass
 
-<center>`new BABYLON.RenderPass(BABYLON.Scene scene, string name, object size, BABYLON.Mesh[] renderList, function(){} beforeRender, function(){} afterRender)`</center><br>
+<center>`new BABYLON.PostProcessRenderPass(BABYLON.Scene scene, string name, object size, BABYLON.Mesh[] renderList, function(){} beforeRender, function(){} afterRender)`</center><br>
 
 | Method | Description |
 |--------|--------|
@@ -95,10 +95,10 @@ var postProcessRenderPipelineManager = new BABYLON.PostProcessRenderPipelineMana
 
 var postProcessStandardPipeline = new BABYLON.PostProcessRenderPipeline(engine, "standardPipeline");
 
-var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhite", "BABYLON.BlackAndWhitePostProcess", 1.0);
+var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhite", BABYLON.BlackAndWhitePostProcess, 1.0);
 postProcessStandardPipeline.addEffect(blackAndWhiteEffect);
 
-var horizontalBlurEffect = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", "BABYLON.BlurPostProcess", 1.0);
+var horizontalBlurEffect = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", BABYLON.BlurPostProcess, 1.0);
 horizontalBlurEffect.parameters = function(effect) { 
 	effect.setFloat2("screenSize", canvas.width, canvas.height);
     effect.setVector2("direction", new BABYLON.Vector2(1.0, 0.0));
