@@ -21,7 +21,7 @@ Meantime, here is how you construct a babylon.js free camera:
 // Parameters : name, position, scene
     var freeCamera = new BABYLON.FreeCamera("FreeCamera", new BABYLON.Vector3(0, 1, -15), scene);
 ```
-The free camera is constructed looking down the +z axis, by default.  The position numbers we used in the constructor above, place it in a useful starting position.  Free cameras have many properties that you can use to adjust your view.  Some of the most commonly used properties are _position_, _rotation_, _speed_, _inertia_, and _fov_.  Please see the  [FreeCamera  API page](http://www.sokrate.fr/documentation/babylonjs/BABYLON.FreeCamera.html) for more information.
+The free camera is constructed looking down the +z axis, by default.  The position numbers we used in the constructor above, place it in a useful starting position.  Free cameras have many properties that you can use to adjust your view.  Some of the most commonly used properties are _position_, _rotation_, _speed_, _inertia_, and _fov_.  The free camera is also used as the base camera for many of our specialty cameras, so you will come to 'view' it as an old friend.  Please see the  [FreeCamera  API page](http://www.sokrate.fr/documentation/babylonjs/BABYLON.FreeCamera.html) for more information.
 
 Another common and useful Babylon.js camera... is the ArcRotateCamera.  It is an orbiting camera that can be controlled with cursors and mouse movements, or with touch-screen events. It uses supplemental software called 'hand.js'... which is included in many of our demos, or can be easily downloaded from the website mentioned earlier. Here is how you construct our handy ArcRotateCamera:
 
