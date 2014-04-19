@@ -59,7 +59,7 @@ When we use that useful _setPosition()_ method, we don't need to concern ourselv
 ArcRotateCameras are excellent types of cameras to animate.  By default, ArcRotateCameras have no _upperAlphaLimit_ or _lowerAlphaLimit_.  So once you have set your arcCamera as the scene.activeCamera (see further below), you can send your ArcRotateCamera gently orbiting around your target... by putting this simple line of Javascript into the render loop of your scene:
 
 ```javascript
-   scene.activeCamera.alpha +=.01;
+   scene.activeCamera.alpha += .01;
 ```
 
 It's beautiful, it's easy, it's Babylon.js. Please see the  [ArcRotateCamera API page](http://www.sokrate.fr/documentation/babylonjs/BABYLON.ArcRotateCamera.html) for more information.
