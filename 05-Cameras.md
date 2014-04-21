@@ -39,7 +39,7 @@ ArcRotateCameras have many properties that you can use to adjust your view.  Som
 
 Ironically, there is no rotation property on an ArcRotateCamera, but there is a position property.  Because the position of an ArcRotateCamera is relative to its _target_ setting, it is wise to use a handy method called _setPosition()_ to set the camera position.  
 
-In the example below, we will construct an ArcRotateCamera with a target of 'Zero()' and no initial alpha, beta, or radius values.  (Be warned: A zeroed-out ArcRotateCamera aims in a strange way until _setPosition()_ is called).  Then we will use the setPosition() function with a common Vector3 position value... to set our _alpha_, _beta_,and _radius_ values all at once, automatically:
+In the example below, we will construct an ArcRotateCamera with a target of 'Zero()' and no initial _alpha_, _beta_, or _radius_ values.  (Be warned: A zeroed-out ArcRotateCamera aims in a strange way until _setPosition()_ is called).  Then we will use the setPosition() function with a common Vector3 position value... to set our _alpha_, _beta_,and _radius_ values all at once, automatically:
 
 ```javascript
    //  Create an ArcRotateCamera aimed at 0,0,0, with no alpha, beta or radius, so be careful.  It will look broken.
