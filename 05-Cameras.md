@@ -120,7 +120,7 @@ The first is the **AnaglyphArcRotateCamera**.  Its constructor looks like this:
 ```javascript
 // AnaglyphArcRotateCamera >> Stereoscopic 3D with two ArcRotateCamera 
 // Parameters : name, alpha, beta, radius, target (in Vector3), eyeSpace (in degrees), scene
-    var aarCam = new BABYLON.AnaglyphArcRotateCamera("aar_camera", Math.PI/2, Math.PI/2, 15, new BABYLON.Vector3.Zero(), 30, scene);
+    var aarCam = new BABYLON.AnaglyphArcRotateCamera("aar_camera", -Math.PI/2, Math.PI/4, 20, new BABYLON.Vector3.Zero(), 1.5, scene);
 ```
 
 The second is the **AnaglyphFreeCamera**.  Its constructor looks like this:
