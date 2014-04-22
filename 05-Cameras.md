@@ -127,7 +127,7 @@ The second is the **AnaglyphFreeCamera**.  Its constructor looks like this:
 ```javascript
 // AnaglyphFreeCamera >> Stereoscopic 3D with two FreeCamera 
 // Parameters : name, position (in Vector3), eyeSpace (in degrees), scene
-    var afCam = new BABYLON.AnaglyphFreeCamera("af_camera", new BABYLON.Vector3(0, 5, -10), 30, scene);
+    var afCam = new BABYLON.AnaglyphFreeCamera("af_camera", new BABYLON.Vector3(0, 1, -15), 0.5, scene);
 ```
 
 The AnaglyphCamera package is very new and evolving quickly. This section of the Basic Series camera tutorial is under construction.  Come visit often, as the information grows.
