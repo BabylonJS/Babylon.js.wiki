@@ -82,7 +82,7 @@ There is much underlying magic to the TouchCamera, but like everything else in b
 ```javascript
 // TouchCamera >> Move in your world with your touch-gesture device 
 // Parameters : name, position, scene
-    var touchCamera = new BABYLON.TouchCamera("TouchCamera", new BABYLON.Vector3(0, 0, -10), scene);
+    var touchCamera = new BABYLON.TouchCamera("TouchCamera", new BABYLON.Vector3(0, 1, -15), scene)
 ```
 The TouchCamera uses a FreeCamera as its basis, so all the powerful properties and methods of our familiar FreeCamera... are also found on our TouchCamera.  You can explore all the properties and methods available on the TouchCamera... at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.TouchCamera.html). 
 
