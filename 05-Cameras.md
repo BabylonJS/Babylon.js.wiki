@@ -92,7 +92,7 @@ Like everything else in babylon.js, we try to make it easy and enjoyable for you
 ```javascript
 // DeviceOrientationCamera >> Move in your world with device orientation 
 // Parameters : name, position, scene
-    var devOrCam = new BABYLON.DeviceOrientationCamera("DevOr_camera", new BABYLON.Vector3(0, 0, -10), scene);
+    var devOrCam = new BABYLON.DeviceOrientationCamera("DevOr_camera", new BABYLON.Vector3(0, 1, -15), scene);
 ```
 The DeviceOrientationCamera also uses a FreeCamera as its basis, so all the powerful properties and methods of our familiar FreeCamera... are also found on our DeviceOrientationCamera.  There are two rather important properties on the DeviceOrientationCamera: _angularSensibility_ and _moveSensibility_, which you can discover and explore... along with all of the other properties and methods...  at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.DeviceOrientationCamera.html).
 
@@ -103,7 +103,7 @@ Like everything else in babylon.js, we try to make it easy and enjoyable for you
 ```javascript
 // VirtualJoysticksCamera >> Move in your world with on-screen Virtual Joysticks 
 // Parameters : name, position, scene
-    var virJoyCam = new BABYLON.VirtualJoysticksCamera("VJ_camera", new BABYLON.Vector3(0, 0, -10), scene);
+    var virJoyCam = new BABYLON.VirtualJoysticksCamera("VJ_camera", new BABYLON.Vector3(0, 1, -15), scene);
 ```
 The VirtualJoysticksCamera also uses a FreeCamera as its basis, so all the powerful properties and methods of our familiar FreeCamera... are also found on our VirtualJoysticksCamera.  And, of course, you can explore all the properties and methods available on the VirtualJoysticksCamera... at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.VirtualJoysticksCamera.html). 
 
