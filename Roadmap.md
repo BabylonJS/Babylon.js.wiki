@@ -2,10 +2,10 @@ Here are the next updates we will *probably* add to babylon.js:
 
 * v1.12.0:
  * Color3 interpolator
- * LOD system
  * Add support for https://github.com/lo-th/Oimo.js
  * TypeScript support
 * vNext:
+ * LOD system
  * Axis display
  * Position paths
  * Sprites collisions
