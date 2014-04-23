@@ -8,7 +8,7 @@ _Final result_
 ## How can I do this ?
 Before we get started here, I want you to know that you can create as many cameras as you wish, but only one camera can be active at a time (unless you are using multi-viewports, which we will talk about in a different tutorial.) 
 
-Camera management in babylon.js is pretty simple:  Babylon.js supports 7 types of cameras.  In the top part of this tutorial, we will talk about the two most-common types - the FreeCamera and the ArcRotateCamera.  Further below, we will talk about our 5  'specialty cameras'.
+Camera management in babylon.js is pretty simple:  Babylon.js supports 7 types of cameras.  In the top part of this tutorial, we will talk about the two most-common types - the FreeCamera and the ArcRotateCamera.  Further below, we will talk about another 5 cameras which have unique purposes.
 
 *  **FreeCamera** - This is a 'first person shooter' (FPS) type of camera where you control the camera with the mouse and the cursors keys.  Like many of our cameras, you can also add control keys, or reassign them to other keys, such as keys 'w', 'a', 's', and 'd'.
 
@@ -20,7 +20,7 @@ Here is how you construct a babylon.js FreeCamera:
 // Parameters : name, position, scene
     var freeCamera = new BABYLON.FreeCamera("FreeCamera", new BABYLON.Vector3(0, 1, -15), scene);
 ```
-The FreeCamera is constructed looking toward the +z axis.  The position numbers we used in the constructor above... place it in a useful starting position.  FreeCameras have many properties that you can use to adjust your view.  Some of the most commonly used properties are _position_, _rotation_, _speed_, _inertia_, and _fov_.  The FreeCamera is also used as the base camera for many of our specialty cameras, so you will come to 'view' it as an old friend.  Please see the  [FreeCamera  API page](http://www.sokrate.fr/documentation/babylonjs/BABYLON.FreeCamera.html) for more information.
+The FreeCamera is constructed looking toward the +z axis.  The position numbers we used in the constructor above... place it in a useful starting position.  FreeCameras have many properties that you can use to adjust your view.  Some of the most commonly used properties are _position_, _rotation_, _speed_, _inertia_, and _fov_.  The FreeCamera is also used as the base camera for many of our special purpose cameras, so you will come to 'view' it as an old friend.  Please see the  [FreeCamera  API page](http://www.sokrate.fr/documentation/babylonjs/BABYLON.FreeCamera.html) for more information.
 
 * **ArcRotateCamera** - This is a type of camera that rotates around a given target pivot. It can be controlled with cursors and mouse, or with touch events.  It requires a third-party file called “hand.js”.  This file is included in many of our demos, or it can be downloaded by [**clicking right here**](http://handjs.codeplex.com/releases/view/120821).
 
@@ -69,9 +69,9 @@ Both of these basic Babylon.js cameras will automatically handle inputs for you.
 ```
 This activate and attach code is also used for our specialty cameras, which we will now talk about.
 
-## The Specialty Cameras
+## Our 5 New Unique Purpose Cameras
 
-There are 5 cameras in babylon.js... that I call specialty cameras.  They are named TouchCamera, DeviceOrientationCamera, VirtualJoysticksCamera, OculusOrientedCamera, and AnaglyphCamera.  The first 3 types are specially designed to work with a particular type of input method, and the final 2 specialty cameras are designed to bring immersive  stereoscopic 3D views to babylon.js.  
+There are 5 cameras in babylon.js... that have unique purposes.  They are named TouchCamera, DeviceOrientationCamera, VirtualJoysticksCamera, OculusOrientedCamera, and AnaglyphCamera.  The first 3 types are specifically designed to work with a particular type of input method, and the final 2 unique purpose cameras are designed to bring immersive stereoscopic 3D views to babylon.js.  
 
 
 *  **TouchCamera** - The TouchCamera is a camera that works closely with hand.js, and opens babylon.js to the modern technology of DOM Gesture Events.  Touch is a type a 'gesture', whether it be on a pad or screen, with finger(s), stylus, glove, feet, or laser pointer.  Any movement that can be sensed... can be considered a gesture.  You can learn all about gestures by visiting  [**a wikipedia page that tells all about it**](http://en.wikipedia.org/wiki/Gesture_recognition).
@@ -144,6 +144,6 @@ As a last reminder, babylon.js cameras require you to use “attachControl” an
 You already knew about activating and attaching cameras, didn't you?  You remembered from the last time I told you, right?  :) 
 
 ## Next step
-You have now learned how to use the two most-common cameras, and you have been introduced to the 5 innovative specialty cameras used in our webGL framework.  You can control how you see your scene, you can choose your input and viewing devices, and you know how to move around in your scene.  To give your scene a more realistic effect, we are now going to learn [**how to manage lights**](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights). See you soon.
+You have now learned how to use the two most-common cameras, and you have been introduced to 5 innovative unique purpose cameras used in our webGL framework.  You can control how you see your scene, you can choose your input and viewing devices, and you now know how to move around in your scene.  To give your scene a more realistic effect, we are now going to learn [**how to manage lights**](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights). See you soon.
 
 Download source code [**HERE**](http://www.babylonjs.com/tutorials/05 - Cameras/05 - Cameras.zip) (A bit outdated - we will fix it soon.  I promise!)
