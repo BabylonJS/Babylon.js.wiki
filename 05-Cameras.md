@@ -120,14 +120,14 @@ The first is the **AnaglyphArcRotateCamera**.  Its constructor looks like this:
 ```javascript
 // AnaglyphArcRotateCamera >> Stereoscopic 3D with two ArcRotateCamera 
 // Parameters : name, alpha, beta, radius, target (in Vector3), eyeSpace (in degrees), scene
-    var aarCam = new BABYLON.AnaglyphArcRotateCamera("aar_camera", -Math.PI/2, Math.PI/4, 20, new BABYLON.Vector3.Zero(), 1.0, scene);
+var aarCam = new BABYLON.AnaglyphArcRotateCamera("aar_cam", -Math.PI/2, Math.PI/4, 20, new BABYLON.Vector3.Zero(), 1.0, scene);
 ```
 
 The second is the **AnaglyphFreeCamera**.  Its constructor looks like this:
 ```javascript
 // AnaglyphFreeCamera >> Stereoscopic 3D with two FreeCamera 
 // Parameters : name, position (in Vector3), eyeSpace (in degrees), scene
-    var afCam = new BABYLON.AnaglyphFreeCamera("af_camera", new BABYLON.Vector3(0, 1, -15), 0.5, scene);
+var afCam = new BABYLON.AnaglyphFreeCamera("af_cam", new BABYLON.Vector3(0, 1, -15), 0.5, scene);
 ```
 
 The AnaglyphCamera package is very new and evolving quickly. This section of the Basic Series camera tutorial is under construction.  Come visit often, as the information grows.
