@@ -130,6 +130,8 @@ The second is the **AnaglyphFreeCamera**.  Its constructor looks like this:
 var afCam = new BABYLON.AnaglyphFreeCamera("af_cam", new BABYLON.Vector3(0, 1, -15), 0.5, scene);
 ```
 
+The _eyeSpace_ parameter (and property) sets the amount of shift between the left eye view and the right eye view.  Once you are wearing your 3D glasses, you might want to experiment with this float value.
+
 The AnaglyphCamera package is very new and evolving quickly. This section of the Basic Series camera tutorial is under construction.  Come visit often, as the information grows.
 
 As a last reminder, babylon.js cameras require you to use “attachControl” and “detachControl” functions, as needed.  Most Babylon.js experts... use a two-step process to activate and attach a camera:
