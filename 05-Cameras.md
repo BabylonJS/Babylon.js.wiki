@@ -99,7 +99,7 @@ The DeviceOrientationCamera also uses a FreeCamera as its basis, so all the powe
 
 *  **VirtualJoysticksCamera** - The VirtualJoysticksCamera is a camera that is specifically designed to react-to Virtual Joystick events.  Virtual Joysticks are on-screen (canvas atop canvas) graphical joysticks or rocker switches that are used to control cameras or other scene items.  This time, another friend and hero of ours... David Rousset... takes us on [**a video tour with Virtual Joysticks**](https://www.youtube.com/watch?v=53Piiy71lB0), and makes it look easy.  That is because it **is** easy. You can also [**read about Virtual Joysticks**](http://blogs.msdn.com/b/davrous/archive/2013/02/22/creating-an-universal-virtual-touch-joystick-working-for-all-touch-models-thanks-to-hand-js.aspx) on David's blog.
 
-With the touch of a touchscreen, or the click of a mouse button, the virtual joysticks activate... as soon as you ativate this camera.  Not a bit of extra work for you.  Like everything in babylon.js, we try to make it easy and enjoyable.  Here is how you construct a babylon.js VirtualJoysticksCamera:
+With the touch of a touchscreen, or the click of a mouse button, the virtual joysticks activate... as soon as you activate this camera.  Not a bit of extra work for you.  Like everything in babylon.js, we try to make it easy and enjoyable.  Here is how you construct a babylon.js VirtualJoysticksCamera:
 ```javascript
 // VirtualJoysticksCamera >> Move in your world with on-screen Virtual Joysticks 
 // Parameters : name, position, scene
