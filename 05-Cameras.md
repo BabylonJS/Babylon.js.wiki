@@ -67,7 +67,7 @@ Both of these basic Babylon.js cameras will automatically handle inputs for you.
 // Then attach the activeCamera to the canvas.
    scene.activeCamera.attachControl(canvas);
 ```
-This activate and attach code is also used for our specialty cameras, which we will now talk about.
+This activate and attach code is also used for our unique purpose cameras, which we will now talk about.
 
 ## Our 5 New Unique Purpose Cameras
 
