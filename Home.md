@@ -17,7 +17,7 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 10. [Using the physics engine](http://blogs.msdn.com/b/eternalcoding/archive/2013/12/19/create-wonderful-interactive-games-for-the-web-using-webgl-and-a-physics-engine-babylon-js-amp-cannon-js.aspx)
 11. [Using WebGL to create games for the Windows Store](http://blogs.msdn.com/b/davrous/archive/2013/11/19/using-webgl-to-create-games-for-the-windows-store.aspx)
 12. [Designers: test & create your WebGL 3D worlds inside the Babylon.JS Sandbox & Editor](http://blogs.msdn.com/b/davrous/archive/2013/12/17/designers-test-amp-create-your-webgl-3d-worlds-inside-the-babylon-js-sandbox-amp-editor.aspx)
-13. [Understanding shaders with babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2014/04/17/learning-shaders-create-your-own-shaders-with-babylon-js.aspx)
+13. [Understanding shaders with babylon.js and ShaderMaterial](http://blogs.msdn.com/b/eternalcoding/archive/2014/04/17/learning-shaders-create-your-own-shaders-with-babylon-js.aspx)
 
 To go further, you can also have a look at [tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
