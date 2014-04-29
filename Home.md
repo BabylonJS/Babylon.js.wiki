@@ -32,6 +32,7 @@ To go further, you can also have a look at [tutorials](https://github.com/Babylo
 8. [How to use OculusOrientedCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-Oculus-Rift-with-Babylon.js)
 9. [How to use VirtualJoysticksCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-VirtualJoysticksCamera-with-Babylon.js)
 10. [How to use PostProcessRenderPipeline](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-PostProcessRenderPipeline)
+11. [Adding your own physics engine plugin to Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Adding-your-own-physics-engine-plugin-to-Babylon.js)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
