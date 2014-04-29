@@ -117,6 +117,8 @@ A light is defined by the following JSON:
 
     "intensity": float,
 
+    "range": float,
+
     "diffuse": color3,
 
     "specular": color3
