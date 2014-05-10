@@ -3,10 +3,10 @@ To create the minified version of Babylon.js you can:
 1. Download the code and use the following includes (be aware to have the babylon folder at the root of your site. If you want to use your own shaders in this case, you just have to reference them with a "./" at beginning):
 
 ```
-<script src="hand.minified-1.2.js"></script>
 <script src="Babylon/Math/babylon.math.js"></script>
 <script src="Babylon/Tools/babylon.database.js"></script>
 <script src="Babylon/Tools/babylon.tools.dds.js"></script>
+<script src="Babylon/Tools/babylon.smartArray.js"></script>
 <script src="Babylon/Tools/babylon.tools.js"></script>
 <script src="Babylon/babylon.engine.js"></script>
 <script src="Babylon/babylon.node.js"></script>
@@ -47,7 +47,6 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Materials/babylon.multiMaterial.js"></script>
 <script src="Babylon/Loading/babylon.sceneLoader.js"></script>
 <script src="Babylon/Loading/Plugins/babylon.babylonFileLoader.js"></script>
-<script src="Babylon/Tools/babylon.database.js"></script>
 <script src="Babylon/Sprites/babylon.spriteManager.js"></script>
 <script src="Babylon/Sprites/babylon.sprite.js"></script>
 <script src="Babylon/Layer/babylon.layer.js"></script>
@@ -71,9 +70,9 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/PostProcess/babylon.fxaaPostProcess.js"></script>
 <script src="Babylon/LensFlare/babylon.lensFlare.js"></script>
 <script src="Babylon/LensFlare/babylon.lensFlareSystem.js"></script>
+<script src="Babylon/Physics/Plugins/babylon.cannonJSPlugin.js"></script>
 <script src="Babylon/Physics/babylon.physicsEngine.js"></script>
 <script src="Babylon/Tools/babylon.sceneSerializer.js"></script>
-<script src="Babylon/Math/babylon.axis.js"></script>
 <script src="Babylon/Mesh/babylon.csg.js"></script>
 <script src="Babylon/PostProcess/babylon.oculusDistortionCorrectionPostProcess.js"></script>
 <script src="Babylon/Tools/babylon.virtualJoystick.js"></script>
@@ -86,6 +85,21 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Cameras/Controllers/babylon.globalAxisFactorsFilter.js"></script>
 <script src="Babylon/Materials/babylon.shaderMaterial.js"></script>
 <script src="Babylon/Mesh/babylon.mesh.vertexData.js"></script>
+<script src="Babylon/Cameras/babylon.anaglyphCamera.js"></script>
+<script src="Babylon/PostProcess/babylon.anaglyphPostProcess.js"></script>
+<script src="Babylon/Tools/babylon.tags.js"></script>
+<script src="Babylon/Tools/babylon.andOrNotEvaluator.js"></script>
+<script src="Babylon/PostProcess/RenderPipeline/babylon.postProcessRenderPass.js"></script>
+<script src="Babylon/PostProcess/RenderPipeline/babylon.postProcessRenderEffect.js"></script>
+<script src="Babylon/PostProcess/RenderPipeline/babylon.postProcessRenderPipeline.js"></script>
+<script src="Babylon/PostProcess/RenderPipeline/babylon.postProcessRenderPipelineManager.js"></script>
+<script src="Babylon/PostProcess/babylon.displayPassPostProcess.js"></script>
+<script src="Babylon/Rendering/babylon.boundingBoxRenderer.js"></script>
+<script src="Babylon/Actions/babylon.condition.js"></script>
+<script src="Babylon/Actions/babylon.action.js"></script>
+<script src="Babylon/Actions/babylon.actionManager.js"></script>
+<script src="Babylon/Actions/babylon.interpolateValueAction.js"></script>
+<script src="Babylon/Actions/babylon.directActions.js"></script>
 ```
 
 2. Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.exe) with the following [command batch](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.bat). You'll find the minified version (ourOwnBabylonJS.js) under the parent folder of the tool.
