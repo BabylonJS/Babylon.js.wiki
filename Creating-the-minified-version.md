@@ -100,6 +100,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Actions/babylon.actionManager.js"></script>
 <script src="Babylon/Actions/babylon.interpolateValueAction.js"></script>
 <script src="Babylon/Actions/babylon.directActions.js"></script>
+<script src="Babylon/Mesh/babylon.geometry.js"></script>
 ```
 
 2. Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.exe) with the following [command batch](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.bat). You'll find the minified version (ourOwnBabylonJS.js) under the parent folder of the tool.
