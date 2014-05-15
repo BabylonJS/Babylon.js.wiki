@@ -4,7 +4,10 @@ Here are the next updates we will *probably* add to babylon.js:
  * Color3 interpolator
  * Add support for https://github.com/lo-th/Oimo.js
  * TypeScript support
+ * Actions
+ * Geometries
 * vNext:
+ * Morph targets
  * LOD system
  * Axis display
  * Position paths
