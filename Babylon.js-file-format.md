@@ -1,6 +1,7 @@
 **Babylon.js** uses a JSON file format for describing scenes.
 
-You can find the complete loader code here: https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.sceneLoader.js
+You can find the complete loader code here:
+https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Loading/Plugins/babylon.babylonFileLoader.js
 
 ##  Basic types
 .babylon files uses the following convention for basic types:
@@ -30,6 +31,8 @@ The global structure of a .babylon file is the following:
     "lights": array of Lights (see below),
 
     "materials": array of Materials (see below),
+
+    "geometries": {...} (see below),
 
     "meshes": array of Meshes (see below),
 
@@ -218,6 +221,189 @@ A multiMaterial is defined by the following JSON:
 
 }
 
+##  Geometries
+The structure of "geometries" is the following:
+
+{
+
+    "boxes": array of Boxes (see below),
+
+    "spheres": array of Spheres (see below),
+
+    "cylinders": array of Cylinders (see below),
+
+    "toruses": array of Toruses (see below),
+
+    "grounds": array of Grounds (see below),
+
+    "planes": array of Planes (see below),
+
+    "torusKnots": array of TorusKnots (see below),
+
+    "vertexData": array of VertexData (see below)
+
+}
+
+##  Boxes
+A box is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "size": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  Spheres
+A sphere is defined by the following JSON:
+
+{
+    
+    "id": string,
+
+    "segments": float,
+
+    "diameter": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  Cylinders
+A cylinder is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "height": float,
+
+    "diameterTop": float,
+
+    "diameterBottom": float,
+
+    "tessellation": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  Toruses
+A torus is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "diameter": float,
+
+    "thickness": float,
+
+    "tessellation": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  Grounds
+A ground is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "width": float,
+
+    "height": float,
+
+    "subdivisions": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  Planes
+A plane is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "size": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  TorusKnots
+A torusKnot is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "radius": float,
+
+    "tube": float,
+
+    "radialSegments": float,
+
+    "tubularSegments": float,
+
+    "p": float,
+
+    "q": float,
+
+    "canBeRegenerated": bool,
+
+    "tags": string
+
+}
+
+##  VertexData
+A vertexData is defined by the following JSON:
+
+{
+
+    "id": string,
+
+    "updatable": bool,
+
+    "positions": array of floats (3 per vertex),
+
+    "normals": array of floats (3 per vertex),
+
+    "uvs": array of floats (2 per vertex),
+
+    "uv2s": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
+
+    "colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
+
+    "matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
+
+    "matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
+
+    "indices": array of ints (3 per face),
+
+    "tags": string
+
+}
+
 ##  Meshes 
 A mesh is defined by the following JSON:
 
@@ -232,6 +418,8 @@ A mesh is defined by the following JSON:
     "parentId": string,
 
     "materialId": string,
+
+    "geometryId": string (can be omitted),
 
     "position": vector3,
 
@@ -641,6 +829,298 @@ Here is a simple example of .babylon file:
             }
         }
     ],
+    "geometries": {
+        "boxes": [
+            {
+                "id": "BoxPrimitive",
+                "size": 2,
+                "canBeRegenerated": true
+                "tags": "Box Primitive Cube CanBeRegenerated"
+            }
+        ],
+        "vertexData": [
+            {
+                "id": "CubeGeometry",
+                "updatable": false,
+                "positions": [
+                    1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    -1,
+                    1,
+                    1,
+                    1,
+                    1,
+                   -1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    -1,
+                    1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    -1,
+                    -1,
+                    1,
+                    -1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    -1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    1,
+                    -1,
+                    1,
+                    -1,
+                    -1,
+                    1,
+                    -1,
+                    1,
+                    1
+                ],
+                "normals": [
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    -0.5773,
+                    0.5773,
+                    -0.5773,
+                    0.5773,
+                    0.5773
+                ],
+                "uvs": [
+                    0.5,
+                    0.5,
+                    0.5,
+                    0,
+                    0,
+                    0.5,
+                    0.5,
+                    1,
+                    0,
+                    1,
+                    0.5,
+                    0.5,
+                    0.5,
+                    1,
+                    0,
+                    0.5,
+                    0.5,
+                    0.5,
+                    0.5,
+                    1,
+                    0,
+                    0.5,
+                    0.5,
+                    0.5,
+                    0.5,
+                    1,
+                    1,
+                    0.5,
+                    0.5,
+                    0.5,
+                    0.5,
+                    0,
+                    0,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    0.5,
+                    0.5,
+                    1,
+                    0,
+                    1,
+                    0,
+                    0.5,
+                    0.5,
+                    1,
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    0.5,
+                    0.5,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0.5
+                ],
+                "indices": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    0,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    1,
+                    17,
+                    2,
+                    4,
+                    18,
+                    5,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    10,
+                    12,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28
+                ],
+            }
+        ]
+    },
     "meshes": [
         {
             "name": "Plane",
@@ -726,6 +1206,7 @@ Here is a simple example of .babylon file:
             "name": "Cube",
             "id": "Cube",
             "materialId": "Material",
+            "geometryId": "CubeGeometry",
             "position": [
                 0,
                 0,
@@ -746,282 +1227,6 @@ Here is a simple example of .babylon file:
             "checkCollisions": false,
             "billboardMode": 0,
             "receiveShadows": false,
-            "positions": [
-                1,
-                -1,
-                1,
-                1,
-                -1,
-                -1,
-                -1,
-                -1,
-                1,
-                1,
-                1,
-                1,
-                -1,
-                1,
-                1,
-                1,
-                1,
-                -1,
-                1,
-                1,
-                1,
-                1,
-                -1,
-                -1,
-                1,
-                -1,
-                -1,
-                1,
-                1,
-                -1,
-                -1,
-                -1,
-                -1,
-                -1,
-                -1,
-                -1,
-                -1,
-                1,
-                -1,
-                -1,
-                -1,
-                1,
-                1,
-                1,
-                1,
-                1,
-                -1,
-                1,
-                -1,
-                1,
-                1,
-                -1,
-                -1,
-                -1,
-                -1,
-                1,
-                -1,
-                1,
-                1,
-                1,
-                1,
-                1,
-                -1,
-                1,
-                -1,
-                -1,
-                1,
-                1,
-                -1,
-                -1,
-                1,
-                -1,
-                -1,
-                1,
-                1,
-                -1,
-                -1,
-                1,
-                1,
-                -1,
-                1,
-                -1,
-                -1,
-                1,
-                -1,
-                1,
-                1
-            ],
-            "normals": [
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                -0.5773,
-                0.5773,
-                -0.5773,
-                0.5773,
-                0.5773
-            ],
-            "uvs": [
-                0.5,
-                0.5,
-                0.5,
-                0,
-                0,
-                0.5,
-                0.5,
-                1,
-                0,
-                1,
-                0.5,
-                0.5,
-                0.5,
-                1,
-                0,
-                0.5,
-                0.5,
-                0.5,
-                0.5,
-                1,
-                0,
-                0.5,
-                0.5,
-                0.5,
-                0.5,
-                1,
-                1,
-                0.5,
-                0.5,
-                0.5,
-                0.5,
-                0,
-                0,
-                0.5,
-                0,
-                0,
-                0,
-                0.5,
-                0.5,
-                1,
-                0,
-                1,
-                0,
-                0.5,
-                0.5,
-                1,
-                0,
-                1,
-                1,
-                1,
-                1,
-                0.5,
-                0.5,
-                0,
-                0,
-                0,
-                0,
-                0.5
-            ],
-            "indices": [
-                0,
-                1,
-                2,
-                3,
-                4,
-                5,
-                0,
-                6,
-                7,
-                8,
-                9,
-                10,
-                11,
-                12,
-                13,
-                14,
-                15,
-                16,
-                1,
-                17,
-                2,
-                4,
-                18,
-                5,
-                19,
-                20,
-                21,
-                22,
-                23,
-                10,
-                12,
-                24,
-                25,
-                26,
-                27,
-                28
-            ],
             "subMeshes": [
                 {
                     "materialIndex": 0,
@@ -1135,6 +1340,76 @@ Here is a simple example of .babylon file:
             "autoAnimateFrom": 0,
             "autoAnimateTo": 250,
             "autoAnimateLoop": true
+        },
+        {
+            "name": "Cube2",
+            "id": "Cube2",
+            "materialId": "Material",
+            "geometryId": "CubeGeometry",
+            "position": [
+                10,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                1,
+                1,
+                1
+            ],
+            "isVisible": true,
+            "isEnabled": true,
+            "checkCollisions": false,
+            "billboardMode": 0,
+            "receiveShadows": false,
+            "subMeshes": [
+                {
+                    "materialIndex": 0,
+                    "verticesStart": 0,
+                    "verticesCount": 29,
+                    "indexStart": 0,
+                    "indexCount": 36
+                }
+            ]
+        },
+        {
+            "name": "Cube3",
+            "id": "Cube3",
+            "materialId": "Material",
+            "geometryId": "BoxPrimitive",
+            "position": [
+                -10,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                1,
+                1,
+                1
+            ],
+            "isVisible": true,
+            "isEnabled": true,
+            "checkCollisions": false,
+            "billboardMode": 0,
+            "receiveShadows": false,
+            "subMeshes": [
+                {
+                    "materialIndex": 0,
+                    "verticesStart": 0,
+                    "verticesCount": 29,
+                    "indexStart": 0,
+                    "indexCount": 36
+                }
+            ]
         }
     ],
     "multiMaterials": [],
@@ -1144,7 +1419,7 @@ Here is a simple example of .babylon file:
             "mapSize": 1024,
             "lightId": "Sun",
             "renderList": [
-                "Cube"
+                "Cube", "Cube2", "Cube3"
             ]
         }
     ],
