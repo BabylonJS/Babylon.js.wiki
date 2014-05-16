@@ -33,7 +33,7 @@ To go further, you can also have a look at [tutorials](https://github.com/Babylo
 9. [How to use VirtualJoysticksCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-VirtualJoysticksCamera-with-Babylon.js)
 10. [How to use PostProcessRenderPipeline](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-PostProcessRenderPipeline)
 11. [Adding your own physics engine plugin to Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Adding-your-own-physics-engine-plugin-to-Babylon.js)
-12. [How to use tags system](https://github.com/BabylonJS/Babylon.js/wiki/Tags)
+12. [How to use the tags system](https://github.com/BabylonJS/Babylon.js/wiki/Tags)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
