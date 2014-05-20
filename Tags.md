@@ -23,7 +23,7 @@ Example of a topic with tags:
 
 ![Topic with tags](http://pix.keuse.fr/images/topic.jpg)
 
-Thus, if you need information about, let's say, meshes, you will search topics having "mesh" as word in the topic BUT you could also search "mesh" as a tag of the topic. Indeed, maybe the word is never used in the topic (maybe it's only used, or not, in the title) but the author chose to add it as a tag in the aim to categorize his/her topic. 
+Thus, if you need information about, let's say, meshes, you can search for topics having "mesh" as a word in those topics, BUT you could also search for "mesh" as a tag of the topic. Indeed, maybe the word is never used in the topic (maybe it's only used, or not, in the title) but the author can choose to add it as a tag in the aim to categorize his/her topic. 
 Tags can be used to categorize/group things.
 
 Here the first search results:
@@ -34,13 +34,13 @@ Here the first search results:
 
 OK...? What's the link with tags? Why are we about to talk about CSS classes?
 
-Because CSS classes are great and Tags in Babylon.js can be considered as CSS classes. So let's talk about them.
+Because CSS classes are great and Tags in Babylon.js can be considered similar, in principle, to CSS classes. So let's talk about them.
 
 CSS stands for Cascading Style Sheets. It's used to define how to display HTML elements.
 
-CSS classes are added to HTML elements (by writing them directly in the HTML code or by adding them thanks to javascript) as value of the ```class``` attribute of the corresponding HTML elements.
+CSS classes are added to HTML elements (by writing them directly in the HTML code or by adding them via javascript) as a value of the ```class``` attribute of the corresponding HTML elements.
 
-HTML elements can have several CSS classes in their ```class``` attribute and the same CSS class can be used on different HTML elements. CSS classes like tags on forums can then be used to categorize HTML elements. Thus, a same style (backroung color, font, color...) can easily be applied to a group of HTML elements identified by a CSS class (or a list of CSS classes). 
+HTML elements can have several CSS classes in their ```class``` attribute and the same CSS class can be used on different HTML elements. CSS classes, just like tags on forums, can then be used to categorize HTML elements. Thus, a same style (background, font, color...) can easily be applied to a group of HTML elements identified by a CSS class (or a list of CSS classes). 
 
 _Style for all HTML elements of the page having the "center" class on them (to find elements with a specific class, write a period character, followed by the name of the class)_
 ```
@@ -51,25 +51,25 @@ _Style for all HTML elements of the page having the "center" class on them (to f
 }
 ```
 
-Thanks to javascript you can even retrieve all these elements to do what it's possible to do with javascript (jQuery plugins use largely CSS classes).
+Thanks to javascript, you can even retrieve all these elements and then do further javascript operations on them (jQuery plugins largely use CSS classes).
 
 ```
 var elements = document.getElementsByClassName(".center");
 ```
 
-Here we are! **Tags in babylon.js can be used to categorize/group elements and helper functions are provided to retrieve tagged elements.**
+The above directive would gather a collection of all HTML elements that use the .center class.
+
+Here we are! **Tags in babylon.js can be used to categorize/group elements, and helper functions are provided to retrieve/gather tagged elements.**
 
 ## Integration to babylon.js
 
-Tags were integrated to babylon.js on April 7, 2014. [Pull request](https://github.com/BabylonJS/Babylon.js/pull/170#event-109351015)
+Tags were integrated into babylon.js on April 7, 2014. [Pull request](https://github.com/BabylonJS/Babylon.js/pull/170#event-109351015)
 
 There was a [discussion](http://www.html5gamedevs.com/topic/4961-user-data-in-mesh-object/?p=30458) about adding this feature on the forum. The goal was to be able to retrieve meshes.
 
 ### Pure javascript
 
-The concept was enlarged to be able to add tags on any javascript object (not necessarily the ones created by babylon.js) like it's possible to add CSS classes on HTML element not only on specific HTML elements such as ```div```.
-
-The ```Tag``` class added to babylon.js contains all the code for this generic concept ([Typescript code](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.tags.ts)) and internally uses the ```AndOrNotEvaluator``` class ([Typescript code](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.andOrNotEvaluator.ts)).
+The concept was expanded to allow the adding of tags on any javascript object (not necessarily only the objects created by babylon.js). The ```Tag``` class that has been added to babylon.js contains all the necessary code for this generic concept ([Typescript code](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.tags.ts)) and internally uses the ```AndOrNotEvaluator``` class ([Typescript code](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.andOrNotEvaluator.ts)).
 
 The use of tags for a javascript object can be enabled/disabled like this (javascript code):
 
@@ -174,7 +174,7 @@ BABYLON.Tags.MatchesQuery(myJSObj4); // true
 
 ### Use in babylon.js
 
-Since it's possible on any javascript object and since meshes are javascript objects, it's possible to add tags on them and to retrieve them according to a tags query.
+Since it's possible to use tags on any javascript object and since meshes are javascript objects, it's possible to add tags on them and to retrieve them according to a tags query.
 
 ```
 var meshes = myScene.getMeshesByTags("tag1 && (tag2 || tag4 || !tag5)) || !(!tag1) && !!!tag5");
@@ -192,7 +192,7 @@ You can use them to retrieve all the meshes that should be lighted by the light 
 var meshesToLightByLight1 = myScene.getMeshesByTags("mustBeLightedByLight1");
 ```
 
-or make appear some green ghosts when you want:
+or make some green ghosts appear when you want:
 
 ```
 var ghosts = myScene.getMeshesByTags("ghost && green");
