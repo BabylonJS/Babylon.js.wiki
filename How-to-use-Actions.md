@@ -43,7 +43,6 @@ The following list defines triggers associated with scene:
 # Actions
 Most of the action have a `propertyPath` property. This string defines the path to the property to affect with the action. You can use direct values like `position` or `diffuse`. But you can also provide complex paths like `position.x`
 
-The following actions can be associated with a mesh:
 * `BABYLON.SwitchBooleanAction`: Used to switch the current value of a boolean property:
 
 `SwitchBooleanAction(trigger, target, propertyPath, condition)`
@@ -72,6 +71,37 @@ The following actions can be associated with a mesh:
 
 `CombineAction(trigger, children, condition)`
 
-* `BABYLON.ExecuteCodeAction`:
+* `BABYLON.ExecuteCodeAction`: Execute your own code when the trigger is raised and the condition is true:
+
+`ExecuteCodeAction(trigger, func, condition)`
+
+* `BABYLON.SetParentAction`: Used to define the parent of a node (camera, light, mesh):
+
+`SetParentAction(trigger, target, parent, condition)`
+
+* `BABYLON.InterpolateValueAction`: This action creates an animation to interpolate the current value of a property to a given target. The following types are supported:
+   * `number`
+   * `BABYLON.Color3`
+   * `BABYLON.Vector3`
+   * `BABYLON.Quaternion`
+
+`InterpolateValueAction(trigger, target, propertyPath, value, duration, condition, stopOtherAnimations)`
 
 # Conditions
+There are two kind of conditions:
+
+* `BABYLON.StateCondition': This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
+   * `BABYLON.tateCondition.IsEqual`
+   * `BABYLON.tateCondition.IsDifferent`
+   * `BABYLON.tateCondition.IsGreater`
+   * `BABYLON.tateCondition.IsLesser`
+
+`StateCondition(actionManager, target, propertyPath, value, operator)`
+
+* `BABYLON.PredicateCondition`: This condition uses a predicate to determine its state:
+
+`PredicateCondition(actionManager, predicate)`
+
+# Experimenting actions
+If you want to play with actions, you can try them on our playground:
+http://www.babylonjs.com/playground/?16
