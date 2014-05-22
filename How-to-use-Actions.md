@@ -91,10 +91,10 @@ Most of the action have a `propertyPath` property. This string defines the path 
 There are two kind of conditions:
 
 * `BABYLON.StateCondition': This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
-   * `BABYLON.tateCondition.IsEqual`
-   * `BABYLON.tateCondition.IsDifferent`
-   * `BABYLON.tateCondition.IsGreater`
-   * `BABYLON.tateCondition.IsLesser`
+   * `BABYLON.StateCondition.IsEqual`
+   * `BABYLON.StateCondition.IsDifferent`
+   * `BABYLON.StateCondition.IsGreater`
+   * `BABYLON.StateCondition.IsLesser`
 
 `StateCondition(actionManager, target, propertyPath, value, operator)`
 
