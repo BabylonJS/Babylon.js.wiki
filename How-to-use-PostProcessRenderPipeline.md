@@ -83,38 +83,73 @@ var canvas = document.getElementById("renderCanvas");
 var engine = new BABYLON.Engine(canvas, true);
 var scene = new BABYLON.Scene(engine);
 
+var camera_01 = new BABYLON.ArcRotateCamera("Camera_01", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
+var camera_02 = new BABYLON.ArcRotateCamera("Camera_02", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
+var camera_03 = new BABYLON.ArcRotateCamera("Camera_03", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
+var camera_04 = new BABYLON.ArcRotateCamera("Camera_04", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
 
-var camera = new BABYLON.FreeCamera("Camera", new BABYLON.Vector3(0, 0, -10), scene);
-var light0 = new BABYLON.PointLight("Omni0", new BABYLON.Vector3(0, 100, 100), scene);
-var sphere = BABYLON.Mesh.CreateSphere("Sphere", 16, 3, scene);
+camera_01.viewport = new BABYLON.Viewport(0.0, 0.0, 0.5, 0.5);
+camera_02.viewport = new BABYLON.Viewport(0.5, 0.0, 0.5, 0.5);
+camera_03.viewport = new BABYLON.Viewport(0.0, 0.5, 0.5, 0.5);
+camera_04.viewport = new BABYLON.Viewport(0.5, 0.5, 0.5, 0.5);
 
-camera.attachControl(canvas);
+scene.activeCameras.push(camera_01);
+scene.activeCameras.push(camera_02);
+scene.activeCameras.push(camera_03);
+scene.activeCameras.push(camera_04);
 
+var light0 = new BABYLON.PointLight("Omni_0", new BABYLON.Vector3(0, 0, 10), scene);
+var light1 = new BABYLON.PointLight("Omni_1", new BABYLON.Vector3(0, 10, 0), scene);
+var light2 = new BABYLON.PointLight("Omni_2", new BABYLON.Vector3(10, 0, 0), scene);
 
-var postProcessRenderPipelineManager = new BABYLON.PostProcessRenderPipelineManager();
+var box = BABYLON.Mesh.CreateBox("Box", 3.0, scene);
 
-var postProcessStandardPipeline = new BABYLON.PostProcessRenderPipeline(engine, "standardPipeline");
+camera_01.attachControl(canvas);
+camera_02.attachControl(canvas);
+camera_03.attachControl(canvas);
+camera_04.attachControl(canvas);
 
-var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhite", BABYLON.BlackAndWhitePostProcess, 1.0);
-postProcessStandardPipeline.addEffect(blackAndWhiteEffect);
+var standardPipeline = new BABYLON.PostProcessRenderPipeline(engine, "standardPipeline");
 
-var horizontalBlurEffect = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", BABYLON.BlurPostProcess, 1.0);
-horizontalBlurEffect.parameters = function(effect) { 
-	effect.setFloat2("screenSize", canvas.width, canvas.height);
-    effect.setVector2("direction", new BABYLON.Vector2(1.0, 0.0));
-    effect.setFloat("blurWidth", 2.0);
+var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhiteEffect", BABYLON.BlackAndWhitePostProcess, 1.0, null, null);
+
+var horizontalBlur = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", BABYLON.BlurPostProcess, 1.0, null, null);
+horizontalBlur.parameters = function(effect) {
+    effect.setFloat2("screenSize", engine.getRenderingCanvas().width, engine.getRenderingCanvas().height);  
+    effect.setVector2("direction", new BABYLON.Vector2(1.0, 0));
+    effect.setFloat("blurWidth", 10);
 };
-postProcessStandardPipeline.addEffect(horizontalBlurEffect);
-renderPipelineManager.addPipeline(postProcessStandardPipeline);
 
-postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera);
-
-var renderLoop = function () {
-	renderPipelineManager.update();
-	scene.render();
+var verticalBlur = new BABYLON.PostProcessRenderEffect(engine, "verticalBlurEffect", BABYLON.BlurPostProcess, 1.0, null, null);
+verticalBlur.parameters = function(effect) {
+    effect.setFloat2("screenSize", engine.getRenderingCanvas().width, engine.getRenderingCanvas().height);  
+    effect.setVector2("direction", new BABYLON.Vector2(0, 1.0));
+    effect.setFloat("blurWidth", 10);
 };
 
-engine.runRenderLoop(renderLoop);
+standardPipeline.addEffect(blackAndWhiteEffect);
+standardPipeline.addEffect(horizontalBlur);
+standardPipeline.addEffect(verticalBlur);
+
+scene.postProcessRenderPipelineManager.addPipeline(standardPipeline);
+scene.postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera_01);
+scene.postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera_02);
+scene.postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera_03);
+scene.postProcessRenderPipelineManager.attachCamerasToRenderPipeline("standardPipeline", camera_04);
+
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "blackAndWhiteEffect", camera_01);
+
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "blackAndWhiteEffect", camera_02);
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "horizontalBlurEffect", camera_02);
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "verticalBlurEffect", camera_02);
+
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "horizontalBlurEffect", camera_03);
+scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "verticalBlurEffect", camera_03);
+
+//Render Loop
+engine.runRenderLoop(function () {
+    scene.render();
+});
 ```
 
 http://jsfiddle.net/michael_korbas/nPkND/3/
