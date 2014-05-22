@@ -117,7 +117,7 @@ var renderLoop = function () {
 engine.runRenderLoop(renderLoop);
 ```
 
-http://jsfiddle.net/michael_korbas/SPw47/7/
+http://jsfiddle.net/michael_korbas/nPkND/3/
 
 ### Advanced Pipeline
 Coming soon...
