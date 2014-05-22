@@ -121,7 +121,9 @@ And you're done! Easy, right?
 You can also chain another action to restore the `mesh.visibility` property to default value:
 
 `var action = new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, mesh, "visibility", 0.2, 1000);
+
 var action2 = new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, mesh, "visibility", 1.0, 1000);
+
 mesh.actionManager.registerAction(action).then(action2);
 `
 
