@@ -7,28 +7,71 @@ To use actions you have to attach an `BABYLON.ActionManager` to a mesh or to you
 `mesh.actionManager = new BABYLON.ActionManager(scene);`
 
 Once the ActionManager is created, you can start registering actions:
+
 `mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))`
 
 For instance this action will animate the `light.diffuse` property to black in 1000ms when the user will pick the mesh.
 
 You can also chain actions:
+
 `mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))
         .then(new BABYLON.SetValueAction(BABYLON.ActionManager.NoneTrigger, mesh.material, "wireframe", false))`
 
 In this case the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
 
 Finally, you can add condition to your actions. In this case, actions are launched when the trigger is fired if the condition is true:
-`
-var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
+
+`var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
     return light1.diffuse.equals(BABYLON.Color3.Red());
 });
-sphere.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, camera, "alpha", 0, 500, condition1));
-`
+sphere.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, camera, "alpha", 0, 500, condition1));`
 
 In this example, the `camera.alpha` property will be animated to 0 in 500ms when the user clicks the sphere only if the `light1.diffuse` property is equal to red.
 
 # Triggers
+For now, 5 different triggers are supported:
+
+The following list defines triggers associated with meshes:
+* `BABYLON.ActionManager.NoneTrigger`: Never raised. Used for sub-actions with `action.then` function
+* `BABYLON.ActionManager.OnPickTrigger`: Raised when the user touches/clicks on a mesh
+* `BABYLON.ActionManager.OnPointerOverTrigger`: Raised when the pointer is over a mesh. Raised just once
+* `BABYLON.ActionManager.OnPointerOutTrigger`: Raised when the pointer is no more over a mesh. Raised just once
+
+The following list defines triggers associated with scene:
+* `BABYLON.ActionManager.OnEveryFrameTrigger`: Raised once per frame.
 
 # Actions
+Most of the action have a `propertyPath` property. This string defines the path to the property to affect with the action. You can use direct values like `position` or `diffuse`. But you can also provide complex paths like `position.x`
+
+The following actions can be associated with a mesh:
+* `BABYLON.SwitchBooleanAction`: Used to switch the current value of a boolean property:
+
+`SwitchBooleanAction(trigger, target, propertyPath, condition)`
+
+* `BABYLON.SetValueAction`: Used to specify a direct value for a property:
+
+`SetValueAction(trigger, target, propertyPath, value, condition)`
+
+* `BABYLON.IncrementValueAction`: Add a specified value to a number property:
+
+`IncrementValueAction(trigger, target, propertyPath, value, condition)`
+
+* `BABYLON.PlayAnimationAction`: Launch an animation on a specified target:
+
+`PlayAnimationAction(trigger, target, from, to, loop, condition)`
+
+* `BABYLON.StopAnimationAction`: Stop an animation on a specified target:
+
+`StopAnimationAction(trigger, target, condition)`
+
+* `BABYLON.DoNothingAction`: Do nothing :)
+
+`DoNothingAction(trigger, condition)`
+
+* `BABYLON.CombineAction`: This action is a container. You can use it to execute many actions simultaneously on the same trigger. The children property must be an array of actions:
+
+`CombineAction(trigger, children, condition)`
+
+* `BABYLON.ExecuteCodeAction`:
 
 # Conditions
