@@ -5,6 +5,7 @@ To create the minified version of Babylon.js you can:
 ```
 <script src="Babylon/Math/babylon.math.js"></script>
 <script src="Babylon/Tools/babylon.database.js"></script>
+<script src="Babylon/Tools/babylon.tools.tga.js"></script>
 <script src="Babylon/Tools/babylon.tools.dds.js"></script>
 <script src="Babylon/Tools/babylon.smartArray.js"></script>
 <script src="Babylon/Tools/babylon.tools.js"></script>
@@ -15,6 +16,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Culling/babylon.boundingSphere.js"></script>
 <script src="Babylon/Culling/babylon.boundingBox.js"></script>
 <script src="Babylon/Culling/babylon.boundingInfo.js"></script>
+<script src="Babylon/Mesh/babylon.abstractMesh.js"></script>
 <script src="Babylon/Lights/babylon.light.js"></script>
 <script src="Babylon/Lights/babylon.pointLight.js"></script>
 <script src="Babylon/Lights/babylon.spotLight.js"></script>
@@ -32,6 +34,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Rendering/babylon.renderingGroup.js"></script>
 <script src="Babylon/babylon.scene.js"></script>
 <script src="Babylon/Mesh/babylon.vertexBuffer.js"></script>
+<script src="Babylon/Mesh/babylon.InstancedMesh.js"></script>
 <script src="Babylon/Mesh/babylon.mesh.js"></script>
 <script src="Babylon/Mesh/babylon.subMesh.js"></script>
 <script src="Babylon/Materials/textures/babylon.baseTexture.js"></script>
