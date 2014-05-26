@@ -12,4 +12,13 @@ The main idea is to export your scene to a .babylon format, and load it in your 
 
 Everything you need to know for Blender is on [David Catuhe's blog](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/28/babylon-js-how-to-load-a-babylon-file-produced-with-blender.aspx)
 
-Once you konw that, you could manipulate complex meshes, and I'm pretty sure you will be interested in learning [advanced texture techniques](https://github.com/BabylonJS/Babylon.js/wiki/14-Advanced-Texturing).
+Once you know that, you could manipulate complex meshes, and I'm pretty sure you will be interested in learning [advanced texture techniques](https://github.com/BabylonJS/Babylon.js/wiki/14-Advanced-Texturing).
+
+## Loading from stream
+
+You can also use the following code to load data from a string and not from a file:
+
+```BABYLON.SceneLoader.Load("", "data:...", engine, function (newScene) {
+});```
+
+In this case you just have to add "data:" before your string to let Babylon.js knows it has to load from a string and not from a file.
