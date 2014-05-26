@@ -14,7 +14,7 @@ Everything you need to know for Blender is on [David Catuhe's blog](http://blogs
 
 Once you know that, you could manipulate complex meshes, and I'm pretty sure you will be interested in learning [advanced texture techniques](https://github.com/BabylonJS/Babylon.js/wiki/14-Advanced-Texturing).
 
-## Loading from stream
+## Loading from a string
 
 You can also use the following code to load data from a string and not from a file:
 
