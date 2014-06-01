@@ -12,6 +12,8 @@ var octree = scene.createOrUpdateSelectionOctree()
 
 You can call the function each time you want to update your octree. This function accepts a parameter that defines the maximum number of meshes you want on octree's leaves. The default value is 64.
 
+**But warning: Octrees can be counterproductive if there are not enough meshes in your scene**
+
 # Managing dynamic meshes
 The main problem with octrees is that your meshes must be static. Indeed, an octree is not dynamic which means that it cannot take in account meshes's movement. 
 If you want to have dynamic meshes while keeping your octree, you can just register a mesh as dynamic like this:
