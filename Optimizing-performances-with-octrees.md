@@ -10,14 +10,15 @@ If your scene has a lot of meshes, it can be useful to create an octree to speed
 var octree = scene.createOrUpdateSelectionOctree()
 ```
 
-
 You can call the function each time you want to update your octree. This function accepts a parameter that defines the maximum number of meshes you want on octree's leaves. The default value is 64.
 
 # Managing dynamic meshes
 The main problem with octrees is that your meshes must be static. Indeed, an octree is not dynamic which means that it cannot take in account meshes's movement. 
 If you want to have dynamic meshes while keeping your octree, you can just register a mesh as dynamic like this:
 
-```octree.dynamicContent.push(mesh)```
+```
+octree.dynamicContent.push(mesh)
+```
 
 In this case, the octree will always select the dynamic mesh.
 
