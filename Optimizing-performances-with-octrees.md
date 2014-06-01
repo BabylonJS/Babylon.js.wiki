@@ -6,7 +6,9 @@ Babylon.js supports octrees through a class named ```BABYLON.Octree```. Dedicate
 # Optimizing meshes selection for rendering
 If your scene has a lot of meshes, it can be useful to create an octree to speed visible meshes selection (e.g. finding meshes the camera can see). To do so just call this function:
 
-```var octree = scene.createOrUpdateSelectionOctree()```
+```
+var octree = scene.createOrUpdateSelectionOctree()
+```
 
 You can call the function each time you want to update your octree. This function accepts a parameter that defines the maximum number of meshes you want on octree's leaves. The default value is 64.
 
