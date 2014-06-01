@@ -1,0 +1,35 @@
+Octrees are a really powerful data structure that can quickly select entities based on space coordinates.
+More on wikipedia: http://en.wikipedia.org/wiki/Octree
+
+Babylon.js supports octrees through a class named ```BABYLON.Octree```. Dedicated functions are available to help you create these octrees when required:
+
+# Optimizing meshes selection for rendering
+If your scene has a lot of meshes, it can be useful to create an octree to speed visible meshes selection (e.g. finding meshes the camera can see). To do so just call this function:
+
+```var octree = scene.createOrUpdateSelectionOctree()```
+
+You can call the function each time you want to update your octree. This function accepts a parameter that defines the maximum number of meshes you want on octree's leaves. The default value is 64.
+
+# Managing dynamic meshes
+The main problem with octrees is that your meshes must be static. Indeed, an octree is not dynamic which means that it cannot take in account meshes's movement. 
+If you want to have dynamic meshes while keeping your octree, you can just register a mesh as dynamic like this:
+
+```octree.dynamicContent.push(mesh)```
+
+In this case, the octree will always select the dynamic mesh.
+
+# Optimizing collisions and picking
+Computing collisions or picking on complex meshes (more than 10k vertices for instance) can be really slow. You can speed things up by subdividing your mesh into submeshes using ```mesh.subdivide(x)``` where x is the number of submeshes you want.
+
+Then you can optimize the selection of submeshes for collisions or picking by creating an octree on the mesh for its submeshes:
+
+```mesh.createOrUpdateSubmeshesOctree()```
+
+You can even specify the usage of octree independently:
+* ```mesh.useOctreeForCollisions```
+* ```mesh.useOctreeForPicking```
+* ```mesh.useOctreeForRenderingSelection```: Octree for submeshes can even be used during meshes selection based on camera field of view. Once a mesh is selected by the camera, if the mesh has submeshes, the camera has to select which one is visible. In this case having an octree can be really helpful. 
+
+# Demos
+* http://www.babylonjs.com/?OCTREE
+* http://www.babylonjs.com/?INSTANCES
