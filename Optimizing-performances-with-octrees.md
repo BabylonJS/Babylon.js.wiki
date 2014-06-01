@@ -27,12 +27,14 @@ Computing collisions or picking on complex meshes (more than 10k vertices for in
 
 Then you can optimize the selection of submeshes for collisions or picking by creating an octree on the mesh for its submeshes:
 
-```mesh.createOrUpdateSubmeshesOctree()```
+```
+mesh.createOrUpdateSubmeshesOctree()
+```
 
 You can even specify the usage of octree independently:
 * ```mesh.useOctreeForCollisions```
 * ```mesh.useOctreeForPicking```
-* ```mesh.useOctreeForRenderingSelection```: Octree for submeshes can even be used during meshes selection based on camera field of view. Once a mesh is selected by the camera, if the mesh has submeshes, the camera has to select which one is visible. In this case having an octree can be really helpful. 
+* ```mesh.useOctreeForRenderingSelection``` : Octree for submeshes can even be used during meshes selection based on camera field of view. Once a mesh is selected by the camera, if the mesh has submeshes, the camera has to select which one is visible. In this case having an octree can be really helpful. 
 
 # Demos
 * http://www.babylonjs.com/?OCTREE
