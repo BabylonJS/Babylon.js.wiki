@@ -35,6 +35,7 @@ To go further, you can also have a look at [tutorials](https://github.com/Babylo
 11. [Adding your own physics engine plugin to Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Adding-your-own-physics-engine-plugin-to-Babylon.js)
 12. [How to use the tags system](https://github.com/BabylonJS/Babylon.js/wiki/Tags)
 13. [How to use actions](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-Actions)
+14. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
