@@ -46,15 +46,15 @@ Parameter 3 - Frames per second requested: highest FPS possible in this animatio
 
 Parameter 4 - Type of change. Here you decide and enter what kind of value will be modified: is it a float (e.g. a translation), a vector (e.g. a direction), or a quaternion. Exact values are:
 
-  - BABYLON.Animation.ANIMATIONTYPE_FLOAT
-  - BABYLON.Animation.ANIMATIONTYPE_VECTOR3
-  - BABYLON.Animation.ANIMATIONTYPE_QUATERNION
+  - ```BABYLON.Animation.ANIMATIONTYPE_FLOAT```
+  - ```BABYLON.Animation.ANIMATIONTYPE_VECTOR3```
+  - ```BABYLON.Animation.ANIMATIONTYPE_QUATERNION```
 
 Parameter 5. Finally, you have to decide and enter the type of behavior this animation will take at its upper limit (e.g. will it continue on, will it begin again, will it stop at the last key value, etc.):
 
-* Use previous values and increment it: BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE
-* Restart from initial value: BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE
-* Keep their final value: BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT
+* Use previous values and increment it: ```BABYLON.Animation.ANIMATIONLOOPMODE_RELATIVE```
+* Restart from initial value: ```BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE```
+* Keep their final value: ```BABYLON.Animation.ANIMATIONLOOPMODE_CONSTANT```
 
 Now that we have our Animation object, it is time to say how those values will be modified. In our case, we want to scale our box, but not in a linear way: it must be faster when it became larger, and slower when it became thinner. So:
 
