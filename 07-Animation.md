@@ -97,7 +97,15 @@ Finally, you can launch your animation in one line of code, at any time in your 
 ```javascript
 scene.beginAnimation(box1, 0, 100, true);
 ```
-You can also choose to only play a part of the animation (here from 0 to 100), and choose to loop this animation (That is what we did here, due to the 'BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE' we did earlier).
+
+This function returns a ```BABYLON.Animatable``` object you can use to get access to individual animation (for instance using ```getAnimationByTargetProperty``` function).
+
+The ```BABYLON.Animatable``` object also supports the following functions:
+* ```pause()```
+* ```restart()```
+* ```stop()```
+
+You can also get access to current running ```BABYLON.Animatable``` objects by using ```scene.getAnimatableByTarget()``` providing the target object.
 
 And you are done! Don't hesitate to combine many animations for one mesh object... by creating more Animations and pushing them into the mesh's _animation_ property. ;)  We have now completed an Animation for box1.scaling.x. Maybe now you want to build an Animation for box1.scaling.y, and really get box1 moving playfully.
 
@@ -120,6 +128,8 @@ BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, e
     return BABYLON.Vector3.Lerp(startValue, endValue, gradient);
 };
 ```
+
+
 
 **3 - Complex animation**
 
