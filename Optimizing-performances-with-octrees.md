@@ -38,6 +38,11 @@ You can even specify the usage of octree independently:
 * ```mesh.useOctreeForPicking```
 * ```mesh.useOctreeForRenderingSelection``` : Octree for submeshes can even be used during meshes selection based on camera field of view. Once a mesh is selected by the camera, if the mesh has submeshes, the camera has to select which one is visible. In this case having an octree can be really helpful. 
 
+# GroundMesh
+For the specific case of ground meshes, Babylon.js provides a class called ```BABYLON.GroundMesh``` that you can create using ```BABYLON.Mesh.CreateGround``` and ```BABYLON.Mesh.CreateGroundFromHeightMap```.
+
+This object can be optimized for rendering, picking and collisions by calling ```groundMesh.optimize(subdivisions)```. But be careful, this will only work if there are enough vertices (more than 10K for instance).
+
 # Demos
 * http://www.babylonjs.com/?OCTREE
 * http://www.babylonjs.com/?INSTANCES
