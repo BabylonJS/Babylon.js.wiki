@@ -36,6 +36,7 @@ To go further, you can also have a look at [tutorials](https://github.com/Babylo
 12. [How to use the tags system](https://github.com/BabylonJS/Babylon.js/wiki/Tags)
 13. [How to use actions](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-Actions)
 14. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
+15. [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
