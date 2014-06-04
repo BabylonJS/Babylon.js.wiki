@@ -404,8 +404,8 @@ A vertexData is defined by the following JSON:
 
 }
 
-## Instance
-A isntance is defined by the following JSON:
+## Instances
+A instance is defined by the following JSON:
 
 {
 
