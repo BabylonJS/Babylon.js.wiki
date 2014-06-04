@@ -404,6 +404,25 @@ A vertexData is defined by the following JSON:
 
 }
 
+## Instance
+A isntance is defined by the following JSON:
+
+{
+
+    "name": string,
+
+    "tags": string,
+
+    "position": vector3,
+
+    "rotation": vector3 (can be omitted),
+
+    "rotationQuaternion": vector4 (can be omitted),
+
+    "scaling": vector3
+
+}
+
 ##  Meshes 
 A mesh is defined by the following JSON:
 
@@ -477,8 +496,12 @@ A mesh is defined by the following JSON:
 
     "autoAnimateTo": int,
 
-    "autoAnimateLoop": boolean
+    "autoAnimateLoop": boolean,
+
+    "instances": array of Instances (see below, can be omitted),
 }
+
+Please note that a parent mesh must be described before their children nodes
 
 ## SubMeshes
 A subMesh is defined by the following JSON:
