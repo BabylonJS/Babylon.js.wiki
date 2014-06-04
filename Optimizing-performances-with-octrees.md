@@ -7,12 +7,14 @@ Babylon.js supports octrees through a class named ```BABYLON.Octree```. Dedicate
 If your scene has a lot of meshes, it can be useful to create an octree to speed visible meshes selection (e.g. finding meshes the camera can see). To do so just call this function:
 
 ```
-var octree = scene.createOrUpdateSelectionOctree()
+var octree = scene.createOrUpdateSelectionOctree(capacity, maxDepth)
 ```
 
-You can call the function each time you want to update your octree. This function accepts a parameter that defines the maximum number of meshes you want on octree's leaves. The default value is 64.
+You can call the function each time you want to update your octree. This function accepts two parameters:
+* capacity: defines the maximum number of meshes you want on octree's leaves. The default value is 64.
+* maxDepth: defines the maximum depth (sub-levels) for your octree. Default value is 2 which means 8 * 8 * 8 = 512 blocks :) (This parameter takes precedence over capacity)
 
-**But warning: Octrees can be counterproductive if there are not enough meshes in your scene**
+**Warning: Octrees can be counterproductive if there are not enough meshes in your scene**
 
 # Managing dynamic meshes
 The main problem with octrees is that your meshes must be static. Indeed, an octree is not dynamic which means that it cannot take in account meshes's movement. 
@@ -30,7 +32,7 @@ Computing collisions or picking on complex meshes (more than 10k vertices for in
 Then you can optimize the selection of submeshes for collisions or picking by creating an octree on the mesh for its submeshes:
 
 ```
-mesh.createOrUpdateSubmeshesOctree()
+mesh.createOrUpdateSubmeshesOctree(capacity, maxDepth)
 ```
 
 You can even specify the usage of octree independently:
@@ -41,7 +43,7 @@ You can even specify the usage of octree independently:
 # GroundMesh
 For the specific case of ground meshes, Babylon.js provides a class called ```BABYLON.GroundMesh``` that you can create using ```BABYLON.Mesh.CreateGround``` and ```BABYLON.Mesh.CreateGroundFromHeightMap```.
 
-This object can be optimized for rendering, picking and collisions by calling ```groundMesh.optimize(subdivisions)```. But be careful, this will only work if there are enough vertices (more than 10K for instance).
+This object is optimized for rendering, picking and collisions by creating internally an octree (when subdivisions > 10).
 
 # Demos
 * http://www.babylonjs.com/?OCTREE
