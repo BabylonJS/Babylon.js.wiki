@@ -45,6 +45,16 @@ For the specific case of ground meshes, Babylon.js provides a class called ```BA
 
 This object is optimized for rendering, picking and collisions by creating internally an octree (when subdivisions > 10).
 
+# Using octrees manually
+You can also use octrees from your code to get a list of meshes or submeshes.
+
+Here are the helpful functions you can find on an octree:
+* ```select(frustumPlanes: Plane[], allowDuplicate: boolean)```
+* ```intersects(sphereCenter: Vector3, sphereRadius: number, allowDuplicate: boolean)```
+* ```intersectsRay(ray: Ray)```
+
+These functions return a [SmartArray](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.smartArray.ts) where duplicates are present or not according to ```allowDuplicate``` parameter/
+
 # Demos
 * http://www.babylonjs.com/?OCTREE
 * http://www.babylonjs.com/?INSTANCES
