@@ -43,7 +43,7 @@ You can even specify the usage of octree independently:
 # GroundMesh
 For the specific case of ground meshes, Babylon.js provides a class called ```BABYLON.GroundMesh``` that you can create using ```BABYLON.Mesh.CreateGround``` and ```BABYLON.Mesh.CreateGroundFromHeightMap```.
 
-This object is optimized for rendering, picking and collisions by creating internally an octree (when subdivisions > 10).
+By calling ```groundMesh.optimize(chunkSize)``` where chunkSize defines the number of submeshes you want, the mesh will be optimized for rendering, picking and collisions by creating internally an octree (Beware to select a correct chunkSize).
 
 # Using octrees manually
 You can also use octrees from your code to get a list of meshes or submeshes.
