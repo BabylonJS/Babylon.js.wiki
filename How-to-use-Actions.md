@@ -34,6 +34,9 @@ For now, 5 different triggers are supported:
 The following list defines triggers associated with meshes:
 * `BABYLON.ActionManager.NoneTrigger`: Never raised. Used for sub-actions with `action.then` function
 * `BABYLON.ActionManager.OnPickTrigger`: Raised when the user touches/clicks on a mesh
+* `BABYLON.ActionManager.OnLeftPickTrigger`: Raised when the user touches/clicks on a mesh with left button
+* `BABYLON.ActionManager.OnRightPickTrigger`: Raised when the user touches/clicks on a mesh with right button
+* `BABYLON.ActionManager.OnCenterPickTrigger`: Raised when the user touches/clicks on a mesh with center button
 * `BABYLON.ActionManager.OnPointerOverTrigger`: Raised when the pointer is over a mesh. Raised just once
 * `BABYLON.ActionManager.OnPointerOutTrigger`: Raised when the pointer is no more over a mesh. Raised just once
 
