@@ -180,6 +180,8 @@ A texture is defined by the following JSON:
 
     "hasAlpha": boolean,
 
+    "getAlphaFromRGB": boolean,
+
     "coordinatesMode": int (0 = explicit, 1 spherical, 2 = planar, 3 = cubic, 4 = projection, 5 = skybox),
 
     "uOffset": float,
