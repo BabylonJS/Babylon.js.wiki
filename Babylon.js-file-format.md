@@ -124,7 +124,9 @@ A light is defined by the following JSON:
 
     "diffuse": color3,
 
-    "specular": color3
+    "specular": color3,
+
+    "excludedMeshesIds": array of string
 
 }
 
