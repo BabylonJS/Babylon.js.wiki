@@ -452,6 +452,8 @@ A mesh is defined by the following JSON:
 
     "scaling": vector3,
 
+    "pivotMatrix": matrix,
+
     "infiniteDistance": boolean,
 
     "isVisible": boolean,
