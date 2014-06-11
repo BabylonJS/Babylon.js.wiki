@@ -456,6 +456,10 @@ A mesh is defined by the following JSON:
 
     "infiniteDistance": boolean,
 
+    "showBoundingBox": boolean,
+
+    "showSubMeshesBoundingBox": boolean,
+
     "isVisible": boolean,
 
     "isEnabled": boolean,
