@@ -1,6 +1,6 @@
 ## What you could expect
 
-This tutorial is going to learn you how you can load a complete scene from Blender, directly to BabylonJS !
+This tutorial is going to teach you how you can load a complete scene from Blender, directly to BabylonJS !
 Babylon engine can load an entire scene, or simply one 3D object.
 
 The main idea is to export your scene to a .babylon format, and load it in your javascript code. Blender has been chosen as our default modeling software because it's free and open-source, as BabylonJS.
