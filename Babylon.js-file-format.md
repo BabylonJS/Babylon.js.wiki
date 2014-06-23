@@ -155,6 +155,8 @@ A material is defined by the following JSON:
 
     "backFaceCulling": boolean,
 
+    "wireframe": boolean,
+
     "diffuseTexture": Texture (see below),
 
     "ambientTexture": Texture (see below),
