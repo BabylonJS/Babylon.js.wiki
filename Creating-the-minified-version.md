@@ -36,6 +36,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Mesh/babylon.vertexBuffer.js"></script>
 <script src="Babylon/Mesh/babylon.InstancedMesh.js"></script>
 <script src="Babylon/Mesh/babylon.mesh.js"></script>
+<script src="Babylon/Mesh/babylon.groundMesh.js"></script>
 <script src="Babylon/Mesh/babylon.subMesh.js"></script>
 <script src="Babylon/Materials/textures/babylon.baseTexture.js"></script>
 <script src="Babylon/Materials/textures/babylon.texture.js"></script>
@@ -104,6 +105,8 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/Actions/babylon.interpolateValueAction.js"></script>
 <script src="Babylon/Actions/babylon.directActions.js"></script>
 <script src="Babylon/Mesh/babylon.geometry.js"></script>
+<script src="Babylon/Tools/babylon.gamepads.js"></script>
+<script src="Babylon/Cameras/babylon.gamepadCamera.js"></script>
 ```
 
 * Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.exe) with the following [command batch](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.bat). You'll find the minified version (ourOwnBabylonJS.js) under the parent folder of the tool.
