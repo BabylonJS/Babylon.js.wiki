@@ -7,11 +7,11 @@ _Final result_
 
 ## How can I do this ?
 
-Those new type of textures are considered advanced because we are not used to deal with them, but you’ll see that it is very easy to develop them in JavaScript!
+These new types of textures are considered advanced because we are not used to dealing with them, but you’ll see that it is very easy to develop them in JavaScript!
 
 * **Mirror**
 
-Mirrors textures were created to simulate “mirrors” (!) which mean that babylon.js will compute for you the reflection and fill the texture with the results. A Mirror texture must be set in the _reflectionTexture_  channel of a _standardMaterial_ :
+Mirror textures are used to simulate “mirrors” (!) which means that babylon.js will compute the reflection and fill the texture with the results. A Mirror texture must be set in the _reflectionTexture_  channel of a _standardMaterial_ :
 
 ```javascript
 var mirrorMaterial = new BABYLON.StandardMaterial("texture4", scene);
@@ -20,7 +20,7 @@ mirrorMaterial.reflectionTexture.mirrorPlane = new BABYLON.Plane(0, -1.0, 0, -10
 mirrorMaterial.reflectionTexture.renderList = [sphere1, sphere2];
 ```
 
-A _mirrorTexture_ is created with a parameter that specify the size of the rendering buffer (512x512 here, better reflection quality if increased).
+A _mirrorTexture_ is created with a parameter that specifies the size of the rendering buffer (512x512 here, better reflection quality if increased).
 Then you have to define the reflection plane and a render list (the list of meshes to render inside the mirror).
 
 * **Bump Mapping**
@@ -41,14 +41,14 @@ var bumpMaterial = new BABYLON.StandardMaterial("texture1", scene);
 bumpMaterial.bumpTexture = new BABYLON.Texture("normalMap.jpg", scene);
 ```
 
-That’s it, the bump texture disturbs the normal to produce a result like this, where you should recognize our normal map:
+That’s it, the bump texture disturbs/perturbs the normal to produce a result like this, where you should recognize our normal map:
 
 ![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
 
  
 * **Video**
 
-If you want to display a movie in your scene, Babylon engine have a special texture, which is working as all the other ones, with a few parameters, including videos urls (an url array), the size of the video texture (here is 256), the scene and the last one is a boolean, if you want to use [mipmap](http://en.wikipedia.org/wiki/Mipmap) or not.
+If you want to display a movie in your scene, Babylon engine has a special texture, which works similar to other textures, with a few parameters. These parameters include videos urls (an url array), the size of the video texture (here is 256), the scene, and a final boolean that indicates if you want to use [mipmap](http://en.wikipedia.org/wiki/Mipmap) or not. Here is an example from our Flat2009 demo. This plays a video on the demo's tv screen (ecran = screen).  
 ```javascript
 ecran.material.diffuseTexture = new BABYLON.VideoTexture("video", 
 ["Scenes/Flat2009/babylonjs.mp4", "Scenes/Flat2009/babylonjs.webm"], 256, scene, true);
@@ -67,14 +67,14 @@ You can also change the loop or autoplay parameter with a boolean variable.
 
 * **Multi materials**
 
-Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want that your mesh looks different depending of height, or depth, or… E.g. you can see below a map with multi materials texture (sand, rock, and snow).
+Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want your mesh to look different at diferent locations along its height, or depth, or… E.g. you can see below a map with multi materials texture (sand, rock, and snow).
 
 ![multimap](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/0513.image_5F00_thumb_5F00_69C156E1.png)
 
-To talk about multi materials, you have a strong blog post on David Catuhe’s blog:
+David Catuhe has provided a compreshensive post about multi materials... on his blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 
-You can also have a look to this article to know more about textures:
+You can also have a look at this article to learn more about textures:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
 
 ## Next step
