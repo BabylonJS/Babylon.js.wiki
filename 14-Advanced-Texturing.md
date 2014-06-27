@@ -71,7 +71,7 @@ Using a dedicated texture, multi materials can be assigned to one single mesh. I
 
 ![multimap](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/0513.image_5F00_thumb_5F00_69C156E1.png)
 
-David Catuhe has provided a compreshensive post about multi materials... on his blog:
+David Catuhe has provided a comprehensive post about multi materials... on his blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 
 You can also have a look at this article to learn more about textures:
