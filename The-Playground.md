@@ -1,7 +1,7 @@
 ## Introducing... 
 # The BabylonJS Playground!
 
-![](http://urbanproductions.com/wingy/babylon/misc/playground01.jpg)
+![](http://urbanproductions.com/wingy/babylon/misc/playground02.jpg)
 A Saved 'Custom' Playground Scene: http://www.babylonjs.com/playground/#1QAD1T
 
 ## What is it?
