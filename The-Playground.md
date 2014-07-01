@@ -85,7 +85,7 @@ And lastly, if you want to load a specific pre-installed demo scene, such as the
 
 http://www.babylonjs.com/playground/?12
 
-Hey, thanks for reading this tutorial and for discovering the BabylonJS playground.  We are very proud of it, and we think you will enjoy using it.  This tutorial is still very new, and will likely be changing often.  Be sure to check back for updates and future features.
+Hey, thanks for reading this tutorial and for discovering the BabylonJS playground.  We are very proud of it, and we think you will enjoy using it.  This tutorial is still quite new, and will likely be changing often.  Be sure to check back for updates and future features.
 
 ### The BabylonJS Playground is located at... http://www.babylonjs.com/playground/
 
