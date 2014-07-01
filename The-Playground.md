@@ -41,7 +41,7 @@ The playground's left-side code editor is a 'smart' editor which is based-upon [
 ## The Rendering Canvas
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_rc01.jpg)
 
-What can you say about the BabylonJS webGL rendering canvas, other than "IT IS THE COOLEST THING ON THE PLANET!".  This right side area of the playground is where the BabylonJS webGl framework attempts to render the scene that you currently have in the editor.  Is it rendering canvas blank?  Did you click the Run button?  Have you got a camera?  Is the camera aimed correctly?  Do you have some lighting or an emissiveColor set on your mesh's material?
+What can you say about the BabylonJS webGL rendering canvas, other than "IT IS THE COOLEST THING ON THE PLANET!".  This right side area of the playground is where the BabylonJS webGL framework attempts to render the scene that you currently have in the editor.  Is it rendering canvas blank?  Did you click the Run button?  Have you got a camera?  Is the camera aimed correctly?  Do you have some lighting or an emissiveColor set on your mesh's material?
 
 If your code is wrapped in a createScene() function, does it include *var scene = new BABYLON.Scene(engine);* near the top of the function?  How about a *return scene;* line as the last line inside the function braces?  Do you have some mesh like a box, cylinder, ground, sphere, plane, torus, torusknot, etc?  
 
