@@ -6,7 +6,7 @@
 
 ## What is it?
 
-The BabylonJS Playground is an on-line whiteboarding and experimenting application... used to assist in creating scenes for the Javascript-based BabylonJS webGL framework.  Your browser must have be WebGL-ready and Javascript active, to use the playground.   Most modern browsers have these capabilites.
+The BabylonJS Playground is an on-line whiteboarding and experimenting application... used to assist in creating scenes for the Javascript-based BabylonJS webGL framework.  Your browser must have be WebGL-ready and Javascript active, to use the playground.   Most modern browsers have these capabilities.
 
 Briefly said, you can enter or modify Javascript-based BabylonJS scene code on the left side 'editor' portion of the playground, press the Run button, and the playground will attempt to render the webGL scene on the right side, using the latest version of the BabylonJS framework.
 
@@ -45,7 +45,7 @@ What can you say about the BabylonJS webGL rendering canvas, other than "IT IS T
 
 If your code is wrapped in a createScene() function, does that function include *var scene = new BABYLON.Scene(engine);* near the top of the function?  How about a *return scene;* line as the last line inside the function braces?  Do you have some mesh like a box, cylinder, ground, sphere, plane, torus, torusknot, etc?  
 
-Are you running in free-flying mode and not wrapping your code in a createScene() function?  That's okay, but you still need a camera, a light, and a mesh shape.  These are a few things that can prevent your scene from rendering.  Study the playground demo scenes listed in the Scene Selector drop-down menu, and soon you will be a BabylonJS playground expert.
+Are you running in free-flying mode and not wrapping your code in a createScene() function?  That's allowed, but you still need a camera, a light, and a mesh shape.  These are a few things that can prevent your scene from rendering.  Study the playground demo scenes listed in the Scene Selector drop-down menu, and soon you will be a BabylonJS playground expert.
 
 
 
