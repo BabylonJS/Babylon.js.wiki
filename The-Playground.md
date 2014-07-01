@@ -62,7 +62,8 @@ http://www.babylonjs.com/playground/
 If you choose one of the demo scenes from the drop-down Scene Selector button, the playground URL will change to this:
 
 http://www.babylonjs.com/playground/#
-(Feel free to edit the code of the demo scenes and click Run or Save.  You can't damage the pre-installed demos)
+
+(Feel free to edit the code of the demo scenes and click Run or Save. You can't damage the pre-installed demos)
 
 When you save a scene to the playground's database in order to share the URL with others or remember the scene for later, the URL will look something like this:
 
