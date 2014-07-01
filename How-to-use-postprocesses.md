@@ -11,8 +11,6 @@ We will get back to _fragmentUrl_, _parameters _and _samplers _parameters.
 
 The ratio is used to define the size of the postprocess (0.5 means that your postprocess will have a width = canvas.width * 0.5 and a height = canvas.height * 0.5).
 
-**Warning: The camera parameter is deprecated, it will keep compatibility with your applications using the old system of postprocesses.**
-
 The samplingMode can be one of the following:
 * BABYLON.Texture.NEAREST_SAMPLINGMODE
 * BABYLON.Texture.BILINEAR_SAMPLINGMODE (**default**)
