@@ -36,7 +36,7 @@ The playground's top menu currently contains 8 buttons:
 
 The playground's left-side code editor is a 'smart' editor which is based-upon [the Ace Editor](http://ace.c9.io/).  The playground editor has many fantastic features.  It uses type-ahead features such as automatically adding matched quotes, parentheses, braces, and brackets... handy things for a programming editor.  It tries to spot programming errors, and places little icons along the left side when it sees potential syntax problems.  If you place your mouse pointer over these little icons that sometimes appear, the editor will pop-up a small window telling you about what it has seen.  The editor also has syntax highlighting, code-folding, text drag-and-drop, automatic indent and outdent, and a 4 million line capacity. Telling of the many features of our editor... is beyond the scope of this tutorial.  You can learn more about the wonderful Ace Editor... with [a visit to their website](http://ace.c9.io/#nav=about)... and by simply spending some time using the playground editor.
 
-**oops** - One of the most important features in any programmer's editor... is UNDO and REDO, and our playground editor fully supports both of these features.  I am not familiar with the undo and redo keypresses for all OS systems, but for Windows... undo is Control-z and redo is Shift-Control-z.  I do not know the exact limits to the undo and redo 'stack' for our editor, but it is very large.  In other words, you may use many undo and redo keypresses.  This is very handy, and again, we love it.
+**oops** - One of the most important features in any programmer's editor... is UNDO and REDO, and our playground editor fully supports both of these features.  I am not familiar with the undo and redo keypresses for all OS systems, but for Windows... undo is Control-z and redo is Shift-Control-z.  You can do multiple undo and redo, as well. This is very handy, and again, we love it.
 
 ## The Rendering Canvas
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_rc01.jpg)
@@ -46,8 +46,6 @@ What can you say about the BabylonJS webGL rendering canvas, other than "IT IS T
 If your code is wrapped in a createScene() function, does it include *var scene = new BABYLON.Scene(engine);* near the top of the function?  How about a *return scene;* line as the last line inside the function braces?  Do you have some mesh like a box, cylinder, ground, sphere, plane, torus, torusknot, etc?  
 
 Are you running in free-flying mode and not wrapping your code in a createScene() function?  That is certainly allowed, but you still need a camera, a light, and a mesh shape.  These are a few things that can prevent your scene from rendering.  Study the playground demo scenes listed under the drop-down Scene Selector button, and soon you will be a BabylonJS playground expert.
-
-
 
 ## Compilation Errors
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_ce01.jpg)
@@ -84,6 +82,11 @@ http://www.babylonjs.com/playground/#1QAD1T#2
 And lastly, if you want to load a specific pre-installed demo scene, such as the #12 Particles demo, you can use a URL that looks like this:
 
 http://www.babylonjs.com/playground/?12
+
+
+## Maintaining Your Focus
+Sometimes you will run a scene and use your cursor keys and mouse in the rendering canvas, and then want to 'focus' back to the editor... to make some more code changes.  Sometimes, you will need to mouse-click somewhere in the editor area... to give the editor focus again.  Once the editor has focus, your cursor keys will, once again, move the editor's cursor.  This happens most often when a Babylon FreeCamera is the active camera.
+
 
 Hey, thanks for reading this tutorial and for discovering the BabylonJS playground.  We are very proud of it, and we think you will enjoy using it.  This tutorial is still quite new, and will likely be changing often.  Be sure to check back for updates and future features.
 
