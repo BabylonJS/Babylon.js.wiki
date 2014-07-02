@@ -32,7 +32,7 @@ The playground's top menu currently contains 8 buttons:
 **Fullscreen** - The Fullscreen button also needs very little explaining. This button causes the right side rendering canvas to go into fullscreen mode.  Upon entering fullscreen mode, your browser will provide instructions about how to exit fullscreen mode and return to the playground's default split-screen mode.
 
 ## The Editor
-![](http://urbanproductions.com/wingy/babylon/misc/playground_ed01.jpg)
+![](http://urbanproductions.com/wingy/babylon/misc/playground_ed02.jpg)
 
 The playground's left-side code editor is a 'smart' editor which is based-upon [the Ace Editor](http://ace.c9.io/).  The playground editor has many fantastic features.  It uses type-ahead features such as automatically adding matched quotes, parentheses, braces, and brackets... handy things for a programming editor.  It tries to spot programming errors, and places little icons along the left side when it sees potential syntax problems.  If you place your mouse pointer over these little icons that sometimes appear, the editor will pop-up a small window telling you about what it has seen.  The editor also has syntax highlighting, code-folding, text drag-and-drop, automatic indent and outdent, and a 4 million line capacity. Telling of the many features of our editor... is beyond the scope of this tutorial.  You can learn more about the wonderful Ace Editor... with [a visit to their website](http://ace.c9.io/#nav=about)... and by simply spending some time using the playground editor.
 
