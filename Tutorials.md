@@ -17,3 +17,4 @@ Here you will find tutorials about specific parts of babylon.js.
 1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment)
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
+[The Playground Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground)
