@@ -133,5 +133,5 @@ In this case, the first click will hide the button, the following click will res
 
 # Playground
 If you want to play with actions, you can try them on our playground:
-http://www.babylonjs.com/playground/?16
+http://www.babylonjs.com/playground/?17
 
