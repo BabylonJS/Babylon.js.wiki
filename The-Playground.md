@@ -65,7 +65,7 @@ http://www.babylonjs.com/playground/#
 
 When you save a scene to the playground's database in order to share the URL with others or remember the scene for later, the URL will look something like this:
 
-hhttp://www.babylonjs.com/playground/#QKQHS
+http://www.babylonjs.com/playground/#QKQHS
 
 (Be sure to bookmark it, using your browser's bookmark system)
 
