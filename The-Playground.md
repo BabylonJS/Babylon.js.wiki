@@ -8,7 +8,7 @@ A Saved 'Custom' Playground Scene: http://www.babylonjs.com/playground/#QKQHS
 
 The BabylonJS Playground is an on-line white-boarding and experimenting application... used to assist in creating scenes for the Javascript-based BabylonJS webGL framework.  Your browser must be WebGL-ready and have Javascript active... in order to use the playground.   Most modern browsers have these capabilities.
 
-Briefly said, you can enter or modify Javascript-based BabylonJS scene code on the left side 'editor' portion of the playground, press the Run button, and the playground will attempt to render the webGL scene on the right side, using the latest version of the BabylonJS framework.
+Briefly said, you can enter or modify Javascript-based BabylonJS scene code on the left-side 'editor' portion of the playground, press the Run button, and the playground will attempt to render the webGL scene on the right side, using the latest version of the BabylonJS framework.
 
 ## The Top Menu
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_tm01.jpg)
@@ -29,7 +29,7 @@ The playground's top menu currently contains 8 buttons:
 
 **Scene Selector** - This pull-down selector button (shown as 'Custom' in the picture above)... is used to select any of the pre-installed playground demo scenes.  'Custom' is not the name of any of those demo scenes.  The reason that it says 'Custom' is because the scene in the editor at the time that the picture was taken... was a 'custom' scene.  It was a modified Basic Scene demo that I created for use in the picture.  Often, when you first arrive at the playground site, this button will be labeled 'Basic Scene'.  No matter what label is currently on the button, the button is called the **Scene Selector** button.
  
-**Fullscreen** - The Fullscreen button also needs very little explaining. This button causes the right side rendering canvas to go into fullscreen mode.  Upon entering fullscreen mode, your browser will provide instructions about how to exit fullscreen mode and return to the playground's default split-screen mode.
+**Fullscreen** - The Fullscreen button also needs very little explaining. This button causes the right-side rendering canvas to go into fullscreen mode.  Upon entering fullscreen mode, your browser will provide instructions about how to exit fullscreen mode and return to the playground's default split-screen mode.
 
 ## The Editor
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_ed02.jpg)
@@ -41,7 +41,7 @@ The playground's left-side code editor is a 'smart' editor which is based-upon [
 ## The Rendering Canvas
 ![](http://urbanproductions.com/wingy/babylon/misc/playground_rc01.jpg)
 
-What can you say about the BabylonJS webGL rendering canvas, other than "IT IS THE COOLEST THING ON THE PLANET!".  This right side area of the playground is where the BabylonJS webGL framework attempts to render the scene that you currently have in the editor.  Is the rendering canvas blank?  Did you click the Run button?  Have you got a camera?  Is the camera aimed correctly?  Do you have some lighting or an emissiveColor set on your mesh's material?
+What can you say about the BabylonJS webGL rendering canvas, other than "IT IS THE COOLEST THING ON THE PLANET!".  This right-side area of the playground is where the BabylonJS webGL framework attempts to render the scene that you currently have in the editor.  Is the rendering canvas blank?  Did you click the Run button?  Have you got a camera?  Is the camera aimed correctly?  Do you have some lighting or an emissiveColor set on your mesh's material?
 
 If your code is wrapped in a createScene() function, does it include *var scene = new BABYLON.Scene(engine);* near the top of the function?  How about a *return scene;* line as the last line inside the function braces?  Do you have some mesh like a box, cylinder, ground, sphere, plane, torus, torusknot, etc?  
 
