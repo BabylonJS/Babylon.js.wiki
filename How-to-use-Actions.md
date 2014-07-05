@@ -39,6 +39,15 @@ The following list defines triggers associated with meshes:
 * `BABYLON.ActionManager.OnCenterPickTrigger`: Raised when the user touches/clicks on a mesh with center button
 * `BABYLON.ActionManager.OnPointerOverTrigger`: Raised when the pointer is over a mesh. Raised just once
 * `BABYLON.ActionManager.OnPointerOutTrigger`: Raised when the pointer is no more over a mesh. Raised just once
+* `BABYLON.ActionManager.OnIntersectionEnterTrigger`: Raised when the mesh is in intersection with another mesh. Raised just once
+* `BABYLON.ActionManager.OnIntersectionExitTrigger`: Raised when the mesh is no more in intersection with another mesh. Raised just once
+
+For intersection triggers, you have to specify the "other" mesh with the following code:
+```
+mesh.actionManager.registerAction(new BABYLON.SetValueAction(
+        { trigger: BABYLON.ActionManager.OnIntersectionEnterTrigger, parameter: otherMesh }, 
+        mesh, "scaling", new BABYLON.Vector3(1.2, 1.2, 1.2)));
+```
 
 The following list defines triggers associated with scene:
 * `BABYLON.ActionManager.OnEveryFrameTrigger`: Raised once per frame.
