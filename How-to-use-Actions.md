@@ -20,11 +20,12 @@ You can also chain actions:
 In this case the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
 
 Finally, you can add condition to your actions. In this case, actions are launched when the trigger is fired if the condition is true:
-
-`var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
+```
+var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
     return light1.diffuse.equals(BABYLON.Color3.Red());
 });
-sphere.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, camera, "alpha", 0, 500, condition1));`
+sphere.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, camera, "alpha", 0, 500, condition1));
+```
 
 In this example, the `camera.alpha` property will be animated to 0 in 500ms when the user clicks the sphere only if the `light1.diffuse` property is equal to red.
 
