@@ -85,18 +85,18 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
         arrayObj[i].dispose(false);
     }
 
-    newMesh.setVerticesData(savedPosition, BABYLON.VertexBuffer.PositionKind, false);
-    newMesh.setVerticesData(savedNormal, BABYLON.VertexBuffer.NormalKind, false);
+    newMesh.setVerticesData(BABYLON.VertexBuffer.PositionKind, savedPosition, false);
+    newMesh.setVerticesData(BABYLON.VertexBuffer.NormalKind, savedNormal, false);
     if (arrayUv.length > 0)
-        newMesh.setVerticesData(arrayUv, BABYLON.VertexBuffer.UVKind, false);
+        newMesh.setVerticesData(BABYLON.VertexBuffer.UVKind, arrayUv, false);
     if (arrayUv2.length > 0)
-        newMesh.setVerticesData(arrayUv, BABYLON.VertexBuffer.UV2Kind, false);
+        newMesh.setVerticesData(BABYLON.VertexBuffer.UV2Kind, arrayUv, false);
     if (arrayColor.length > 0)
-        newMesh.setVerticesData(arrayUv, BABYLON.VertexBuffer.ColorKind, false);
+        newMesh.setVerticesData(BABYLON.VertexBuffer.ColorKind, arrayUv, false);
     if (arrayMatricesIndices.length > 0)
-        newMesh.setVerticesData(arrayUv, BABYLON.VertexBuffer.MatricesIndicesKind, false);
+        newMesh.setVerticesData(BABYLON.VertexBuffer.MatricesIndicesKind, arrayUv, false);
     if (arrayMatricesWeights.length > 0)
-        newMesh.setVerticesData(arrayUv, BABYLON.VertexBuffer.MatricesWeightsKind, false);
+        newMesh.setVerticesData(BABYLON.VertexBuffer.MatricesWeightsKind, arrayUv, false);
 
     newMesh.setIndices(arrayIndice);
     return newMesh;
