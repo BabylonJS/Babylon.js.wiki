@@ -55,6 +55,8 @@ That’s it!  Easy!
 
 Now, your camera is going to fall on the y-axis until it collides with the ground.  And, your camera will collide with the box when you move it too near to it.
 
+**4 - Apply collision**
+You can also do the same thing with a mesh by playing with ```mesh.ellipsoid``` property and ```mesh.moveWithCollisions(velocity)``` function.
 
 ## Next step
 Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh?  Good, because that is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
