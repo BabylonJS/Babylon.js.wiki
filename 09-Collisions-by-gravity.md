@@ -56,6 +56,7 @@ That’s it!  Easy!
 Now, your camera is going to fall on the y-axis until it collides with the ground.  And, your camera will collide with the box when you move it too near to it.
 
 **4 - Apply collision**
+
 You can also do the same thing with a mesh by playing with ```mesh.ellipsoid``` property and ```mesh.moveWithCollisions(velocity)``` function.
 
 ## Next step
