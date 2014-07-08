@@ -105,13 +105,13 @@ Most of the action have a `propertyPath` property. This string defines the path 
 # Conditions
 There are three kinds of conditions:
 
-* `BABYLON.valueCondition': This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
-   * `BABYLON.valueCondition.IsEqual`
-   * `BABYLON.valueCondition.IsDifferent`
-   * `BABYLON.valueCondition.IsGreater`
-   * `BABYLON.valueCondition.IsLesser`
+* `BABYLON.ValueCondition`: This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
+   * `BABYLON.ValueCondition.IsEqual`
+   * `BABYLON.ValueCondition.IsDifferent`
+   * `BABYLON.ValueCondition.IsGreater`
+   * `BABYLON.ValueCondition.IsLesser`
 
-`valueCondition(actionManager, target, propertyPath, value, operator)`
+`ValueCondition(actionManager, target, propertyPath, value, operator)`
 
 * `BABYLON.PredicateCondition`: This condition uses a predicate to determine its state:
 
