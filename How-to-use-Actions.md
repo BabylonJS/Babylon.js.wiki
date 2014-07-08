@@ -103,19 +103,23 @@ Most of the action have a `propertyPath` property. This string defines the path 
 `InterpolateValueAction(trigger, target, propertyPath, value, duration, condition, stopOtherAnimations)`
 
 # Conditions
-There are two kind of conditions:
+There are three kinds of conditions:
 
-* `BABYLON.StateCondition': This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
-   * `BABYLON.StateCondition.IsEqual`
-   * `BABYLON.StateCondition.IsDifferent`
-   * `BABYLON.StateCondition.IsGreater`
-   * `BABYLON.StateCondition.IsLesser`
+* `BABYLON.valueCondition': This condition is true when a given property is equal / greater / lesser / different from a specific value. The following operands are thus supported:
+   * `BABYLON.valueCondition.IsEqual`
+   * `BABYLON.valueCondition.IsDifferent`
+   * `BABYLON.valueCondition.IsGreater`
+   * `BABYLON.valueCondition.IsLesser`
 
-`StateCondition(actionManager, target, propertyPath, value, operator)`
+`valueCondition(actionManager, target, propertyPath, value, operator)`
 
 * `BABYLON.PredicateCondition`: This condition uses a predicate to determine its state:
 
 `PredicateCondition(actionManager, predicate)`
+
+* `BABYLON.StateCondition`: This condition checks the ```state``` property of an object and compare it to given value:
+
+`StateCondition(actionManager, target, value)`
 
 # Experimenting actions
 So basically, let's imagine you want to almost hide a mesh when the user touches it.
