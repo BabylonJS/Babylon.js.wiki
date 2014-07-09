@@ -112,7 +112,7 @@ As you toured the Babylon.js Playground demo scenes, you surely saw some .positi
 
 **POSITION** - Every mesh is POSITIONED in a scene... using X, Y, and Z settings.  You can think of the .position property... as the mesh's LOCATION.
 
-**ROTATION** - Every mesh is ROTATED in a scene... by setting the amount of spin around the shape's X, Y, and Z axes.  Picture a box, with a rod stuck through every side and coming out the opposite side.  There are 6 sides to a box, so there would be 3 rods, and X rod, a Y rod, and a Z rod.  Rotation is the amount of spin... around each of these invisible rods.  
+**ROTATION** - Every mesh is ROTATED in a scene... by setting the amount of spin around the shape's X, Y, and Z axes.  Picture a box, with a rod stuck through every side and coming out the opposite side.  There are 6 sides to a box, so there would be 3 rods, an X rod, a Y rod, and a Z rod.  Rotation is the amount of spin... around each of these invisible rods.  
 
 Let's take a look at a playground scene that I once created and saved:
 
