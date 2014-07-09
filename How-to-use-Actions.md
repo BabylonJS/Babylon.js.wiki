@@ -32,7 +32,7 @@ sphere.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.A
 In this example, the `camera.alpha` property will be animated to 0 in 500ms when the user clicks the sphere only if the `light1.diffuse` property is equal to red.
 
 # Triggers
-For now, 5 different triggers are supported:
+Currently, 10 different triggers are supported:
 
 The following list defines triggers associated with meshes:
 * `BABYLON.ActionManager.NoneTrigger`: Never raised. Used for sub-actions with `action.then` function
