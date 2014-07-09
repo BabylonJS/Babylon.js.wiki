@@ -1,5 +1,6 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+ * Support physics and instances for 3dsmax exporter
  * Blurred shadow maps
  * Add support for https://github.com/lo-th/Oimo.js
  * Morph targets
@@ -11,4 +12,3 @@ Here are the next updates we will *probably* add to babylon.js:
  * Collisions on webworkers
  * Binary file format
  * Support for ContextLost and ContextRestore (https://github.com/BabylonJS/Babylon.js/issues/36)
- 
