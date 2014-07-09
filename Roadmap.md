@@ -1,5 +1,6 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+ * Blurred shadow maps
  * Add support for https://github.com/lo-th/Oimo.js
  * Morph targets
  * LOD system
