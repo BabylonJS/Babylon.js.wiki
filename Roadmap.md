@@ -1,5 +1,6 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+ * New triggers for action: keyUp, keyDown
  * Support physics and instances for 3dsmax exporter
  * Blurred shadow maps
  * Add support for https://github.com/lo-th/Oimo.js
