@@ -30,7 +30,7 @@ For more basic tutorials, see our [Basic Series Tutorials](https://github.com/Ba
 5. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
 6. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
 7. [How to create your own file importer](https://github.com/BabylonJS/Babylon.js/wiki/Creating-your-own-file-importer)
-8. [How to use OculusOrientedCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-Oculus-Rift-with-Babylon.js)
+8. [How to use OculusCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-Oculus-Rift-with-Babylon.js)
 9. [How to use VirtualJoysticksCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-VirtualJoysticksCamera-with-Babylon.js)
 10. [How to use PostProcessRenderPipeline](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-PostProcessRenderPipeline)
 11. [Adding your own physics engine plugin to Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Adding-your-own-physics-engine-plugin-to-Babylon.js)
