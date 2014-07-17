@@ -26,18 +26,28 @@ And finally, you will have to define where the shadows will be displayed... by s
 ground.receiveShadows = true;
 ```
 
-**Options**
+**Filters**
 
-If you want to go further, you can choose to use the “varianceShadowMap” parameter:
+If you want to go further, you can activate shadows filtering.
+
+There are two filters available:
+
+1. Variance shadow map 
 ```javascript
-shadowGenerator.useVarianceShadowMap = false;
+shadowGenerator.useVarianceShadowMap = true;
 ```
-
 It is _true_ by default, because it is useful to decrease the aliasing of the shadow.  But if you want to reduce computation time, feel free to change it.
 
-Keep in mind that this shadow generator can only be used with one light.  If you want to generate shadows from another light, then you will need to create another shadow generator.
+2. Poisson sampling
+```javascript
+shadowGenerator.usePoissonSampling = true;
+```
+If you set this one to _true_, Variance shadow maps will be disabled. This filter uses Poisson sampling to soften shadows. Result is better but slower
+
 
 ## About the light
+Keep in mind that this shadow generator can only be used with one light.  If you want to generate shadows from another light, then you will need to create another shadow generator.
+
 Only directional lights can cast shadows:
 
 ```
