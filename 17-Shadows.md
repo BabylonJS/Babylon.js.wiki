@@ -32,13 +32,13 @@ If you want to go further, you can activate shadows filtering.
 
 There are two filters available:
 
-1. Variance shadow map 
+* Variance shadow map 
 ```javascript
 shadowGenerator.useVarianceShadowMap = true;
 ```
 It is _true_ by default, because it is useful to decrease the aliasing of the shadow.  But if you want to reduce computation time, feel free to change it.
 
-2. Poisson sampling
+* Poisson sampling
 ```javascript
 shadowGenerator.usePoissonSampling = true;
 ```
