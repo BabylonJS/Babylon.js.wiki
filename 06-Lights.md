@@ -127,6 +127,13 @@ It is also interesting to note that neither plane blocks the lights.  You can se
 
 As a last note, I want you to know that the left plane's material.backFaceCulling = false.  Whether it is set to true or false, there will be no change in how lights affect backfaces.  The lights are primarily concerned about the direction of the lighting normals (the arrows).  The standard babylon.js plane (and ground) has its lighting normals aimed toward the frontface.
 
+**NEW**:  In recent versions of Babylon.js, a new property was introduced... called _.range_:
+
+```javascript
+light.range = 300;
+```
+More information about the _.range_ property... coming soon.  Stay tuned.
+
 ## Next Step ##
 With the use of babylon.js powerful lights, your scene is likely really starting to 'shine'.  And don't forget that you can animate light positions, directions, colors, and therefore create wonderful 'light shows'.  We'll talk about that soon, or have fun discovering how to do it on your own.  Maybe you could do light property settings inside the scene's render loop function.  Its fun and beautiful!
 
