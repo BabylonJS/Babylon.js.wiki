@@ -86,18 +86,7 @@ light0.groundColor = new BABYLON.Color3(0, 0, 0);
 
 _White/black hemispheric light - upward pixels white (diffuse), downward pixels black (groundColor)_
 
-Our [web site](http://www.babylonjs.com/) has a nice lights demo in the Features Tests section, and the source code to its scene creation function... can be found [right here](https://github.com/BabylonJS/Babylon.js/blob/master/Samples/Scenes/Customs/lights_test.js).  Use this function along with the basic scene knowledge you have gathered in previous tutorials, and you can experiment with our lights feature test... at home.
-
-You may want to click the 'raw' button before highlighting and copying that function.  Then you can paste a copy into a text editor, and maybe save it as  'scene_tuto.js' (see tutorial #2 for a reminder).  Remember to change the line in your basic scene... 
-
-```javascript
-scene = createSceneTuto(engine);
-```
-to instead be...
-
-```javascript
-scene = CreateLightsTestScene(engine);
-```
+Our [web site](http://www.babylonjs.com/) has a nice lights demo in the Features Tests section, and a similar lights demo can be found at our 'playground', [right here](http://www.babylonjs.com/playground/?06).
 
 ## Extra Information About Babylon.js One-Line Constructors: ##
 Here is an example of a babylon.js one-line constructor:
