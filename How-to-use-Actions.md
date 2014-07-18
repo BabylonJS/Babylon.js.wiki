@@ -16,7 +16,7 @@ For instance this action will animate the `light.diffuse` property to black in 1
 You can also chain actions:
 ```
 mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))
-        .then(new BABYLON.SetValueAction(BABYLON.ActionManager.NoneTrigger, mesh.material, "wireframe", false))
+        .then(new BABYLON.SetValueAction(BABYLON.ActionManager.NothingTrigger, mesh.material, "wireframe", false))
 ```
 
 In this case the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
@@ -35,7 +35,7 @@ In this example, the `camera.alpha` property will be animated to 0 in 500ms when
 Currently, 10 different triggers are supported:
 
 The following list defines triggers associated with meshes:
-* `BABYLON.ActionManager.NoneTrigger`: Never raised. Used for sub-actions with `action.then` function
+* `BABYLON.ActionManager.NothingTrigger`: Never raised. Used for sub-actions with `action.then` function
 * `BABYLON.ActionManager.OnPickTrigger`: Raised when the user touches/clicks on a mesh
 * `BABYLON.ActionManager.OnLeftPickTrigger`: Raised when the user touches/clicks on a mesh with left button
 * `BABYLON.ActionManager.OnRightPickTrigger`: Raised when the user touches/clicks on a mesh with right button
