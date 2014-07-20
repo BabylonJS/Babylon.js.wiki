@@ -206,14 +206,14 @@ box.rotation = new BABYLON.Vector3(Math.PI/2, 0, -.707);
 ```
 If you think that it rotates our box in a positive (+) direction 90 degrees around the x-axis, AND ALSO rotates our box 45 degrees in a negative (-) direction around the z-axis, you would be correct.  
 
-Even though Vector3 values can contain very large negative or positive numbers, it is rarely necessary for any xValue, yValue, or zValue... to be outside the range of -6.28 to +6.28 **for setting rotations**?  Any numbers outside that range would be unnecessary, because -6.28 (radians) rotates 360 degrees in one direction, and +6.28 (radians) rotates 360 degrees in the opposite direction.  That's a full range of rotation, isn't it?  We'll talk a bit more about rotation, further below.
+Even though Vector3 values can contain very large negative or positive numbers, it is rarely necessary for any xValue, yValue, or zValue... to be outside the range of -6.28 to +6.28 **for setting rotations**.  Any numbers outside that range would be unnecessary, because -6.28 (radians) rotates 360 degrees in one direction, and +6.28 (radians) rotates 360 degrees in the opposite direction.  That's a full range of rotation, isn't it?  We'll talk a bit more about rotation, further below.
 
 Now let's see a Vector3 used for scaling (stretching and shrinking) a mesh:
 
 ``` javascript
 box.scaling = new BABYLON.Vector3(1, 1, 3);
 ```
-Scaling is a way to shrink or stretch a mesh along any of the 3 scene axes.  I will talk more about sceling... further below.
+Scaling is a way to shrink or stretch a mesh along any of the 3 scene axes.  I will talk more about scaling... further below.
 
 Another use for a Vector3 value... is setting the .direction for certain types of lights:
 
