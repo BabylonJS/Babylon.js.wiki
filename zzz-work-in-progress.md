@@ -323,13 +323,13 @@ Once you have that folder made, you can use three links shown below... to get co
 Store each of those files into the new js folder.  Also, you might want to copy them to some other folder as well, for using later.  Try to remember to repeat these actions fairly often, maybe once per month, to ensure that you are always using a reasonably fresh version of The Big 3 files.  Babylon.js is always evolving.  New features are being added very quickly, and you want your home versions of The Big 3... to be fresh, so you can take advantage of those new features.
 
 Once you have The Big 3 saved into your new js folder, you need to makes some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all three external includes (the first three SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
-``` javascript
+``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <script src="./js/cannon.js"></script>
      <script src="./js/babylon.js"></script>
 ``` 
 If you are not using physics in your scene, you might want to remark-out (disable) the script element that includes-in cannon.js.  To do that, you could do this:
-``` javascript
+``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <!-- <script src="./js/cannon.js"></script> -->
      <script src="./js/babylon.js"></script>
