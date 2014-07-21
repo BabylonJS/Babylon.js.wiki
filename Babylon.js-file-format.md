@@ -297,6 +297,8 @@ A cylinder is defined by the following JSON:
 
     "tessellation": float,
 
+    "subdivisions": integer,
+
     "canBeRegenerated": bool,
 
     "tags": string
