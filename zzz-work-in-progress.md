@@ -156,6 +156,7 @@ You get the idea.  Javascript objects, are used often in Babylon.js scenes.  Som
 Each of these Javascript objects have named 'pockets' to store things-within.  Often, values, data, and objects... get stored in those pockets.  These value-storing pockets are called object 'properties'.  Properties are commonly 'set' (putting a value INTO the pocket), and often 'get' (looking into the pocket to see what's there).
 
 **Properties**
+
 Properties store values.  These values are used by the Babylon.js framework... to 'render' the scene.  Here is an example:
 
 ``` javascript
@@ -164,6 +165,7 @@ light.intensity = 0.5;
 Here, we 'set' the property named 'intensity' on the object called 'light' to a value of 0.5 (0.5 is called a FLOATING POINT value, or just 'a float').  We'll talk about values, shortly.  The main thing I want you to notice is that the property (pocket) had a NAME... .intensity, and we stored the value 0.5 into that pocket (on the object named 'light').
 
 **Methods**
+
 The other common type of 'pocket' on a Javascript object... is called a 'method' (sometimes called a 'function').  Methods are used to store Javascript code onto Javascript objects.  Earlier, I said that properties are 'set'.  Well, methods are 'called'.  Here is the way a method is 'called'.
 
 ``` javascript
