@@ -304,7 +304,7 @@ As you toured the Babylon.js Playground demo scenes, you surely saw some .positi
 
 **POSITION** - Every mesh is POSITIONED in a scene... using X, Y, and Z settings.  You can think of the .position property... as the mesh's LOCATION.  The link below... is a saved playground scene that illustrates using a mesh's .position property.  Try to open it in a new window or new tab, so you can jump back and forth between this tutorial... and the playground scene:
 
-### http://www.babylonjs.com/playground/#M4CD7 ###
+### http://www.babylonjs.com/playground/#1XGHJG ###
 
 In the yellow text at the top of the scene, you will see the Babylon.js one-line way to set mybox.position (using our friend... the Vector3 value object).
 
