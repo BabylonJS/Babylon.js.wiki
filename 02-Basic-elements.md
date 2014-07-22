@@ -132,6 +132,26 @@ var torus = BABYLON.Mesh.CreateTorus("torus", 5, 1, 10, scene, false);
 
 Parameters are: name, diameter, thickness, tessellation (highly detailed or not), scene, updatable.
 
+* _Create a tiled ground_
+
+```javascript
+var precision = {
+    "w" : 2,
+    "h" : 2
+};
+var subdivisions = {
+    'h' : 8,
+    'w' : 8
+};
+var tiledGround = BABYLON.Mesh.CreateTiledGround("Tiled Ground", -3, -3, 3, 3, subdivisions, precision, scene, false);
+```
+
+Parameters are:
+* **name**
+* **xmin, zmin, xmax, zmax** : extent values of the ground
+* **subdivisions** : the number of tiles. (subdivisions.w : in width; subdivisions.h: in height)
+* **precision** : the number of subdivisions inside a tile. (precision.w : in width; precision.h: in height)
+* **scene, updatable** 
 
 Now you have a scene with 5 new objects in it, but the default position of meshes is vector zero (x=0, y=0, z=0). So how can you move them? Simply by giving them a new 3D point, a “Vector3” (Look at [this video ](http://youtu.be/7DK8aA2qee8)for a vector tutorial).
 So if you want to move your box:
