@@ -38,6 +38,7 @@ For more basic tutorials, see our [Basic Series Tutorials](https://github.com/Ba
 13. [How to use actions](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-Actions)
 14. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
 15. [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
+16. [How to use tiled grounds](http://makina-corpus.com/blog/metier/how-to-use-multimaterials-with-a-tiled-ground-in-babylonjs)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
