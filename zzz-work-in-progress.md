@@ -316,14 +316,14 @@ Watch this positioning demo scene for some time, if you please.  It will not tak
 
 Let's take a look at a playground scene that I once created and saved.  In this demo, I made those invisible rods... be visible:
 
-### http://www.babylonjs.com/playground/#2DJQVF ###
+### http://www.babylonjs.com/playground/#2DJQVF#1 ###
 
 Take some time to carefully watch that scene.  Like the last demo scene, the yellow text shows a Vector3 being used to set the .rotation property with some computer-generated values.  The box is shown doing positive and negative rotations around each of the 3 axes.  Under the yellow text... you again see the green text...  showing the 3 'discrete' ways to set the box's .rotation property with values.  I bet you understand this completely, don't you?  Easy.
 
 **SCALING**
 Scaling... is stretching or shrinking... along any of the 3 scene axes.  Let's jump right into a saved playground scene that demonstrates scaling:
 
-### http://www.babylonjs.com/playground/#17F5TL ###
+### http://www.babylonjs.com/playground/#17F5TL#1 ###
 
 Again, take some time to watch the scene.  And once more, the yellow text shows the one-line Vector3 way of setting a mesh's .scaling, or you can use one or more of the discrete ways of setting scaling... shown in the green text. You may have noticed that scaling values are never negative.  It would be illogical to use a negative scaling value, and if you decide to use some negative values, unexpected results may occur.
 
