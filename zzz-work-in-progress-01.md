@@ -1,6 +1,6 @@
 ## Creating A Basic Scene
 In this tutorial, we are going to create a basic 3D scene with BabylonJS.
-![Babylon JS 01](http://urbanproductions.com/wingy/babylon/misc/tut01pic02.jpg)
+![Babylon JS 01](http://urbanproductions.com/wingy/babylon/misc/tut01pic01.jpg)
 
 _Two Basic Shapes in a Basic Scene_
 
@@ -157,7 +157,7 @@ There.  All the Javascript inserting is done.  Make sure you close the script, b
 
 You are done! Save your file (in the same folder as babylon.js, hand.js, and cannon.js) and browse it with your WebGL-ready browser.  You should see your new scene displayed in 3D on its canvas.
 
-A near-exact duplicate of the createScene function used in this tutorial... can be seen [**RIGHT HERE**](http://www.babylonjs.com/playground/#2A8UEW) at the Babylon.js Playground.  You will also see the scene render LIVE, ONLINE!  Use the playground's 'Get .zip' choice if you want to download the entire index.html file used in this tutorial.
+A near-exact duplicate of the createScene function used in this tutorial... can be seen [**RIGHT HERE**](http://www.babylonjs.com/playground/#1GM4YQ) at the Babylon.js Playground.  You will also see the scene render LIVE, ONLINE!  Use the playground's 'Get .zip' choice if you want to download the entire index.html file used in this tutorial.
 
 ## Got Troubles? ##
 Here is what the entire web page should look like:
@@ -206,8 +206,11 @@ Here is what the entire web page should look like:
          // Now create a basic Babylon Scene object
          var scene = new BABYLON.Scene(engine);
 
-         // This creates an orbital camera
-         var camera = new BABYLON.ArcRotateCamera("camera1", 1.57, 1.3, 10, BABYLON.Vector3.Zero(), scene);
+         // This creates and positions a free camera
+         var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
+
+         // This targets the camera to scene origin
+         camera.setTarget(new BABYLON.Vector3.Zero());
 
          // This attaches the camera to the canvas
          camera.attachControl(canvas, false);
