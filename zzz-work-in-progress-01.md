@@ -258,7 +258,7 @@ Here is what the entire web page should look like:
 </html>
 ```
 
-From this point forward in the Basic Series tutorials, I will only speak about things contained in the createScene function (the part between the dashed lines).  I will assume that you already know how to insert a createScene function into a Babylon.js HTML5 scene document (like the one above).
+From this point forward in the Basic Series tutorials, I will mostly talk about things that are contained in the createScene function (the part between the dashed lines).  I will assume that you already know how to insert a createScene function into a Babylon.js HTML5 scene document (like the one above).
 
 Try to memorize this web page layout, and see how the createScene function is at the heart of it.  After you have spent some time using the Babylon.js Playground, you will see how createScene() is portable, and can be easily copied and pasted TO and FROM the playground editor window.  This will allow others to help you with problems, and will also allow you to help others with their problems.
 
