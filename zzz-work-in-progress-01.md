@@ -86,9 +86,12 @@ So now, add this entire createScene function to your web page:
     // Now create a basic Babylon Scene object 
     var scene = new BABYLON.Scene(engine);
   
-    // This creates an orbital camera
-    var camera = new BABYLON.ArcRotateCamera("camera1", 1.57, 1.3, 10, BABYLON.Vector3.Zero(), scene);
-        
+    // This creates and positions a free camera
+    var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
+
+    // This targets the camera to scene origin
+    camera.setTarget(new BABYLON.Vector3.Zero());
+
     // This attaches the camera to the canvas
     camera.attachControl(canvas, false);
         
