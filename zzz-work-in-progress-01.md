@@ -262,9 +262,7 @@ From this point forward in the Basic Series tutorials, I will only speak about t
 
 Try to memorize this web page layout, and see how the createScene function is at the heart of it.  After you have spent some time using the Babylon.js Playground, you will see how createScene() is portable, and can be easily copied and pasted TO and FROM the playground editor window.  This will allow others to help you with problems, and will also allow you to help others with their problems.
 
-**A Final Note:**  As you drag your mouse around on the scene, notice the orbiting camera traveling around the ground and sphere.  The sphere and ground are not turning.  The camera is orbiting both shapes.  Under normal circumstances, dragging the mouse... always moves the camera, not the shapes/mesh. 
-
 ## Next step
-Now you are ready to go further and learn how to create more elements like sphere, boxes, etc.
+Now you are ready to go further and learn how to create more elements like cylinders, boxes, etc.
 
 Next in the Basic Series - [**02-Basic elements**](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
