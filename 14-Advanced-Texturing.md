@@ -53,14 +53,16 @@ If you want to display a movie in your scene, Babylon engine has a special textu
 ecran.material.diffuseTexture = new BABYLON.VideoTexture("video", 
 ["Scenes/Flat2009/babylonjs.mp4", "Scenes/Flat2009/babylonjs.webm"], 256, scene, true);
 ```
+The _VideoTexture_ object accepts an array of videos (to take into account various codecs).  The first video in the array that can be loaded... is the one used as content source.  Currently, HTML5 supports .mp4, .webm, and .ogv video formats.
+
+The internal video DOM object is accessible via the VideoTexture.video property to allow you to control the status of the video (play/pause/stop).
+
+![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
+
 Even though we are working with advanced material techniques, _VideoTexture_ works in conjunction with a StandardMaterial. Simply put, it needs to have some light. As a handy alternative or video illumination assistant, you may want to set an _emissiveColor_ on the base material of the mesh.
 ```javascript
 ecran.material.emissiveColor = new BABYLON.Color3(1,1,1);
 ```
-![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
-
-The _VideoTexture_ object accepts an array of videos (to take in account various codecs) and once a video can be loaded, it uses it as content source.
-The internal video DOM object is accessible via VideoTexture.video property to allow you to control the status of the video (play/pause/stop).
 
 You can also change the loop or autoplay parameter with a boolean variable.
 
