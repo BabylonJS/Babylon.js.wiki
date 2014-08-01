@@ -1,6 +1,6 @@
 To create the minified version of Babylon.js you can:
 
-* Download the code and use the following includes (be aware to have the babylon folder at the root of your site. If you want to use your own shaders in this case, you just have to reference them with a "./" at beginning):
+* Download the code and use the following includes (be aware to have the babylon folder at the root of your site. If you want to use your own shaders in this case, you just have to reference them with a "./" at beginning):ca
 
 ```
 <script src="Babylon/Math/babylon.math.js"></script>
@@ -74,6 +74,7 @@ To create the minified version of Babylon.js you can:
 <script src="Babylon/LensFlare/babylon.lensFlare.js"></script>
 <script src="Babylon/LensFlare/babylon.lensFlareSystem.js"></script>
 <script src="Babylon/Physics/Plugins/babylon.cannonJSPlugin.js"></script>
+<script src="Babylon/Physics/Plugins/babylon.oimoJSPlugin.js"></script>
 <script src="Babylon/Physics/babylon.physicsEngine.js"></script>
 <script src="Babylon/Tools/babylon.sceneSerializer.js"></script>
 <script src="Babylon/Mesh/babylon.csg.js"></script>
