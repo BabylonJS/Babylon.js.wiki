@@ -1,5 +1,6 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+ * Custom shader for particles
  * Collisions for arcRotateCamera
  * New triggers for action: keyUp, keyDown
  * Support physics and instances for 3dsmax exporter
