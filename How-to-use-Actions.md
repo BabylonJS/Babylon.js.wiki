@@ -54,6 +54,8 @@ mesh.actionManager.registerAction(new BABYLON.SetValueAction(
 
 The following list defines triggers associated with scene:
 * `BABYLON.ActionManager.OnEveryFrameTrigger`: Raised once per frame.
+* `BABYLON.ActionManager.OnKeyDownTrigger`: Raised when a key is pressed.
+* `BABYLON.ActionManager.OnKeyUpTrigger`: Raised when a key is released.
 
 # Actions
 Most of the action have a `propertyPath` property. This string defines the path to the property to affect with the action. You can use direct values like `position` or `diffuse`. But you can also provide complex paths like `position.x`
