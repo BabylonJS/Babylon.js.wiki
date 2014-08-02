@@ -57,6 +57,21 @@ The following list defines triggers associated with scene:
 * `BABYLON.ActionManager.OnKeyDownTrigger`: Raised when a key is pressed.
 * `BABYLON.ActionManager.OnKeyUpTrigger`: Raised when a key is released.
 
+For OnKeyUpTrigger and OnKeyDownTrigger triggers, you can filter events based on key either in your code or with a parameter:
+```
+scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(BABYLON.ActionManager.OnKeyUpTrigger, function (evt) {
+   if (evt.sourceEvent.key == "r") {
+       camera.setPosition(new BABYLON.Vector3(20, 200, 400));
+   }
+}));
+
+scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(
+  { trigger: BABYLON.ActionManager.OnKeyUpTrigger, parameter: "r" },
+  function () {
+            camera.setPosition(new BABYLON.Vector3(20, 200, 400));
+  }));
+```
+
 # Actions
 Most of the action have a `propertyPath` property. This string defines the path to the property to affect with the action. You can use direct values like `position` or `diffuse`. But you can also provide complex paths like `position.x`
 
@@ -152,4 +167,3 @@ In this case, the first click will hide the button, the following click will res
 # Playground
 If you want to play with actions, you can try them on our playground:
 http://www.babylonjs.com/playground/?17
-
