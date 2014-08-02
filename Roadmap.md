@@ -1,10 +1,14 @@
 Here are the next updates we will *probably* add to babylon.js:
 
+v1.13:
  * Custom shader for particles
  * Collisions for arcRotateCamera
+ * Add support for https://github.com/lo-th/Oimo.js
+
+vNext++:
+
  * Support physics and instances for 3dsmax exporter
  * Blurred shadow maps
- * Add support for https://github.com/lo-th/Oimo.js
  * Morph targets
  * LOD system
  * Axis display
