@@ -22,6 +22,10 @@ To discover what is Babylon.js, you should first read this blog post: [Introduci
 
 For more basic tutorials, see our [Basic Series Tutorials](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials)
 
+You can also check these tutorials :
+1. [Learn the basics about Babylon.js](http://pixelcodr.com/tutos/toad_attack/toad_attack.html) by creating your first game.
+2. [Learn about Actions and ActionManager](http://pixelcodr.com/tutos/plane/plane.html).
+
 # Advanced features
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
 2. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
