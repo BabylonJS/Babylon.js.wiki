@@ -61,6 +61,11 @@ You can also do the same thing with a mesh by playing with ```mesh.ellipsoid``` 
 
 You can also use ```mesh.ellipsoidOffset``` to move the ellipsoid on the mesh (By default the ellipsoid is centered on the mesh)
 
+## ArcRotateCamera
+The ArcRotateCamera can also check collisions but instead of sliding along obstacles, this camera won't move when a collision appends.
+
+To activate collisions, just call ```camera.checkCollisions = true```. You can define the collision radius with this code: ```camera.collisionRadius = new BABYLON.Vector3(0.5, 0.5, 0.5)```.
+
 ## Next step
 Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh?  Good, because that is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
 
