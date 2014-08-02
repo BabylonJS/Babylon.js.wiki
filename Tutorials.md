@@ -8,7 +8,7 @@ Here you will find tutorials about specific parts of babylon.js.
 1. [Lights](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights)
 1. [Animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
 1. [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites)
-1. [Cameras collisions](https://github.com/BabylonJS/Babylon.js/wiki/09-Collisions-by-gravity)
+1. [Cameras collisions](https://github.com/BabylonJS/Babylon.js/wiki/09-Cameras-collisions)
 1. [Object Collisions](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions)
 1. [Picking Collisions](https://github.com/BabylonJS/Babylon.js/wiki/11---Picking-collisions)
 1. [Particles](https://github.com/BabylonJS/Babylon.js/wiki/12-Particles)
