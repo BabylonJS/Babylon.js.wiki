@@ -61,14 +61,14 @@ For OnKeyUpTrigger and OnKeyDownTrigger triggers, you can filter events based on
 ```
 scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(BABYLON.ActionManager.OnKeyUpTrigger, function (evt) {
    if (evt.sourceEvent.key == "r") {
-       camera.setPosition(new BABYLON.Vector3(20, 200, 400));
+       ...
    }
 }));
 
 scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(
   { trigger: BABYLON.ActionManager.OnKeyUpTrigger, parameter: "r" },
   function () {
-            camera.setPosition(new BABYLON.Vector3(20, 200, 400));
+            ...
   }));
 ```
 
