@@ -1,5 +1,5 @@
-### Welcome to the... ###
-## Babylon.js Game Creation System!##
+These### Welcome to the... ###
+# Babylon.js WebGL Game Creation System!##
 
 Hi! This, the first of the Basic Series tutorials, is an introduction to some of the things you will need to know... in order to get the most out of this useful Javascript-based WebGL framework.  What is a framework, you ask?  You can think of a framework as a layer or wrapper.  A framework is a device that makes a complicated system (webGL)... much easier to use.
 
@@ -222,7 +222,7 @@ box.rotation = new BABYLON.Vector3(Math.PI/4, 0, 0);
 ```
 Here, our box is being rotated around the x-axis... about 45 degrees.  In Babylon.js, rotation is measured in radians.  Math.PI/4 is approximately .707 radians.  To rotate 90 degrees, it would be Math.PI/2, or about 1.57 radians.  For 180 degrees, it would be Math.PI, or about 3.14 radians.  To rotate 360 degrees, it would Math.PI times 2, or about 6.28 radians.
 
-Keep in mind that Vector3 values can be negative numbers as well.  So you could easily use -Math.PI/4, -Math.PI/2, -Math.PI, and -Math.PI times 2.  These setting would rotate the object in the opposite direction around the x-axis.  How about this Vector3 rotation:
+Keep in mind that Vector3 values can be negative numbers as well.  So you could easily use -Math.PI/4, -Math.PI/2, -Math.PI, and -Math.PI times 2.  These values would rotate the object in the opposite direction around the x-axis.  How about this Vector3 rotation:
 ``` javascript
 box.rotation = new BABYLON.Vector3(Math.PI/2, 0, -.707);
 ```
@@ -235,14 +235,16 @@ Now let's see a Vector3 used for scaling (stretching and shrinking) a mesh:
 ``` javascript
 box.scaling = new BABYLON.Vector3(1, 1, 3);
 ```
-Scaling is a way to shrink or stretch a mesh along any of the 3 scene axes.  I will talk more about scaling... further below.
+Scaling is a way to shrink or stretch a mesh along any of the 3 scene axes.  In the above example, the xValue (1) indicates that no scaling change to the mesh along its x-axis... is desired.  The yValue of 1 indicates that we want no change in scaling along the y-axis, either.  The zValue of 3 indicates that we we are 'stretching' our mesh along its z-axis... to 3 times its normal size.  Easy, right?  You bet!  
+
+I will talk more about scaling... further below.
 
 Another use for a Vector3 value... is setting the .direction for certain types of lights:
 
 ``` javascript
 mySpotLight.direction = new BABYLON.Vector3(0, -1, 0);
 ```
-Generally speaking, when a Vector3 value is used to set a DIRECTION, the xValue, yValue, and zValue are each in a range of negative 1... to positive 1.  In the example above, our light is aimed negative on the y-axis... or... straight down.  Directions (directional vectors) are used for more things than just lights, but lights is a common use.  Directional vectors are not always easy things to determine x, y, and z parameters for.  We have some helpful tools on our lights... that will help you set directions.  You will learn about those tools in our lights tutorial.
+Generally speaking, when a Vector3 value is used to set a DIRECTION, the xValue, yValue, and zValue are each in a range of negative 1... to positive 1.  In the example above, our light is aimed negative on the y-axis... or... straight down.  Directions (directional vectors) are used for more things than just lights, but lights is a common use.  Directional vectors are not always easy things to determine the x, y, and z parameters/values for.  We have some helpful tools on our lights... that will assist you in setting directions.  You will learn about those tools in our lights tutorial.
  
 ### Color3 Values ###
 Color3 values look very much like Vector3 values.  Here is an example:
@@ -276,7 +278,7 @@ myMaterial.diffuseColor = new BABYLON.Color3(0, 0.5, 0);
 ```
 Our box is now colored medium green.  It's just that easy.  The StandardMaterial object has many other properties on it.  You can add color to properties such as  .specularColor, .emissiveColor, .ambientColor.  All those properties are set (if you choose)... using our friend... the Babylon.js Color3 value.
 
-Another use of the Color3 value. is to set the the .diffuse property of lights.  Take careful note that the name of this property is .diffuse, and not .diffuseColor.  Lights use a property named .diffuse to set their primary color.  Let's take a look at how to set the primary color of a light that you have already created:
+Another use of the Color3 value is to set the the .diffuse property of lights.  Take careful note that the name of this property is .diffuse, and not .diffuseColor.  Lights use a property named .diffuse to set their primary color.  Let's take a look at how to set the primary color of a light that you have already created:
 
 ``` javascript
 myLight.diffuse = new BABYLON.Color3(0.5, 0, 0);
@@ -304,7 +306,7 @@ As you toured the Babylon.js Playground demo scenes, you surely saw some .positi
 
 **POSITION** - Every mesh is POSITIONED in a scene... using X, Y, and Z settings.  You can think of the .position property... as the mesh's LOCATION.  The link below... is a saved playground scene that illustrates using a mesh's .position property.  Try to open it in a new window or new tab, so you can jump back and forth between this tutorial... and the playground scene:
 
-### http://www.babylonjs.com/playground/#1XGHJG ###
+### http://www.babylonjs.com/playground/#M4CD7 ###
 
 In the yellow text at the top of the scene, you will see the Babylon.js one-line way to set mybox.position (using our friend... the Vector3 value object).
 
@@ -316,14 +318,14 @@ Watch this positioning demo scene for some time, if you please.  It will not tak
 
 Let's take a look at a playground scene that I once created and saved.  In this demo, I made those invisible rods... be visible:
 
-### http://www.babylonjs.com/playground/#2DJQVF#1 ###
+### http://www.babylonjs.com/playground/#2DJQVF ###
 
 Take some time to carefully watch that scene.  Like the last demo scene, the yellow text shows a Vector3 being used to set the .rotation property with some computer-generated values.  The box is shown doing positive and negative rotations around each of the 3 axes.  Under the yellow text... you again see the green text...  showing the 3 'discrete' ways to set the box's .rotation property with values.  I bet you understand this completely, don't you?  Easy.
 
 **SCALING**
 Scaling... is stretching or shrinking... along any of the 3 scene axes.  Let's jump right into a saved playground scene that demonstrates scaling:
 
-### http://www.babylonjs.com/playground/#17F5TL#1 ###
+### http://www.babylonjs.com/playground/#17F5TL ###
 
 Again, take some time to watch the scene.  And once more, the yellow text shows the one-line Vector3 way of setting a mesh's .scaling, or you can use one or more of the discrete ways of setting scaling... shown in the green text. You may have noticed that scaling values are never negative.  It would be illogical to use a negative scaling value, and if you decide to use some negative values, unexpected results may occur.
 
@@ -347,13 +349,13 @@ Once you have that folder made, you can use the 3 links shown below... to get co
 Store each of those files into the new js folder.  Also, you might want to copy them to some other folder as well, for using later.  Try to remember to repeat these actions fairly often, maybe once per month, to ensure that you are always using a reasonably fresh version of The Big 3 files.  Babylon.js is always evolving.  New features are being added very quickly, and you want your home versions of The Big 3... to be fresh, so you can take advantage of those new features.
 
 Once you have The Big 3 saved into your new js folder, you need to makes some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all three external includes (the first three SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
-``` javascript
+``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <script src="./js/cannon.js"></script>
      <script src="./js/babylon.js"></script>
 ``` 
 If you are not using physics in your scene, you might want to remark-out (disable) the script element that includes-in cannon.js.  To do that, you could do this:
-``` javascript
+``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <!-- <script src="./js/cannon.js"></script> -->
      <script src="./js/babylon.js"></script>
