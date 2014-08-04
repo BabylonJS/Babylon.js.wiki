@@ -5,10 +5,9 @@ This time you are going to learn how to scale and rotate any kind of objects tha
 _Final result_
 
 ## How can I do this ?
-For this scene, we won’t change anything in the structure: changes are only done to the scene file, in the function called “createSceneTuto”.
-As usual, we are beginning the function by writing the basic elements of a scene:
+As usual, we are beginning a createScene function by writing the basic elements of a scene:
 ```javascript
-function createSceneTuto(engine) {
+function createScene(engine) {
     var scene = new BABYLON.Scene(engine);
     var light = new BABYLON.PointLight("Omni", new BABYLON.Vector3(0, 100, 100), scene);
     var camera = new BABYLON.ArcRotateCamera("Camera", 0, 0.8, 100, new BABYLON.Vector3.Zero(), scene);
@@ -16,14 +15,14 @@ function createSceneTuto(engine) {
 
 Then create as many boxes as you want:
 ```javascript
-//Creation of 3 boxes and 2 spheres
+//Creation of 3 boxes
     var box1 = BABYLON.Mesh.CreateBox("Box1", 6.0, scene);
     var box2 = BABYLON.Mesh.CreateBox("Box2", 6.0, scene);
     var box3 = BABYLON.Mesh.CreateBox("Box3", 6.0, scene);
 	[…]
 ```
 
-As we saw earlier, you can now position all the boxes in the scene
+You can now position all the boxes in the scene. Positioning is also called 'translation'. Translation/position is easy, but if you need a reminder, feel free to review [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
 ```javascript
 //Positioning the boxes
 box1.position = new BABYLON.Vector3(-20,0,0);
