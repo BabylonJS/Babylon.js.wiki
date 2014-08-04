@@ -21,6 +21,7 @@ Then create as many boxes as you want:
     var box3 = BABYLON.Mesh.CreateBox("Box3", 6.0, scene);
 	[…]
 ```
+* Position
 
 You can now position all the boxes in the scene. Positioning is also called 'translation'. Translation/position is easy, but if you need a reminder, feel free to review [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
 ```javascript
