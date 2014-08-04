@@ -304,7 +304,7 @@ The creation of the lines object was a bit strange, but it sure was easy to make
 
 As you toured the Babylon.js Playground demo scenes, you surely saw some .position, .rotation, and maybe some .scaling properties being 'set' with values.  Let's take a look at each one:
 
-**POSITION** - Every mesh is POSITIONED in a scene... using X, Y, and Z settings.  You can think of the .position property... as the mesh's LOCATION.  The link below... is a saved playground scene that illustrates using a mesh's .position property.  Try to open it in a new window or new tab, so you can jump back and forth between this tutorial... and the playground scene:
+**POSITION** - Also called translation, every mesh is POSITIONED in a scene using X, Y, and Z settings.  You can think of the .position property... as the mesh's LOCATION.  The link below... is a saved playground scene that illustrates using a mesh's .position property.  Try to open it in a new window or new tab, so you can jump back and forth between this tutorial... and the playground scene:
 
 ### http://www.babylonjs.com/playground/#M4CD7 ###
 
@@ -312,7 +312,7 @@ In the yellow text at the top of the scene, you will see the Babylon.js one-line
 
 Below that, in green text, you will see 3 more lines of Babylon.js code.  You see, you are NOT required to use a Vector3 to set a .position on a mesh.  You can use the '**discrete**' way, instead.  Loosely defined, 'discrete' means... piece by piece... one step at a time.  If you would like to set a mesh's .position values axis by axis, feel free to use the handy green 'discrete' ways of doing it.
 
-Watch this positioning demo scene for some time, if you please.  It will not take long for you to completely understand mesh positioning.
+Watch this positioning demo scene for some time, if you please.  It will not take long for you to completely understand mesh positioning.  
 
 **ROTATION** - Every mesh is ROTATED in a scene... by setting the amount of spin around the shape's X, Y, and Z axes.  Picture a box with a rod stuck through every side and coming out the opposite side.  There are 6 sides to a box, so there would be 3 rods, an X rod, a Y rod, and a Z rod.  Rotation is the amount (and direction) of spin... AROUND each of these invisible rods.  
 
@@ -321,6 +321,8 @@ Let's take a look at a playground scene that I once created and saved.  In this 
 ### http://www.babylonjs.com/playground/#2DJQVF ###
 
 Take some time to carefully watch that scene.  Like the last demo scene, the yellow text shows a Vector3 being used to set the .rotation property with some computer-generated values.  The box is shown doing positive and negative rotations around each of the 3 axes.  Under the yellow text... you again see the green text...  showing the 3 'discrete' ways to set the box's .rotation property with values.  I bet you understand this completely, don't you?  Easy.
+
+Another tutorial that talks about basic and advanced rotation and translation (positioning) can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations).
 
 **SCALING**
 Scaling... is stretching or shrinking... along any of the 3 scene axes.  Let's jump right into a saved playground scene that demonstrates scaling:
