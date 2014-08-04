@@ -1,5 +1,5 @@
 Here you will find tutorials about specific parts of babylon.js.
-# Basic Series Tutorials
+# Basic Series Tutorials #
 1. [Create a Basic Scene](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene)
 1. [Discover Basic Elements](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
 1. [Rotation & Scaling](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling)
@@ -18,6 +18,6 @@ Here you will find tutorials about specific parts of babylon.js.
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
 
-[The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/00---Primer)
-
-[The Playground Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground)
+### Supplemental Tutorials ###
+* [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/00---Primer)
+* [The Playground Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground)
