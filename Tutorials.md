@@ -19,5 +19,5 @@ Here you will find tutorials about specific parts of babylon.js.
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows)
 
 ### Supplemental Tutorials ###
-* [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/00---Primer)
+* [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer)
 * [The Playground Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground)
