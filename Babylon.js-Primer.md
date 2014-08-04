@@ -324,8 +324,7 @@ Take some time to carefully watch that scene.  Like the last demo scene, the yel
 
 Another tutorial that talks about basic and advanced rotation and translation (positioning) can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations).
 
-**SCALING**
-Scaling... is stretching or shrinking... along any of the 3 scene axes.  Let's jump right into a saved playground scene that demonstrates scaling:
+**SCALING** - Scaling... is stretching or shrinking... along any of the 3 scene axes.  Let's jump right into a saved playground scene that demonstrates scaling:
 
 ### http://www.babylonjs.com/playground/#17F5TL ###
 
