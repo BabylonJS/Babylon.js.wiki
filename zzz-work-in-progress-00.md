@@ -1,4 +1,4 @@
-These### Welcome to the... ###
+### Welcome to the... ###
 # Babylon.js WebGL Game Creation System!##
 
 Hi! This, the first of the Basic Series tutorials, is an introduction to some of the things you will need to know... in order to get the most out of this useful Javascript-based WebGL framework.  What is a framework, you ask?  You can think of a framework as a layer or wrapper.  A framework is a device that makes a complicated system (webGL)... much easier to use.
