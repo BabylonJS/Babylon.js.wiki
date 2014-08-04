@@ -333,6 +333,8 @@ Again, take some time to watch the scene.  And once more, the yellow text shows 
 
 I would like you to take note... that scaling is **for mesh only**.  For example, you can POSITION a mesh, camera, or light.  You can often ROTATE a mesh, camera, or light.  But SCALING... is for mesh.  If you stretch or shrink (scale) a camera or light, you will break its electrical parts.  (It's a joke, ok?)   There is no reason to set scaling for a camera or light.  They are invisible scene items.
 
+Another tutorial in our Basic Series is dedicated to translations (positioning),  rotations, and scaling... can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling).
+
 ## Quick Downloading 'The Big 3' ##
 Remember 'The Big Picture' far above?  In that section, I introduced you to 'The Big 3' external include files...  hand.js, cannon.js, and babylon.js.  Many people use GitHub version-management systems to download those files from the Babylon.js GitHub source code repository.  Some people make their own 'minified' versions of Babylon.js... using the absolute latest source code files.  Others like to be able to grab reasonably fresh versions of The Big 3... in simpler ways.
 
