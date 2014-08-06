@@ -26,6 +26,7 @@ You can also check these tutorials :
  1. [Learn the basics about Babylon.js by creating your first game](http://pixelcodr.com/tutos/toad_attack/toad_attack.html)
  2. [Learn about Actions and ActionManager](http://pixelcodr.com/tutos/plane/plane.html)
  3. [Learn about shaders and a new physics engine plugin : Oimo.js](http://pixelcodr.com/tutos/oimo/oimo.html)
+ 4. [How to manipulate vertices in a mesh geometry](http://pixelcodr.com/tutos/trees/trees.html)
 
 # Advanced features
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
