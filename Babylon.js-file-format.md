@@ -126,7 +126,9 @@ A light is defined by the following JSON:
 
     "specular": color3,
 
-    "excludedMeshesIds": array of string
+    "excludedMeshesIds": array of string,
+
+    "includedOnlyMeshesIds": array of string
 
 }
 
