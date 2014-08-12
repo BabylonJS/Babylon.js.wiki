@@ -263,6 +263,6 @@ From this point forward in the Basic Series tutorials, I will mostly talk about 
 Try to memorize this web page layout, and see how the createScene function is at the heart of it.  After you have spent some time using the Babylon.js Playground, you will see how createScene() is portable, and can be easily copied and pasted TO and FROM the playground editor window.  This will allow others to help you with problems, and will also allow you to help others with their problems.
 
 ## Next step
-Now you are ready to go further and learn how to create more elements like sphere, boxes, etc.
+Now you are ready to go further and learn how to create more elements like spheres, cylinders, boxes, etc.
 
 Next in the Basic Series - [**02-Basic elements**](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
