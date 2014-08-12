@@ -1,105 +1,268 @@
-## What you could expect
-In this tutorial, we are going to create a basic 3D scene with BabylonJS.
-![Babylon JS 01](http://www.babylonjs.com/tutorials/01%20-%20Basic%20scene/01.png)
+## Creating a Basic Scene
+In this tutorial, we are going to create a basic 3D scene with Babylon.js.
+![Babylon JS 01](http://urbanproductions.com/wingy/babylon/misc/tut01pic01.jpg)
 
-_Final result_
-
-## How can I do this ?
-You can develop this scene very easily in 2 simple steps.
-
-Before you start, be sure to have a WebGL compatible browser (e.g. “IE 11” on Windows 8.1).
+_Two Basic Shapes in a Basic Scene_
 
 
-### The Web Part
-First of all, create a basic HTML5 web page (Visual Studio is your friend):
+Before you start, be sure you have a WebGL compatible browser (e.g.  Internet Explorer 11+, Firefox 4+, Google Chrome 9+, Opera 12+, etc.).
+
+
+### The HTML Part
+First, create a basic HTML5 web page:
 
 ```html
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
- <head>
- <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title>Babylon - Basic scene</title>
- </head>
- <body>
- </body>
+
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+      <title>Babylon - Basic scene</title>
+   </head>
+
+   <body>
+   </body>
+
 </html>
 ```
+### The CSS Style Part
 
-Then add a canvas element to the scene and a bit of CSS. The canvas is an HTML5 element, which will be used to draw our scene.
-* In the ```<body>``` part:
-```html
-<div id="rootDiv">
-  <canvas id="renderCanvas"></canvas>
-</div>
-```
-
-* And in the ```<head>``` part, we put our CSS to view the canvas in maximum size:
+Inside the ```<head>``` part, please add this CSS to view the canvas in maximum size:
 ```css
 <style>
-   html, body, div, canvas {
-            width: 100%;
-            height: 100%;
-            padding: 0;
-            margin: 0;
-            overflow: hidden;
-    }
+  html, body {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  #renderCanvas {
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+  }
 </style>
 ```
 
-### The JavaScript Part
-Now we have an empty web page, ready to display 3D! Let magic happen by adding the Babylon JavaScript source code in the ```<head>``` section:
-```javascript
+### The Javascript External Includes Part (the framework)
+
+Now we load our framework files.  After the CSS, (but still inside the ```<head>``` part), please add:
+
+```html
 <script src="babylon.js"></script>
 <script src="hand.js"></script>
+<script src="cannon.js"></script>  <!-- optional physics engine -->
 ```
 (if you don't already have those files, you can find them here: https://github.com/BabylonJS/Babylon.js, and here: http://handjs.codeplex.com/)
 
-Then finally, at the end of our web page(after```</body>```, load the engine and create your scene! A scene is composed of:
-* The Babylon engine
-* A scene object
-* A camera
-* At least one light
-* A render loop, to display your scene continuously 
 
-Loading the engine…
+Next, we go inside the ```<body>``` part of the web page... and add a HTML5 canvas element, which will be used to draw our scene.
+
+```html
+<canvas id="renderCanvas"></canvas>
+```
+
+Now, we make the jump from HTML5 into Javascript.  Still inside the ```<body>``` part of the web page,  please add:
 ```javascript
-</body>
-
 <script type="text/javascript">
 
-  // Get the canvas element from our HTML below
+  // Get the canvas element from our HTML above
   var canvas = document.getElementById("renderCanvas");
-  // Load BABYLON 3D engine
+
+  // Load the BABYLON 3D engine
   var engine = new BABYLON.Engine(canvas, true);
 ```
 
-And let your imagination run wild as you create incredible scenes like this one:
-```javascript
-  var scene = new BABYLON.Scene(engine);
-  
-  // Creating a camera looking to the zero point (0,0,0), a light, and a sphere of size 1
-  var camera = new BABYLON.ArcRotateCamera("Camera", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
-  var light0 = new BABYLON.PointLight("Omni", new BABYLON.Vector3(0, 0, 10), scene);
-  var origin = BABYLON.Mesh.CreateSphere("origin", 10, 1.0, scene);
+After this, you will add your scene creation code.  To keep your code compatible with the Babylon.js Playground, we recommend that you insert a 'createScene' function at this point.  Besides generating a Babylon Scene object, createScene() is where you will add your basic scene requirements:  One camera, one light, and one or more shapes/meshes.
 
-  // Attach the camera to the scene
-  scene.activeCamera.attachControl(canvas);
+So now, add this entire createScene function to your web page:
+ 
+```javascript
+  // This begins the creation of a function that we will 'call' just after it's built
+  var createScene = function () {
+
+    // Now create a basic Babylon Scene object 
+    var scene = new BABYLON.Scene(engine);
   
-  // Once the scene is loaded, just register a render loop to render it
+    // This creates and positions a free camera
+    var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
+
+    // This targets the camera to scene origin
+    camera.setTarget(new BABYLON.Vector3.Zero());
+
+    // This attaches the camera to the canvas
+    camera.attachControl(canvas, false);
+        
+    // This creates a light, aiming 0,1,0 - to the sky.
+    var light = new BABYLON.HemisphericLight("light1", new BABYLON.Vector3(0, 1, 0), scene);
+
+    // Dim the light a small amount
+    light.intensity = .5;
+
+    // Let's try our built-in 'sphere' shape. Params: name, subdivisions, size, scene
+    var sphere = BABYLON.Mesh.CreateSphere("sphere1", 16, 2, scene);
+
+    // Move the sphere upward 1/2 its height
+    sphere.position.y = 1;
+
+    // Let's try our built-in 'ground' shape.  Params: name, width, depth, subdivisions, scene
+    var ground = BABYLON.Mesh.CreateGround("ground1", 6, 6, 2, scene);
+
+    // Leave this function
+    return scene;
+
+  };  // End of createScene function
+
+```
+
+Yes, that is quite a function, but do not let it scare you.  You will learn more about the parameters and properties for lights, cameras, and built-in shapes... in the tutorials to come.  The main thing to know is that our createScene function has all requirements complete.  It contains:  
+
+*  a Babylon Scene object
+*  a camera that has been attached
+*  a light that has been aimed
+*  a sphere that has been placed at position 0,1,0 (we moved it upward +y)
+*  a ground plane that has been placed at position 0,0,0 (default position)
+
+There are three more things to add to your web page.  First, a 'call' to the createScene function that we just completed.  Add this:
+
+```javascript
+  // Now, call the createScene function that you just finished creating
+  var scene = createScene();
+```  
+
+Then, the all-important rendering loop.  Add this:
+
+```javascript
+  // Register a render loop to repeatedly render the scene
   engine.runRenderLoop(function () {
     scene.render();
   });
+```  
 
+And last, an optional but handy canvas/window resize event handler.  Add this:
+
+```javascript
+  // Watch for browser/canvas resize events
+  window.addEventListener("resize", function () {
+    engine.resize();
+  });
+```
+
+There.  All the Javascript inserting is done.  Make sure you close the script, body, and html elements. The last three lines of your HTML5 web page... should be:
+
+```html
 </script>
+</body>
 </html>
 ```
 
-And you are already done! Now, you should see your sphere in 3D within your browser.
+You are done! Save your file (in the same folder as babylon.js, hand.js, and cannon.js) and browse it with your WebGL-ready browser.  You should see your new scene displayed in 3D on its canvas.
 
-Don't hesitate to download the complete source code [HERE](http://www.babylonjs.com/tutorials/01%20-%20Basic%20scene/01 - Basic scene.zip).
+A near-exact duplicate of the createScene function used in this tutorial... can be seen [**RIGHT HERE**](http://www.babylonjs.com/playground/#1GM4YQ) at the Babylon.js Playground.  You will also see the scene render LIVE, ONLINE!  Use the playground's 'Get .zip' choice if you want to download the entire index.html file used in this tutorial.
+
+## Got Troubles? ##
+Here is what the entire web page should look like:
+```
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+   <title>Babylon - Basic scene</title>
+
+   <style>
+      html, body {
+         overflow: hidden;
+         width: 100%;
+         height: 100%;
+         margin: 0;
+         padding: 0;
+      }
+
+      #renderCanvas {
+         width: 100%;
+         height: 100%;
+         touch-action: none;
+      }
+   </style>
+
+   <script src="babylon.js"></script>
+   <script src="hand.js"></script>
+   <script src="cannon.js"></script>  <!-- optional physics engine -->
+</head>
+
+<body>
+   <canvas id="renderCanvas"></canvas>
+
+   <script type="text/javascript">
+
+      // Get the canvas element from our HTML below
+      var canvas = document.getElementById("renderCanvas");
+
+      // Load the BABYLON 3D engine
+      var engine = new BABYLON.Engine(canvas, true);
+
+      // -------------------------------------------------------------
+      // Here begins a function that we will 'call' just after it's built
+      var createScene = function () {
+
+         // Now create a basic Babylon Scene object
+         var scene = new BABYLON.Scene(engine);
+
+         // This creates and positions a free camera
+         var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
+
+         // This targets the camera to scene origin
+         camera.setTarget(new BABYLON.Vector3.Zero());
+
+         // This attaches the camera to the canvas
+         camera.attachControl(canvas, false);
+
+         // This creates a light, aiming 0,1,0 - to the sky.
+         var light = new BABYLON.HemisphericLight("light1", new BABYLON.Vector3(0, 1, 0), scene);
+
+         // Dim the light a small amount
+         light.intensity = .5;
+
+         // Let's try our built-in 'sphere' shape. Params: name, subdivisions, size, scene
+         var sphere = BABYLON.Mesh.CreateSphere("sphere1", 16, 2, scene);
+
+         // Move the sphere upward 1/2 its height
+         sphere.position.y = 1;
+
+         // Let's try our built-in 'ground' shape.  Params: name, width, depth, subdivisions, scene
+         var ground = BABYLON.Mesh.CreateGround("ground1", 6, 6, 2, scene);
+
+         // Leave this function
+         return scene;
+
+      };  // End of createScene function
+      // -------------------------------------------------------------
+
+      // Now, call the createScene function that you just finished creating
+      var scene = createScene();
+
+      // Register a render loop to repeatedly render the scene
+      engine.runRenderLoop(function () {
+         scene.render();
+      });
+
+      // Watch for browser/canvas resize events
+      window.addEventListener("resize", function () {
+         engine.resize();
+      });
+
+   </script>
+
+</body>
+</html>
+```
+
+From this point forward in the Basic Series tutorials, I will mostly talk about things that are contained in the createScene function (the part between the dashed lines).  I will assume that you already know how to insert a createScene function into a Babylon.js HTML5 scene document (like the one above).
+
+Try to memorize this web page layout, and see how the createScene function is at the heart of it.  After you have spent some time using the Babylon.js Playground, you will see how createScene() is portable, and can be easily copied and pasted TO and FROM the playground editor window.  This will allow others to help you with problems, and will also allow you to help others with their problems.
 
 ## Next step
-Now you are ready to go further and learn how to create more elements like sphere, boxes, etc.
+Now you are ready to go further and learn how to create more elements like spheres, cylinders, boxes, etc.
 
-[02-Basic elements](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
-
+Next in the Basic Series - [**02-Basic elements**](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
