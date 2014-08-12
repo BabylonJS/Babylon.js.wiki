@@ -1,15 +1,15 @@
 ## Creating a Basic Scene
-In this tutorial, we are going to create a basic 3D scene with BabylonJS.
+In this tutorial, we are going to create a basic 3D scene with Babylon.js.
 ![Babylon JS 01](http://urbanproductions.com/wingy/babylon/misc/tut01pic01.jpg)
 
 _Two Basic Shapes in a Basic Scene_
 
 
-Before you start, be sure to have a WebGL compatible browser (e.g. “IE 11” on Windows 8.1).
+Before you start, be sure you have a WebGL compatible browser (e.g.  Internet Explorer 11+, Firefox 4+, Google Chrome 9+, Opera 12+, etc.).
 
 
 ### The HTML Part
-First, create a basic HTML5 web page (Visual Studio is your friend):
+First, create a basic HTML5 web page:
 
 ```html
 <!DOCTYPE html>
