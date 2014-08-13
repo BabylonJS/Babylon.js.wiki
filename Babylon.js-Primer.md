@@ -32,9 +32,11 @@ That is a BIG picture, isn't it?  This is a complete Babylon.js scene, using the
 
 The first external include is hand.minified-1.2.js (often simply called hand.js) - a small Javascript framework that assists the Babylon.js cameras.  
 
-The second external include is cannon.js - an optional physics 'engine' that allows webGL shapes (mesh) to act like real life objects.  
+The next external include is cannon.js - an optional physics 'engine' that allows webGL shapes (mesh) to act like real life objects.  
 
-The third external include is Babylon.js framework, our pride and joy.  
+The next external include (not shown in the picture) is oimo.js - a different optional physics 'engine' that allows webGL shapes (mesh) to act like real life objects.
+
+The next external include is Babylon.js framework, our pride and joy.  
 
 Each of these includes are JavaSCRIPT files, and so they are included-in by using HTML SCRIPT elements/tags.  The shown 'src' (location) of these files is at the Babylon.js web site folders, but later I will tell you how to put these files on your home hard drive if you wish, and include them from there.  They load-in faster when they are 'local', but you will need to change the 'src' URL once you have saved them locally.  I will show you how to do that soon.
 
@@ -45,7 +47,7 @@ Someday, you may want to 'externalize' these styles... by placing them in a sepa
 
 ### The Internal Include - Green Section ###
 
-Here is the fourth HTML SCRIPT element/tag in the big picture scene file.  We used three SCRIPT elements/tags to do the external includes.  This one is an INTERNAL include.  Notice that it has no 'src' URL.  That is because it is a section of Javascript code that YOU have written directly into this document.  Yes, YOU.  Now you are a Javascript programmer!
+Here is another HTML SCRIPT element/tag in the big picture scene file.  We used 3-4 SCRIPT elements/tags to do the external includes.  This one is an INTERNAL include.  Notice that it has no 'src' URL.  That is because it is a section of Javascript code that YOU have written directly into this document.  Yes, YOU.  Now you are a Javascript programmer!
 
 You could 'externalize' the entire green section, and possibly place it into a file called... 'myJavascript.js'... maybe in a folder called 'jsfolder'.  Then you could remove the green section, and add one more EXTERNAL INCLUDE script element/tag that might look like this:
 ``` html
@@ -334,36 +336,40 @@ I would like you to take note... that scaling is **for mesh only**.  For example
 
 Another tutorial in our Basic Series is dedicated to translations (positioning),  rotations, and scaling... can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling).
 
-## Quick Downloading 'The Big 3' ##
-Remember 'The Big Picture' far above?  In that section, I introduced you to 'The Big 3' external include files...  hand.js, cannon.js, and babylon.js.  Many people use GitHub version-management systems to download those files from the Babylon.js GitHub source code repository.  Some people make their own 'minified' versions of Babylon.js... using the absolute latest source code files.  Others like to be able to grab reasonably fresh versions of The Big 3... in simpler ways.
+## Quick Downloading 'The Big 3' (The Big 4 if you include oimo.js) ##
+Remember 'The Big Picture' far above?  In that section, I introduced you to 'The Big 3' external include files...  hand.js, cannon.js/oimo.js, and babylon.js.  Many people use GitHub version-management systems to download those files from the Babylon.js GitHub source code repository.  Some people make their own 'minified' versions of Babylon.js... using the absolute latest source code files.  Others like to be able to grab reasonably fresh versions of The Big 3 (or The Big 4)... in simpler ways.
 
 When you click Get .zip at the Babylon.js playground, you get a zip that contains a file called index.html.  If you examine index.html in a text editor, you will see a file that looks very much like The Big Picture far above.  Look at the external includes section... the first three HTML SCRIPT elements/tags.  The .src attribute within each of those SCRIPT elements... point to URL's located at the Babylon.js web site.
 
-If you want to make your home demo scenes run faster, you can download copies of The Big 3 and put them in a folder.  That folder should be located WITHIN the folder that holds your index.html.  For example, in the same folder as index.html, you could create a folder called 'js' (no quotes).  Inside the js folder, you could put home copies of The Big 3 external include files.
+If you want to make your home demo scenes run faster, you can download copies of the external includes... and put them into a folder.  That folder should be located WITHIN the folder that holds your index.html.  For example, in the same folder as index.html, you could create a folder called 'js' (no quotes).  Inside the js folder, you could put home copies of The Big 3 (or 4) external include files.
 
-Once you have that folder made, you can use the 3 links shown below... to get copies of The Big 3... and put each of them into your js folder.
+Once you have that folder made, you can use the 4 links shown below... to get copies of The Big 3/4... and put each of them into your js folder.
 
 [**hand.js**](http://www.babylonjs.com/hand.minified-1.2.js)  <= right-click... save link/target
 
 [**cannon.js**](http://www.babylonjs.com/cannon.js)  <= right-click... save link/target
 
+[**oimo.js**](http://www.babylonjs.com/oimo.js)  <= right-click... save link/target
+
 [**babylon.js**](http://www.babylonjs.com/babylon.js)   <= right-click... save link/target
 
-Store each of those files into the new js folder.  Also, you might want to copy them to some other folder as well, for using later.  Try to remember to repeat these actions fairly often, maybe once per month, to ensure that you are always using a reasonably fresh version of The Big 3 files.  Babylon.js is always evolving.  New features are being added very quickly, and you want your home versions of The Big 3... to be fresh, so you can take advantage of those new features.
+Store each of those files into the new js folder.  Also, you might want to copy them to some other folder as well, for using later.  Try to remember to repeat these actions fairly often, maybe once per month, to ensure that you are always using a reasonably fresh version of The Big 3/4 files.  Babylon.js is always evolving.  New features are being added very quickly, and you want your home versions of The Big 3/4... to be fresh, so you can take advantage of those new features.
 
-Once you have The Big 3 saved into your new js folder, you need to makes some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all three external includes (the first three SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
+Once you have those external includes saved into your new js folder, you need to makes some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all three external includes (the first three SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
 ``` html
      <script src="./js/hand.minified-1.2.js"></script>
-     <script src="./js/cannon.js"></script>
+     <script src="./js/cannon.js"></script>  <!-- optional -->
+     <script src="./js/oimo.js"></script>  <!-- optional -->
      <script src="./js/babylon.js"></script>
 ``` 
-If you are not using physics in your scene, you might want to remark-out (disable) the script element that includes-in cannon.js.  To do that, you could do this:
+If you are not using physics in your scene, you might want to remark-out (disable) the script element that includes-in cannon.js and/or oimo.js.  To do that, you could do this:
 ``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <!-- <script src="./js/cannon.js"></script> -->
+     <!-- <script src="./js/oimo.js"></script> -->
      <script src="./js/babylon.js"></script>
 ``` 
-Now you are only including 'The Big 2'.  Easy.  Most of these things you already know, don't you?  I thought so.
+Easy.  Most of these things you already know, don't you?  I thought so.
 
 ## Hey, you made it! ##
 
