@@ -280,7 +280,7 @@ myMaterial.diffuseColor = new BABYLON.Color3(0, 0.5, 0);
 ```
 Our box is now colored medium green.  It's just that easy.  The StandardMaterial object has many other properties on it.  You can add color to properties such as  .specularColor, .emissiveColor, .ambientColor.  All those properties are set (if you choose)... using our friend... the Babylon.js Color3 value.
 
-Another use of the Color3 value is to set the the .diffuse property of lights.  Take careful note that the name of this property is .diffuse, and not .diffuseColor.  Lights use a property named .diffuse to set their primary color.  Let's take a look at how to set the primary color of a light that you have already created:
+Another use of the Color3 value is to set the .diffuse property of lights.  Take careful note that the name of this property is .diffuse, and not .diffuseColor.  Lights use a property named .diffuse to set their primary color.  Let's take a look at how to set the primary color of a light that you have already created:
 
 ``` javascript
 myLight.diffuse = new BABYLON.Color3(0.5, 0, 0);
@@ -299,7 +299,7 @@ var myLines = BABYLON.Mesh.CreateLines("itsName", [
 // And here is how it is colored green...
 myLines.color = new BABYLON.Color3(0,1,0);
 ```
-The creation of the lines object was a bit strange, but it sure was easy to make it green, using a Color3 value.  You will learn more about the lines mesh.... in our Basic Shapes tutorial.  For now, I just wanted to show you that it does not use a .diffuseColor property like a box with a StandardMaterial applied, nor a .diffuse property like we used for coloring light beams.  It, instead, uses a property called .color.  Simple.
+The creation of the lines object was a bit strange, but it sure was easy to make it green, using a Color3 value.  You will learn more about the lines mesh.... in our Basic Elements tutorial.  For now, I just wanted to show you that it does not use a .diffuseColor property like a box with a StandardMaterial applied, nor a .diffuse property like we used for coloring light beams.  It, instead, uses a property called .color.  Simple.
 
 
 ## My New Friends - .position, .rotation, and .scaling  ##
