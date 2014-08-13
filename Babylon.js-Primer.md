@@ -22,7 +22,7 @@ Simply stated, you will need to use a browser that supports WebGL and has Javasc
 
 Although we will not be covering basic scenes until the next tutorial in this series, I would like you to now SEE a basic Babylon.js scene file.  So here we go:
 
-![](http://urbanproductions.com/wingy/babylon/misc/codepic03.jpg)
+![](http://urbanproductions.com/wingy/babylon/misc/codepic04.jpg)
 
 That is a BIG picture, isn't it?  This is a complete Babylon.js scene, using the 'single HTML file' method.  This single file method is not the only way to do it, but it is fast and easy.  I have colored important sections of 'the big picture' above, and we will now talk about each section.
 
