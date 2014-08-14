@@ -66,7 +66,7 @@ Next, we go inside the ```<body>``` part of the web page... and add a HTML5 canv
 
 Now, we make the jump from HTML5 into Javascript.  Still inside the ```<body>``` part of the web page,  please add:
 ```javascript
-<script type="text/javascript">
+<script>
 
   // Get the canvas element from our HTML above
   var canvas = document.getElementById("renderCanvas");
