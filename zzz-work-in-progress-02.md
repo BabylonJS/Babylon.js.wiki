@@ -137,7 +137,7 @@ Parameters are: name, width, depth, subdivs, scene
 
 Our [**Playground Demo Scene 01**](http://www.babylonjs.com/playground/?1) uses a CreateGround constructor... so you can see one in action by using the above link.
 
-* **Creation of a GroundFromHeightMap**
+* **Creation of a Ground From HeightMap**
 ```javascript
 var ground = BABYLON.Mesh.CreateGroundFromHeightMap("ground", "heightmap.jpg", 200, 200, 250, 0, 10, scene, false);
 ```
