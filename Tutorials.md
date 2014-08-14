@@ -2,7 +2,7 @@ Here you will find tutorials about specific parts of babylon.js.
 # Basic Series Tutorials #
 1. [Create a Basic Scene](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene)
 1. [Discover Basic Elements](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
-1. [Position, Rotation & Scaling](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling)
+1. [Position, Rotation & Scaling](https://github.com/BabylonJS/Babylon.js/wiki/03---Position,-Rotation-&-Scaling)
 1. [Materials](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
 1. [Cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras)
 1. [Lights](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights)
