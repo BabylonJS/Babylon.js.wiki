@@ -170,4 +170,4 @@ Again, thanks to forum user Kostar111 for the tiled ground feature.  He was also
 And that’s it!  Now you have seen all of our basic elements, and some ways to use them.  Keep watching this area of the tutorial for new basic elements, as they are being added quite quickly.  Feel free to imagine a few of your own basic element ideas, and present them on the forum.  Help us make our list of basic elements grow, if you can.  
 
 ## Next step
-We saw that we needed a bit of 'positioning' to keep our basic elements from sitting atop one another in the scene.  Now let's learn more about positions (sometimes called translations) as well as about rotation and scaling.  Ready?  Sure you are!  [**Click here for the next tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling).
+We saw that we needed a bit of 'positioning' to keep our basic elements from sitting atop one another in the scene.  Now let's learn more about positions (sometimes called translations) as well as about rotation and scaling.  Ready?  Sure you are!  [**Click here for the next tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/03---Position,-Rotation-&-Scaling).
