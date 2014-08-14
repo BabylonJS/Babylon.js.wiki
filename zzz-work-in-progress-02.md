@@ -123,7 +123,7 @@ var lines = BABYLON.Mesh.CreateLines("lines", [
 ```
 Parameters are: name, [array of comma-separated vectors], scene. 
 
-I could explain how the Lines Mesh constructor works, but i think you can see how it works just by looking at the demo code above.  Notice the [ and ].  Those are the enclosing tokens for an array, yet another kind of Javascript value.  The first vector3 of the array is the starting location for drawing lines.  Then a comma, then the next vector3 location... indicating where the line is drawing-to next.  Then another comma, and another vector3 to a new location.  You can add as many vectors as you wish, but notice that the LAST vector3 does not have a comma following it.  Please make your array of vectors be formatted similarly.  
+I could explain how the Lines Mesh constructor works, but I think you can see how it works just by looking at the demo code above.  Notice the [ and ].  Those are the enclosing tokens for an array, yet another kind of Javascript value.  The first vector3 of the array is the starting location for drawing lines.  Then a comma, then the next vector3 location... indicating where the line is drawing-to next.  Then another comma, and another vector3 to a new location.  You can add as many vectors as you wish, but notice that the LAST vector3 does not have a comma following it.  Please make your array of vectors be formatted similarly.  
 
 
 ### More Basic Elements - Grounds
