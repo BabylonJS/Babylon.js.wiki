@@ -64,7 +64,7 @@ var createScene = function () {
     return scene;
 }
 ```
-Starting with the box, we create 7 different basic elements, and then position them at the end of the function (to keep them from being atop one another).  It's really quite easy, isn't it?  Again, starting with the creation of the box, lets talk about each of the 7 shapes/meshes.  
+Starting with the box, we create 7 different basic elements, and then position them at the end of the function (to keep them from being atop one another).  It's really quite easy, isn't it?  Again, starting with the creation of the box, let's talk about each of the 7 shapes/meshes.  
 
 * **Creation of a Box**
 ```javascript
@@ -123,11 +123,11 @@ var lines = BABYLON.Mesh.CreateLines("lines", [
 ```
 Parameters are: name, [array of comma-separated vectors], scene. 
 
-I could explain how the Lines Mesh constructor works, but I think you can see how it works just by looking at the demo code above.  Notice the [ and ].  Those are the enclosing tokens for an array, yet another kind of Javascript value.  The first vector3 of the array is the starting location for drawing lines.  Then a comma, then the next vector3 location... indicating where the line is drawing-to next.  Then another comma, and another vector3 to a new location.  You can add as many vectors as you wish, but notice that the LAST vector3 does not have a comma following it.  Please make your array of vectors be formatted similarly.  
+I could explain how the Lines Mesh constructor works, but I think you can see how it works just by looking at the demo code above.  Notice the [ and ].  Those are the enclosing tokens for an array, yet another kind of Javascript value.  The first vector3 of the array is the starting location for drawing lines.  After that, a comma, and then the next vector3 location... indicating where the line is drawing-to next.  Then, another comma, and another vector3 to a new location.  You can add as many vectors as you wish, but notice that the LAST vector3 does not have a comma following it.  Please make your array of vectors be formatted similarly.  
 
 
 ### More Basic Elements - Grounds
-Up to this point, we have been talking about basic elements from our [**Playground Demo Scene 02**](http://www.babylonjs.com/playground/?2), but three important mesh shapes (basic elements) are not included in that demo scene.  They are all ways of making 'ground' in Babylon.js.  Let's take a look: 
+Up to this point, we have been talking about basic elements from our [**Playground Demo Scene 02**](http://www.babylonjs.com/playground/?2), but three important mesh shapes (basic elements) are not included in that demo scene.  They are all ways to making 'ground' in Babylon.js.  Let's take a look: 
 
 * **Creation of a Ground**
 ```javascript
@@ -143,11 +143,11 @@ var ground = BABYLON.Mesh.CreateGroundFromHeightMap("ground", "heightmap.jpg", 2
 ```
 Parameters are: name, heightmapPath, width, depth, subdivs, minheight, maxheight, scene, updatable
 
-HeightMap grounds are easy, but we decided to make a separate tutorial so we could say more about this important Babylon.js feature.  So, please see our [**HeightMap Tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map) to learn all about heightMap grounds.
+HeightMap grounds are easy, but we decided to create a separate tutorial so we could say more about this important Babylon.js feature.  Please see our [**HeightMap Tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map) to learn all about heightMap grounds.
 
 * **Creation of a Tiled Ground**
 
-A special thanks to forum user Kostar111 for this handy Tiled Ground constructor.  Here is the basic code needed to create a tiled ground.
+Thanks to forum user Kostar111 for this handy Tiled Ground constructor.  Here is the basic code needed to create a tiled ground.
 
 ```javascript
 var precision = {
@@ -163,7 +163,7 @@ var tiledGround = BABYLON.Mesh.CreateTiledGround("Tiled Ground", -3, -3, 3, 3, s
 
 Parameters are: name, xmin, zmin, xmax, zmax, subdivisions = the number of tiles. (subdivisions.w : in width; subdivisions.h: in height), precision = the number of subdivisions inside a tile. (precision.w : in width; precision.h: in height), scene, updatable.
 
-Again, thanks to forum user Kostar111 for the tiled ground feature.  He was also kind enough to give us a fine tutorial about how to use tiled grounds.  [**Click right here**](http://makina-corpus.com/blog/metier/how-to-use-multimaterials-with-a-tiled-ground-in-babylonjs) to view it.  At that link, Kostar111 thoroughly explains how the tiled ground works, and also provides some Babylon.js Playground scenes that nicely demonstrate some of its many uses.
+Kostar111 was also kind enough to give us a fine tutorial about how to use tiled grounds.  [**Click right here**](http://makina-corpus.com/blog/metier/how-to-use-multimaterials-with-a-tiled-ground-in-babylonjs) to view it.  At that link, Kostar111 thoroughly explains how the tiled ground works, and also provides some Babylon.js Playground scenes that nicely demonstrate some of its many uses.
 
 ### Wrapping Up
 
