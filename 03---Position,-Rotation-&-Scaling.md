@@ -1,4 +1,4 @@
-## Positions, Rotations and Scaling 
+## Position, Rotation and Scaling 
 ###(and basic parenting)
 
 In this tutorial, we are going to learn how to position, scale and rotate any kind of objects that you created in our last tutorial. We will also set a parent and start to understand how parenting affects position, rotation and scaling.
