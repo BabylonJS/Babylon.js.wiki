@@ -1,14 +1,15 @@
-## What you could expect
-Now that you can create different meshes everywhere in the scene, we are going to give those meshes some materials, to define how a mesh looks.
+## Materials
+Now that you can create different basic mesh elements anywhere in the scene, we are going to give those meshes some materials, to define how those mesh look.
 
 ![Elements](http://www.babylonjs.com/tutorials/04 - Materials/04.png)
 
-_Final result_
+[**Playground Demo Scene 4 - Materials**](http://www.babylonjs.com/playground/?4)
 
 ## How can I do this ?
-First, as you are now used to, we create a new basic scene in the “scene_tuto.js” file:
+We are so adept at makng createScene functions that we can do it in our sleep, right? So let's get rolling with an omni-directional PointLight and an orbiting ArcRotateCamera.  After that, we'll start making some basic mesh elements to test our materials upon.
+
 ```javascript
-function createSceneTuto(engine) {
+function createScene() {
     var scene = new BABYLON.Scene(engine);
     var light = new BABYLON.PointLight("Omni", new BABYLON.Vector3(0, 100, 100), scene);
     var camera = new BABYLON.ArcRotateCamera("Camera", 0, 0.8, 100, new BABYLON.Vector3.Zero(), scene);
@@ -154,7 +155,7 @@ materialSphere1.wireframe = true;
 
 ![tof](http://www.babylonjs.com/tutorials/04 - Materials/04-3.png)
 
-Download source code for this tutorial... [HERE](http://www.babylonjs.com/tutorials/04 - Materials/04 - Materials.zip)
+Again, you can see things from this tutorial... come to life... by browsing to [the Babylon.js Playground scene 4](http://www.babylonjs.com/playground/?4).
 
 ## Next step
 Great, your scene is looking better than ever with those materials! Later we will see how to use advanced techniques with materials.  But for now, we have to learn [how to use cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras).
