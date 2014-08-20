@@ -1,4 +1,6 @@
-## Positions, Rotations and Scaling (and basic parenting)
+## Positions, Rotations and Scaling 
+###(and basic parenting)
+
 In this tutorial, we are going to learn how to position, scale and rotate any kind of objects that you created in our last tutorial. We will also set a parent and start to understand how parenting affects position, rotation and scaling.
 ![Elements](http://www.babylonjs.com/tutorials/03 - Rotation and scaling/03.png)
 
@@ -7,7 +9,7 @@ In this tutorial, we are going to learn how to position, scale and rotate any ki
 ## How can I do this ?
 As usual, we are beginning a createScene function by including the basic elements of a scene:
 ```javascript
-function createScene(engine) {
+function createScene() {
     var scene = new BABYLON.Scene(engine);
     var light = new BABYLON.PointLight("Omni", new BABYLON.Vector3(0, 100, 100), scene);
     var camera = new BABYLON.ArcRotateCamera("Camera", 0, 0.8, 100, new BABYLON.Vector3.Zero(), scene);
@@ -71,4 +73,3 @@ This tutorial's createScene() can be viewed and experimented-with... by visiting
 
 ## Next step
 Now you know how to create and move objects in a scene, but all your meshes have the same 'skin'. Not for long, if you read our next tutorial about materials.  [Go to the Materials Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
-
