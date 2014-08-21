@@ -45,15 +45,16 @@ And now, with the same ease of coding, you can rotate boxes around any axes.  Fo
     box2.rotation.y = Math.PI/6;
 ```
 
-And yes, it is just as easy to scale the boxes along any axes.  For example:
-
 * **Scaling**
+
+And yes, it is just as easy to scale the boxes along any axes.  For example:
 ```javascript
 //Scaling of 2x on the x axis
     box3.scaling.x = 2; // or box3.scaling = new BABYLON.Vector3(2,1,1);
 ```
 
 * **Parenting**
+
 Another Babylon feature is attaching an object, relatively to another, by creating a parent-child link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will also be applied to the child’s transformations.
 ```javascript
 //Positioning box3 relative to box1
