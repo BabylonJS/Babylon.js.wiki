@@ -67,9 +67,9 @@ Basically in simple terms, don't rotate or move a child until after you've assig
 ### Some Links
 This tutorial's createScene() can be viewed and experimented-with... by visiting [Babylon.js Playground scene 03](http://www.babylonjs.com/playground/?3). We also have some animated demonstrations that are part of the [Babylon.JS Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer)...
 
-* [Position demo](http://www.babylonjs.com/playground/#M4CD7)
-* [Rotation demo](http://www.babylonjs.com/playground/#2DJQVF)
-* [Scaling demo](http://www.babylonjs.com/playground/#17F5TL)
+* [Position demo](http://www.babylonjs.com/playground/#35CPC)
+* [Rotation demo](http://www.babylonjs.com/playground/#YIT1S)
+* [Scaling demo](http://www.babylonjs.com/playground/#1VMQNH)
 
 ## Next step
 Now you know how to create and move objects in a scene, but all your meshes have the same 'skin'. Not for long, if you read our next tutorial about materials.  [Go to the Materials Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials)
