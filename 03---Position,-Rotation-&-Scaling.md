@@ -25,15 +25,16 @@ Then create as many boxes as you want:
 ```
 * **Position**
 
-You can now position all the boxes in the scene. Positioning is also called 'translation'. Translation/position is easy, but if you need a reminder, feel free to review [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
+You can easily position any boxes in the scene, anywhere you like. For example:
+
 ```javascript
 //Positioning the boxes
 box1.position = new BABYLON.Vector3(-20,0,0);
-box2.position.x = -10; // same as: box2.position = new BABYLON.Vector3(-20,0,0);
+box2.position.x = -10; // or box2.position = new BABYLON.Vector3(-10,0,0);
 box3.position.x = 0;
 ```
 
-And now, with the same ease of coding, you can rotate on all axes, and scale to any size! For example:
+And now, with the same ease of coding, you can rotate boxes around any axes.  For example:
 
 * **Rotation** (angles are in radians)
 ```javascript
@@ -44,13 +45,16 @@ And now, with the same ease of coding, you can rotate on all axes, and scale to 
     box2.rotation.y = Math.PI/6;
 ```
 
+And yes, it is just as easy to scale the boxes along any axes.  For example:
+
 * **Scaling**
 ```javascript
 //Scaling of 2x on the x axis
-    box3.scaling.x = 2;
+    box3.scaling.x = 2; // or box3.scaling = new BABYLON.Vector3(2,1,1);
 ```
 
-Another Babylon feature is moving an object, relatively to another, by creating a parent-child link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will also be applied to the child’s transformations.
+* **Parenting**
+Another Babylon feature is attaching an object, relatively to another, by creating a parent-child link between two meshes. This link implies that all parent transformations (position/rotation/scaling) will also be applied to the child’s transformations.
 ```javascript
 //Positioning box3 relative to box1
     box3.parent = box1;
