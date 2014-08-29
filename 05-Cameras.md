@@ -90,7 +90,7 @@ Again, we we want it to be easy and enjoyable for you.  Here is how you construc
 ```
 The DeviceOrientationCamera also uses a FreeCamera as its basis, so all the powerful properties and methods of our familiar FreeCamera... are also found on our DeviceOrientationCamera.  There are two rather important properties on the DeviceOrientationCamera: _angularSensibility_ and _moveSensibility_, which you can discover and explore... along with all of the other properties and methods...  at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.DeviceOrientationCamera.html).
 
-*  **FollowCamera** - Forum user AlexB was kind enough to contribute the handy FollowCamera to Babylon.js.  (Thanks AlexB!)  This camera is specifically designed to follow a mesh as it moves.  It can be set to follow from the rear, from the front, or from any angle.  Its follow distance and movement speeds can be set, as well.
+*  **FollowCamera** - Forum user AlexB was kind enough to contribute the handy FollowCamera to Babylon.js.  (Thanks AlexB!)  This camera is specifically designed to follow any scene item with a ._position_... as it moves. It can be set to follow from the rear, from the front, or from any angle.  Its follow distance and movement speeds can be set, as well.
 
 The constructor method we will show below... is from [Alex's FollowCamera forum thread](http://www.html5gamedevs.com/topic/8433-smooth-camera-follow/) and, as you can see, Alex makes it easy.  Here is how you construct a Babylon.js FollowCamera:
 ```javascript
