@@ -188,4 +188,4 @@ As a last reminder, Babylon.js cameras require you to use “attachControl” an
 You already knew about activating and attaching cameras, didn't you?  You remembered from the last time I told you, right?  :)
 
 ## Next step
-You have now learned how to use the two most-common cameras, and you have been introduced to 5 innovative unique purpose cameras used in our webGL framework.  You can control how you see your scene, you can choose your input and viewing devices, and you now know how to move around in your scene.  To give your scene a more realistic effect, we are now going to learn [**how to manage lights**](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights). See you soon.
+You have now learned how to use the two most-common cameras, and you have been introduced to all of our innovative 'unique purpose' cameras.  You can control how you see your scene, you can choose your input and viewing devices, and you now know how to move cameras around.  To give your scene a more realistic effect, we are now going to learn [**how to manage lights**](https://github.com/BabylonJS/Babylon.js/wiki/06-Lights). See you soon.
