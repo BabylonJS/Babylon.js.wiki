@@ -1,4 +1,4 @@
-## What you could expect
+## Animation
 Your scene is beginning to look great, but it is very static. To put dynamics in it, we are going to learn how to tell your computer to move your meshes in any way you choose.
 
 ![Elements](http://www.babylonjs.com/tutorials/07 - Animation/07.png)
@@ -7,7 +7,7 @@ _Final result_
 
 ## How can I do this ?
 
-There are two different ways of doing animations in your scene. The first possibility is to define a collection of keys and defining your object's situation at each key. The second possibility is for more complex animations, when you change animation code at run time.
+There are two primary ways of doing animations in your scene. The first is to define a collection of keys and defining your object's situation at each key. The second way is for more complex animations, when you change animation code at run time.
 
 **1 - Basic animation**
 
@@ -16,9 +16,8 @@ The animation is based on objects called Animation (!!). An Animation is defined
 To achieve today’s animated scene, we begin by creating our environment:
 
 ```javascript
-function createSceneTuto(engine) {
-    //Basic scene
-    //As usual: [scene, light, camera]
+function createScene() {
+    //Here... your basic scene as before: [scene, light, camera]
     
     //Create a box
     var box1 = BABYLON.Mesh.CreateBox("Box1", 10.0, scene);
@@ -29,7 +28,7 @@ Our goal: move this “box1”. First, create our Animation object:
 
 ```javascript
 var animationBox = new BABYLON.Animation(
-"tutoAnimation",
+"myAnimation",
 "scaling.x",
 30,
 BABYLON.Animation.ANIMATIONTYPE_FLOAT,
@@ -98,7 +97,7 @@ Finally, you can launch your animation in one line of code, at any time in your 
 scene.beginAnimation(box1, 0, 100, true);
 ```
 
-This function returns a ```BABYLON.Animatable``` object you can use to get access to individual animation (for instance using ```getAnimationByTargetProperty``` function).
+This function returns a ```BABYLON.Animatable``` object that you can use to get access to individual animations (for instance using ```getAnimationByTargetProperty``` function).
 
 The ```BABYLON.Animatable``` object also supports the following functions:
 * ```pause()```
@@ -144,8 +143,10 @@ This function can be very useful for complex animation like games, where charact
 
 Don’t hesitate to combine these two types of animations. If well done, it’s very powerful.
 
+Don't forget to [visit our API documentation](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Animation.html) in order to learn more about the [**Babylon.js Animation**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Animation.html) class.
+
+You can view, edit, and get a zip of the code used in this tutorial... [**right here**](http://www.babylonjs.com/playground/?7) ...at the Babylon.js Playground.
+
 
 ## Next step
-Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then come back and learn all about [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites).
-
-Download source code [HERE](http://www.babylonjs.com/tutorials/07 - Animation/07 - Animation.zip)
+Your scene is now becoming dynamic, and all your meshes can move in all directions! Feel free to try different animations on different objects, then come back and learn all about [**Sprites**](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites).
