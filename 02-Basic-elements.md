@@ -127,7 +127,7 @@ I could explain how the Lines Mesh constructor works, but I think you can see ho
 
 
 ### More Basic Elements - Grounds
-Up to this point, we have been talking about basic elements from our [**Playground Demo Scene 02**](http://www.babylonjs.com/playground/?2), but three important mesh shapes (basic elements) are not included in that demo scene.  They are all ways to making 'ground' in Babylon.js.  Let's take a look: 
+Up to this point, we have been talking about basic elements from our [**Playground Demo Scene 02**](http://www.babylonjs.com/playground/?2), but three important mesh shapes (basic elements) are not included in that demo scene.  They are each ways of making 'ground' in Babylon.js.  Let's take a look: 
 
 * **Creation of a Ground**
 ```javascript
