@@ -26,12 +26,12 @@ Here is how you construct our handy ArcRotateCamera:
    var camera = new BABYLON.ArcRotateCamera("ArcRotateCamera", 1, 0.8, 10, new BABYLON.Vector3(0, 0, 0), scene);
 ```
 
-The ArcRotateCamera is a little strange to use, at first, but in no time, you will be using them often and easily.  There are three unique properties on the ArcRotateCamera which are named _alpha_ (in radians), _beta_ (in radians), and _radius_ (a number).  If you imagine an ArcRotateCamera being a satellite orbiting the Earth, then the _alpha_ is the longitudinal or sideways axis, the _beta_ is the latitudinal or up/down axis, and the _radius_ is the altitude or height (distance) from the Earth's core.  Here is an illustration:
+The ArcRotateCamera is a little strange to use, at first, but in no time, you will be using them often and easily. There are three unique properties on the ArcRotateCamera which are named _alpha_ (in radians), _beta_ (in radians), and _radius_ (a number).  If you imagine an ArcRotateCamera being a satellite orbiting the Earth, then the _alpha_ is the longitudinal or sideways axis, the _beta_ is the latitudinal or up/down axis, and the _radius_ is the altitude or height (distance) from the Earth's core.  Here is an illustration:
 ![](http://urbanproductions.com/wingy/babylon/misc/arc01.jpg)
 
 The ArcRotateCamera has many properties that you can use to adjust your view.  Some of the most commonly used properties are _alpha_, _beta_, _radius_, _target_, _speed_, _inertia_, and _fov_.
 
-Ironically, there is no rotation property on an ArcRotateCamera, but there is a position property.  Because the position of an ArcRotateCamera is relative to its _target_ setting, it is wise to use a handy method called _setPosition()_ to set the camera position.
+By default, (with no .alpha and .beta values set), ArcRotateCameras aim in a +x direction.  Ironically, there is no rotation property on an ArcRotateCamera, but there is a position property.  Because the orientation of an ArcRotateCamera is relative to its _target_ setting, it is wise to use a handy method called _setPosition()_ to set the camera position.
 
 In the example below, we will construct an ArcRotateCamera with a target of 'Zero()' and no initial _alpha_, _beta_, or _radius_ values.  (Be warned: A zeroed-out ArcRotateCamera aims in a strange way until _setPosition()_ is called).  Then we will use the setPosition() function with a common Vector3 position value... to set our _alpha_, _beta_, and _radius_ values all at once, automatically:
 
