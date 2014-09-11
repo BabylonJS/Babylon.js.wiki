@@ -19,4 +19,4 @@ Here you will find tutorials about specific parts of babylon.js.
 ### Supplemental Tutorials ###
 * [The Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer)
 * [The Playground Tutorial](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground)
-* [Environment](https://github.com/BabylonJS/Babylon.js/wiki/14-Environment)
+* [Environment](https://github.com/BabylonJS/Babylon.js/wiki/Scene-Environment)
