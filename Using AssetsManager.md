@@ -1,5 +1,7 @@
 In order to help developers load multiple assets, Babylon.js (starting with version 1.14) introduced the AssetsManager class.
 
+![](http://www.babylonjs.com/Screenshots/assets.jpg)
+
 This class can be used to import meshes into a scene or load text and binary files.
 
 To use it you just have to instantiate it with a current scene:
