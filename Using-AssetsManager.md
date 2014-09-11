@@ -1,8 +1,8 @@
 In order to help developers load multiple assets, Babylon.js (starting with version 1.14) introduced the AssetsManager class.
 
-![](http://www.babylonjs.com/Screenshots/assets.jpg)
-
 This class can be used to import meshes into a scene or load text and binary files.
+
+## Using AssetsManager
 
 To use it you just have to instantiate it with a current scene:
 
@@ -50,3 +50,18 @@ assetsManager.onFinish = function (tasks) {
 Finally to launch all the tasks, you have to call ```assetsManager.load();```
 
 You can see a live demo [here](http://www.babylonjs.com/scenes/assets)
+
+## Using loading screen
+
+By default the AssetsManager will display a loading screen while loading assets:
+![](http://www.babylonjs.com/Screenshots/assets.jpg)
+
+If you want to disable the loading screen, you have to set ```assetsManager.useDefaultLoadingScreen``` to false.
+
+The loading screen will be displayed as well while loading scene using SceneLoader if ```BABYLON.SceneLoader.ShowLoadingScreen``` is set to true (by default).
+
+In the same way you can also display or hide the loading screen manually using these functions:
+* ```engine.displayLoadingUI()```
+* ```engine.hideLoadingUI()```
+
+Loading text is controlled using ```engine.loadingUiText(text)```
