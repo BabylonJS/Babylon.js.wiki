@@ -1,0 +1,50 @@
+In order to help developers load multiple assets, Babylon.js (starting with version 1.14) introduced the AssetsManager class.
+
+This class can be used to import meshes into a scene or load text and binary files.
+
+To use it you just have to instantiate it with a current scene:
+
+```var assetsManager = new BABYLON.AssetsManager(scene);```
+
+Then you can add tasks to the manager:
+
+```var meshTask = assetsManager.addMeshTask("skull task", "", "./", "skull.babylon");```
+
+Each task provide a ```onSuccess``` and a ```onError``` callback:
+
+```
+meshTask.onSuccess = function (task) {
+    task.loadedMeshes[0].position = new BABYLON.Vector3(0, 0, 0);
+}
+```
+
+You can do the same thing but with text and binary files:
+
+```
+var textTask = assetsManager.addTextFileTask("text task", "msg.txt");
+textTask.onSuccess = function(task) {
+    console.log(task.text);
+}
+
+var binaryTask = assetsManager.addBinaryFileTask("binary task", "grass.jpg");
+binaryTask.onSuccess = function (task) {
+    // Do something with task.data
+}
+```
+
+The manager itself provides three callbacks:
+* onFinish
+* onTaskSuccess
+* onTaskError
+
+```
+assetsManager.onFinish = function (tasks) {
+    engine.runRenderLoop(function () {
+        scene.render();
+    });
+};
+```
+
+Finally to launch all the tasks, you have to call ```assetsManager.load();```
+
+You can see a live demo [here](http://www.babylonjs.com/scenes/assets)
