@@ -64,6 +64,6 @@ In the same way you can also display or hide the loading screen manually using t
 * ```engine.displayLoadingUI()```
 * ```engine.hideLoadingUI()```
 
-Loading text is controlled using ```engine.loadingUiText = "text"```
+Loading text is controlled using ```engine.loadingUIText = "text"```
 
 Background color is controlled using ```engine.loadingUIBackgroundColor = "red"``` for instance
