@@ -2,7 +2,7 @@ If you want to merge meshes into a new one, you can use the following code:
 
 Note: Careful, when you merge cloned mesh, you need to update the world matrix of the mesh with computeWorldMatrix before calling the function.
 
-Note: This article covers the internal merging process. You can also use ```BABYLON.VertexData``` object for a simpler solution.
+**Note: This article covers the internal merging process. You can also use ```BABYLON.VertexData``` object and its ```merge()``` function for a simpler solution.**
 
 ```Javascript
 var mergeMeshes = function (meshName, arrayObj, scene) {
@@ -23,7 +23,7 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
     var MatricesIndicesKind = true;
     var MatricesWeightsKind = true;
 
-    for (i = 0; i != arrayObj.length ; i++) {
+    for (var i = 0; i != arrayObj.length ; i++) {
         if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.UVKind]))
             UVKind = false;
         if (!arrayObj[i].isVerticesDataPresent([BABYLON.VertexBuffer.UV2Kind]))
@@ -57,30 +57,25 @@ var mergeMeshes = function (meshName, arrayObj, scene) {
         arrayObj[i].computeWorldMatrix(true);
         var worldMatrix = arrayObj[i].getWorldMatrix();
 
-        while (ite < arrayPos[i].length) {
+        for (var ite = 0 ; ite != arrayPos[i].length; ite += 3) {
             var vertex = new BABYLON.Vector3.TransformCoordinates(new BABYLON.Vector3(arrayPos[i][ite], arrayPos[i][ite + 1], arrayPos[i][ite + 2]), worldMatrix);
             savedPosition.push(vertex.x);
             savedPosition.push(vertex.y);
             savedPosition.push(vertex.z);
-            ite = ite + 3;
         }
-        while (iter < arrayNormal[i].length) {
+
+        for (var iter = 0 ; iter != arrayNormal[i].length; iter += 3) {
             var vertex = new BABYLON.Vector3.TransformNormal(new BABYLON.Vector3(arrayNormal[i][iter], arrayNormal[i][iter + 1], arrayNormal[i][iter + 2]), worldMatrix);
             savedNormal.push(vertex.x);
             savedNormal.push(vertex.y);
             savedNormal.push(vertex.z);
-            iter = iter + 3;
         }
-        if (i > 0) {
-            var tmp = arrayObj[i].getIndices();
-            for (it = 0 ; it != tmp.length; it++) {
-                tmp[it] = tmp[it] + maxValue;
-            }
-            arrayIndice = arrayIndice.concat(tmp);
+
+        var tmp = arrayObj[i].getIndices();
+        for (it = 0 ; it != tmp.length; it++) {
+            arrayIndice.push(tmp[it] + maxValue);
         }
-        else {
-            arrayIndice = arrayObj[i].getIndices();
-        }
+        arrayIndice = arrayIndice.concat(tmp);
 
         arrayObj[i].dispose(false);
     }
