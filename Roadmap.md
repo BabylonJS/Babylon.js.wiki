@@ -8,6 +8,7 @@ v1.14:
 
 vNext++:
 
+ * SceneOptimizer
  * Custom shader for particles
  * Morph targets
  * LOD system
