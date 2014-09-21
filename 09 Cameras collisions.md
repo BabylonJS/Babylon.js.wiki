@@ -43,6 +43,7 @@ Once you have those previous settings completed, our final step is to declare th
 ```javascript
 // Enable Collisions
 scene.collisionsEnabled = true;
+camera.checkCollisions = true;
 ```
 
 And declare which meshes could be in collision with our camera:
