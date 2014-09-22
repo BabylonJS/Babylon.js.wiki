@@ -68,6 +68,8 @@ In this skybox directory, we must find 6 sky textures, covering every faces of o
 
 ![Skybox](http://www.babylonjs.com/tutorials/15 - Environment/15-2.png)
 
+If you want some free samples, point your browser to: http://3delyvisions.co/skf1.htm (look at licenses before use, please.)
+
 ## Next step
 You should have a beautiful scene now, but except from your 3D models, your world is pretty flat, and that’s a shame for your scene. So in next tutorial, we are going to transform your flat ground into beautiful mountains.
 
