@@ -139,8 +139,6 @@ var camera = new BABYLON.OculusCamera("Camera", new BABYLON.Vector3(0, 20, -45),
 
 You might want to look at the [**source code**](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.oculusCamera.js) for this camera.  Notice that the Oculus OVR settings (OculusRiftDevKit2013_Metric) and the neutralOrientation values... are set to some default values.  The OculusCamera works closely with our Babylon.js OculusController class. More will be written about that, soon, and nearby.
 
-**Another Note:** In newer versions of Babylon.js, the OculusOrientedCamera constructor is no longer available, nor is its .BuildOculusStereoCamera function.  Stay tuned for more information.
-
 *  **AnaglyphCamera** - The AnaglyphCamera is for use with red and cyan 3D glasses.  It is very new to Babylon.js.  It uses post-processing filtering techniques.  There are actually two types of AnaglyphCamera.
 
 
