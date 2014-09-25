@@ -46,6 +46,7 @@ You can also check these tutorials :
 15. [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
 16. [How to use tiled grounds](http://makina-corpus.com/blog/metier/how-to-use-multimaterials-with-a-tiled-ground-in-babylonjs)
 17. [How to use AssetsManager](https://github.com/BabylonJS/Babylon.js/wiki/Using-AssetsManager)
+18. [How to use FresnelParameters](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters%3F)
 
 # Misc.
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender)
