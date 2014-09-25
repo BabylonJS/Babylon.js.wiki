@@ -70,3 +70,5 @@ material.opacityFresnelParameters.rightColor = BABYLON.Color3.Black();
 ```
 
 A complete demo can be found here: http://www.babylonjs.com/?FRESNEL
+
+If you want to experiment FresnelParameters, just go here: http://www.babylonjs.com/playground/?19
