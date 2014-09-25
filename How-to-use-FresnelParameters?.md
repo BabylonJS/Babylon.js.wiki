@@ -12,7 +12,30 @@ There are 4 of them:
 
 A fresnel term is computed by the StandardMaterial in order to change the way a color is applied by using viewing angle.
 
-You can simulate great glass or reflection effects.
+For instance, you can simulate great glass or reflection effects by just using a simple fresnel. The fresnel will let you have more reflection on edges and not all on the center.
+
+To do so, just use this code:
+```
+material.reflectionFresnelParameters = new BABYLON.FresnelParameters();
+```
+
+You can then control if the reflection is applied on the edges or on the center. For instance, if you want the reflection on the edges (by default), you can control it using the color properties:
+```
+material.reflectionFresnelParameters.leftColor = BABYLON.Color3.White();
+material.reflectionFresnelParameters.rightColor = BABYLON.Color3.Black();
+```
+
+In the opposite, if you want only reflection in the center:
+```
+material.reflectionFresnelParameters.leftColor = BABYLON.Color3.Black();
+material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
+```
+
+By using ```bias``` and ```power``` properties, you can control how the fresnel is computed along the surface of the object according to this formula:
+
+_finalFresnelTerm = pow(**bias **+ fresnelTerm, **power**)_
+
+By default, bias == 0 and power == 1
 
 ## How to use it
 
