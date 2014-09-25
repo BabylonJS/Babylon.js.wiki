@@ -41,6 +41,18 @@ _finalFresnelTerm = pow(**bias** + fresnelTerm, **power**)_
 
 By default, bias == 0 and power == 1
 
+For instance, the following code:
+```
+material.reflectionFresnelParameters = new BABYLON.FresnelParameters();
+material.reflectionFresnelParameters.leftColor = BABYLON.Color3.Black();
+material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
+material.reflectionFresnelParameters.power = 4;
+```
+
+generates the following rendering:
+
+![](http://www.babylonjs.com/forumpics/fresnel03.jpg)
+
 ## How to use it
 
 A _FresnelParameter_ is defined by the following properties:
