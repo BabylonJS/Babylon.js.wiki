@@ -33,7 +33,7 @@ material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
 
 By using ```bias``` and ```power``` properties, you can control how the fresnel is computed along the surface of the object according to this formula:
 
-_finalFresnelTerm = pow(**bias **+ fresnelTerm, **power**)_
+_finalFresnelTerm = pow(**bias** + fresnelTerm, **power**)_
 
 By default, bias == 0 and power == 1
 
