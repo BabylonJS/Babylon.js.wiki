@@ -1,10 +1,18 @@
 Babylon.js 1.14 introduced new parameters for the StandardMaterial: _FresnelParameters_.
 
+![](http://www.babylonjs.com/Screenshots/fresnel.jpg)
+
 There are 4 of them:
 * ```StandardMaterial.diffuseFresnelParameters```
 * ```StandardMaterial.opacityFresnelParameters```
 * ```StandardMaterial.reflectionFresnelParameters```
 * ```StandardMaterial.emissiveFresnelParameters```
+
+## How fresnel is working
+
+A fresnel term is computed by the StandardMaterial in order to change the way a color is applied by using viewing angle.
+
+You can simulate great glass or reflection effects.
 
 ## How to use it
 
