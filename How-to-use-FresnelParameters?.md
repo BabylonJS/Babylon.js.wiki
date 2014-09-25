@@ -68,3 +68,5 @@ material.opacityFresnelParameters = new BABYLON.FresnelParameters();
 material.opacityFresnelParameters.leftColor = BABYLON.Color3.White();
 material.opacityFresnelParameters.rightColor = BABYLON.Color3.Black();
 ```
+
+A complete demo can be found here: http://www.babylonjs.com/?FRESNEL
