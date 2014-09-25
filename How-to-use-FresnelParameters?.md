@@ -25,7 +25,9 @@ material.reflectionFresnelParameters.leftColor = BABYLON.Color3.White();
 material.reflectionFresnelParameters.rightColor = BABYLON.Color3.Black();
 ```
 
-In the opposite, if you want only reflection in the center:
+![](http://www.babylonjs.com/forumpics/fresnel01.jpg)
+
+In the opposite, if you only want reflection in the center:
 ```
 material.reflectionFresnelParameters.leftColor = BABYLON.Color3.Black();
 material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
