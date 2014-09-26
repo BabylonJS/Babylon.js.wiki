@@ -225,7 +225,7 @@ A multiMaterial is defined by the following JSON:
 
     "tags": string,
 
-    "materials": array of int (which are the indices of refered materials)
+    "materials": array of string (which are the ids of sub-materials)
 
 }
 
