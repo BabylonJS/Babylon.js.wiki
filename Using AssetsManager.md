@@ -34,6 +34,14 @@ binaryTask.onSuccess = function (task) {
 }
 ```
 
+Images are also supported through imageTask:
+```
+var imageTask = assetsManager.addImageTask("image task", "img.jpg");
+imageTask.onSuccess = function(task) {
+    console.log(task.image.width);
+}
+```
+
 The manager itself provides three callbacks:
 * onFinish
 * onTaskSuccess
