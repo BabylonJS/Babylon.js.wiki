@@ -56,7 +56,7 @@ var createScene = function () {
     // Moving elements
     box.position = new BABYLON.Vector3(-10, 0, 0);   // Using a vector
     sphere.position = new BABYLON.Vector3(0, 10, 0); // Using a vector
-    plan.position.z = 10;                            // Using a single coordinate component
+    plane.position.z = 10;                            // Using a single coordinate component
     cylinder.position.z = -10;
     torus.position.x = 10;
     knot.position.y = -10;
