@@ -4,10 +4,11 @@ v1.14:
  * IncludeOnlyMeshes in lights
  * "Export only selected" feature for both max and blender
  * Fresnel support for diffuse, reflection and opacity
- * Support physics and instances for 3dsmax exporter
+ * Support instances for 3dsmax exporter
 
 vNext++:
-
+ * ProceduralTexture
+ * Support physics for 3dsmax exporter
  * SceneOptimizer
  * Custom shader for particles
  * Morph targets
