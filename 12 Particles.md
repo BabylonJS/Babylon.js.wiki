@@ -152,7 +152,7 @@ particleSystem.stop();
 
 Feel free to play with this scene... [at our online playground](http://www.babylonjs.com/playground/?12).
 
-### customEffect(the fourth parameter in the constructor)
+### customEffect (the fourth parameter in the constructor)
 
 var ps = new BABYLON.ParticleSystem("particles", 2000, scene, **customEffect**);
 
