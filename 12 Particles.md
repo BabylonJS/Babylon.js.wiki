@@ -171,7 +171,7 @@ var effect = engine.createEffectForParticles("myParticle", ["time"]);
 
 _.createEffectForParticles_ accepts the following parameters:
 - fragment name (can be in the shaders store or the id of a DOM element)
-- array of additional paramters (uniforms)
+- array of additional parameters (uniforms)
 - array of additional samplers (for additionnal textures!)
 
 
