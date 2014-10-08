@@ -152,9 +152,9 @@ particleSystem.stop();
 
 Feel free to play with this scene... [at our online playground](http://www.babylonjs.com/playground/?12).
 
-## FragmentElement (the fourth parameter in the constructor)
+### FragmentElement (the fourth parameter in the constructor)
 
-var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene, **fragmentElement**);
+var ps = new BABYLON.ParticleSystem("particles", 2000, scene, **fragmentElement**);
 
 The FragmentElement (a string) is a type of link/pointer used to target a valid shader fragmentElement program.
 
@@ -172,14 +172,14 @@ var effect = engine.createEffectForParticles("myParticle", ["time"]);
 _.createEffectForParticles_ accepts the following parameters:
 - fragment name (can be in the shaders store or the id of a DOM element)
 - array of additional parameters (uniforms)
-- array of additional samplers (for additionnal textures!)
+- array of additional samplers (for additional textures!)
 
 
 The particle Effect Object is a slightly-modified [Babylon Effect Object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Effect.html).  Also notice that the ShadersStore is a namespace upon this special [Effect Object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Effect.html).  
 
 The Effect Object has many 'setter' methods on it, one of which is _.setFloat_.  Notice how it is used in the registerBeforeRender function.  This causes the speed of the effect to cycle across about a 20 second time span.  We are (the demo author is) varying the time parameter of the fragment shader program... from within the scene's render loop!  WE LOVE IT!
 
-A short quote from Deltakosh, regarding that playground demo linked above:
+Here is a short comment from Deltakosh... regarding that playground demo linked above:
 
 > By default Babylon.js will give you a vUV and a vColor varying parameter. It will also transmit you the particle texture. But you can feel free to add any new parameter, like I did, with 'time'.
 
@@ -187,6 +187,6 @@ This section of the tutorial is under construction.  We will have much more to s
 
 
 ## Next step
-Your scene is now looking good, and real. Don’t hesitate to use particles. They are not resource intensive and your scene is becoming a lot more realistic.
+ParticleSystems are very powerful and versatile tools that can help bring realness and movement to your scenes. Don’t hesitate to use them as they are not resource-intensive.
 
 Stay with us, because we are going to learn a new, very interesting thing: [loading your scene from Blender](https://github.com/BabylonJS/Babylon.js/wiki/13-Blender).
