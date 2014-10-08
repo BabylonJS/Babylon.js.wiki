@@ -1,13 +1,12 @@
-## What you could expect
 This tutorial is going to talk about the particle system in BabylonJS. Particles are often small sprites used to simulate hard-to-reproduce phenomena like fire, smoke, water, or abstract visual effects like magic glitter and faerie dust.
 
 ![Particles](http://www.babylonjs.com/tutorials/12 - Particles/12.png)
 
-_Final result_
+A picture of [the playground's ParticleSystem demo](http://www.babylonjs.com/playground/?12)
 
 ## How can I do this ?
 
-To perform this magic trick, the first thing to do is to create a new object, which will be our emitter. In our case, a box will be our emitting object, representing a particle fountain.
+To perform this magic trick, the first thing to do is to create a new object, which will be the particle emitter. In our case, a box will be our emitting object, representing a particle fountain.
 
 ```javascript
 var fountain = BABYLON.Mesh.CreateBox("fountain", 1.0, scene);
@@ -18,12 +17,14 @@ In our case, the emitter is our fountain, but if you wish, you can use only a ve
 
 Now, we must create a new (not-rendered) ParticleSystem object:
 ```javascript
-var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene);
+var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene, fragmentElement);
 ```
 
-Simple.  The second parameter is the maximum number of particles.  
+Simple.  The first parameter is the name, he second parameter is the maximum number of particles, the third parameter is the scene, and the optional fourth parameter is a reference to a shader effect for the particles Overriding its default shader fragmentElement.  I will talk about the fourth parameter... further below.
+
+
 An important part is to define the texture of each particle. Each one will have the same pattern, so choose carefully which one you want. But keep in mind that a single scene can contain multiple particleSystems, and each one can emit particles with unique texture patterns.  Also keep in mind that multiple particle systems can use the same emitter object.  
-Our particle picture is going to be this one:
+Our particle texture is going to be this one:
 
 ![Flare](http://www.babylonjs.com/tutorials/12 - Particles/Flare.png)
 
@@ -32,7 +33,10 @@ To define the particle’s texture, add a line like this:
 particleSystem.particleTexture = new BABYLON.Texture("Flare.png", scene);
 ```
 
-On this texture, you can use an optional mask to filter some colors, or filter a part of the alpha channel.
+(in the playground demo, we used /textures/flare.png)
+
+
+For this texture, you can use an optional mask to filter some colors, or filter a part of the alpha channel.
 ```javascript
 particleSystem.textureMask = new BABYLON.Color4(0.1, 0.8, 0.8, 1.0);
 ```
@@ -44,7 +48,7 @@ This is the output of this configuration:
 The last main thing to do is to define our emitter that we talked about earlier:
 ```javascript
 // Where the particles comes from
-particleSystem.emitter = fountain; // the starting object, the emitter
+particleSystem.emitter = fountain; // the starting object, the emitter, a box in this case.
 ```
 
 Now you should see your particle system working. But it might not be our final result. We can refine some parameters:
@@ -147,6 +151,40 @@ particleSystem.stop();
 ```
 
 Feel free to play with this scene... [at our online playground](http://www.babylonjs.com/playground/?12).
+
+## FragmentElement (the fourth parameter in the constructor)
+
+var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene, **fragmentElement**);
+
+The FragmentElement (a string) is a type of link/pointer used to target a valid shader fragmentElement program.
+
+The primary author of Babylon.js was kind enough to make us [a fantastic playground demo of a particle system using a fragment shader effect](http://www.babylonjs.com/playground/#1ASENS).  Visit that link, and you can see a fragment shader program that has been stored in a shader store.  Notice the line:
+
+```javascript
+BABYLON.Effect.ShadersStore["myParticleFragmentShader"] = [...]
+```
+
+A bit below that, you will see:
+```javascript
+var effect = engine.createEffectForParticles("myParticle", ["time"]);
+```
+
+_.createEffectForParticles_ accepts the following parameters:
+- fragment name (can be in the shaders store or the id of a DOM element)
+- array of additional paramters (uniforms)
+- array of additional samplers (for additionnal textures!)
+
+
+The particle Effect Object is a slightly-modified [Babylon Effect Object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Effect.html).  Also notice that the ShadersStore is a namespace upon this special [Effect Object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Effect.html).  
+
+The Effect Object has many 'setter' methods on it, one of which is _.setFloat_.  Notice how it is used in the registerBeforeRender function.  This causes the speed of the effect to cycle across about a 20 second time span.  We are (the demo author is) varying the time parameter of the fragment shader program... from within the scene's render loop!  WE LOVE IT!
+
+A short quote from Deltakosh, regarding that playground demo linked above:
+
+> By default Babylon.js will give you a vUV and a vColor varying parameter. It will also transmit you the particle texture. But you can feel free to add any new parameter, like I did, with 'time'.
+
+This section of the tutorial is under construction.  We will have much more to say, soon.
+
 
 ## Next step
 Your scene is now looking good, and real. Don’t hesitate to use particles. They are not resource intensive and your scene is becoming a lot more realistic.
