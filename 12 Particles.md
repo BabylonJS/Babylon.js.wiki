@@ -17,10 +17,10 @@ In our case, the emitter is our fountain, but if you wish, you can use only a ve
 
 Now, we must create a new (not-rendered) ParticleSystem object:
 ```javascript
-var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene, fragmentElement);
+var particleSystem = new BABYLON.ParticleSystem("particles", 2000, scene, customEffect);
 ```
 
-Simple.  The first parameter is the name, he second parameter is the maximum number of particles, the third parameter is the scene, and the optional fourth parameter is a reference to a shader effect for the particles Overriding its default shader fragmentElement.  I will talk about the fourth parameter... further below.
+Simple.  The first parameter is the name, he second parameter is the maximum number of particles, the third parameter is the scene, and the optional fourth parameter is a reference to a shader effect for the particles Overriding its default shader customEffect.  I will talk about the fourth parameter... further below.
 
 
 An important part is to define the texture of each particle. Each one will have the same pattern, so choose carefully which one you want. But keep in mind that a single scene can contain multiple particleSystems, and each one can emit particles with unique texture patterns.  Also keep in mind that multiple particle systems can use the same emitter object.  
@@ -152,11 +152,11 @@ particleSystem.stop();
 
 Feel free to play with this scene... [at our online playground](http://www.babylonjs.com/playground/?12).
 
-### FragmentElement (the fourth parameter in the constructor)
+### customEffect(the fourth parameter in the constructor)
 
-var ps = new BABYLON.ParticleSystem("particles", 2000, scene, **fragmentElement**);
+var ps = new BABYLON.ParticleSystem("particles", 2000, scene, **customEffect**);
 
-The FragmentElement (a string) is a type of link/pointer used to target a valid shader fragmentElement program.
+The customEffect is a type of BABYLON.Effect used to target a valid shader program.
 
 The primary author of Babylon.js was kind enough to make us [a fantastic playground demo of a particle system using a fragment shader effect](http://www.babylonjs.com/playground/#1ASENS).  Visit that link, and you can see a fragment shader program that has been stored in a shader store.  Notice the line:
 
