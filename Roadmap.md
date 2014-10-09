@@ -5,12 +5,13 @@ v1.14:
  * "Export only selected" feature for both max and blender
  * Fresnel support for diffuse, reflection and opacity
  * Support instances for 3dsmax exporter
+ * Custom shader for particles
 
 vNext++:
+ * MeshExtruder
  * ProceduralTexture
  * Support physics for 3dsmax exporter
  * SceneOptimizer
- * Custom shader for particles
  * Morph targets
  * LOD system
  * Axis display
