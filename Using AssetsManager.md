@@ -42,6 +42,14 @@ imageTask.onSuccess = function(task) {
 }
 ```
 
+Textures can be loaded as well through textureTask:
+```
+var textureTask = assetsManager.addTextureTask("image task", "img.jpg");
+textureTask.onSuccess = function(task) {
+    material.diffuseTexture = task.texture;
+}
+```
+
 The manager itself provides three callbacks:
 * onFinish
 * onTaskSuccess
