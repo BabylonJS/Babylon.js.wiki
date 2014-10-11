@@ -57,6 +57,8 @@ A camera is defined by the following JSON:
 
     "id": string,
 
+    "type": string,
+
     "tags": string,
 
     "parentId": string,
@@ -66,6 +68,20 @@ A camera is defined by the following JSON:
     "position": vector3,
 
     "target": vector3,
+
+    "alpha": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
+
+    "beta": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
+
+    "radius": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
+
+    "eye_space": float, // only for AnaglyphFreeCamera and AnaglyphArcRotateCamera
+
+    "heightOffset": float, // only for FollowCamera
+
+    "radius": float, // only for FollowCamera
+
+    "rotationOffset": float, // only for FollowCamera
 
     "fov": float (in radians),
 
