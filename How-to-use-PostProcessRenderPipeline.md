@@ -146,9 +146,4 @@ engine.runRenderLoop(function () {
 });
 ```
 
-http://jsfiddle.net/michael_korbas/nPkND/3/
-(possibly needs update)
-
-Newer:  http://www.babylonjs.com/playground/#21EWA7
-### Advanced Pipeline
-Coming soon...
+http://www.babylonjs.com/playground/#21EWA7
