@@ -53,7 +53,7 @@ Renders Pipelines are composed of serval classes.
 
 | Method | Description |
 |--------|--------|
-|**`PostProcessRenderEffect(engine, name, postProcessType, ratio, samplingMode, singleInstance)`**|Create a new instance of PostProcessRenderEffect.|
+|**`PostProcessRenderEffect(engine, name, createPostProcessFunction, singleInstance)`**|Create a new instance of PostProcessRenderEffect. The createPostProcessFunction have to return a nes instance of the postprocess you want to use|
 |**`addPass(renderPass)`**|Add a new pass to the effect.|
 |**`addRenderEffectAsPass(renderEffect)`**|Add a render effect as a pass.|
 |**`removePass(renderPass)`**|Delete a pass from the effect.|
