@@ -8,6 +8,7 @@ v1.14:
  * Custom shader for particles
 
 vNext++:
+ * Support for camera type for 3dsmax exporter
  * MeshExtruder
  * ProceduralTexture
  * Support physics for 3dsmax exporter
