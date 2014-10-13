@@ -111,21 +111,14 @@ camera_04.attachControl(canvas);
 
 var standardPipeline = new BABYLON.PostProcessRenderPipeline(engine, "standardPipeline");
 
-var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhiteEffect", BABYLON.BlackAndWhitePostProcess, 1.0, null, null);
+var blackAndWhiteEffect = new BABYLON.PostProcessRenderEffect(engine, "blackAndWhiteEffect", 
+	function() {return new BABYLON.BlackAndWhitePostProcess("bw", 1.0, null, null, engine, true)});
 
-var horizontalBlur = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", BABYLON.BlurPostProcess, 1.0, null, null);
-horizontalBlur.parameters = function(effect) {
-    effect.setFloat2("screenSize", engine.getRenderingCanvas().width, engine.getRenderingCanvas().height);  
-    effect.setVector2("direction", new BABYLON.Vector2(1.0, 0));
-    effect.setFloat("blurWidth", 10);
-};
+var horizontalBlur = new BABYLON.PostProcessRenderEffect(engine, "horizontalBlurEffect", 
+	function() { return new BABYLON.BlurPostProcess("hb", new BABYLON.Vector2(1.0, 0), 10, 1.0, null, null, engine, true) });
 
-var verticalBlur = new BABYLON.PostProcessRenderEffect(engine, "verticalBlurEffect", BABYLON.BlurPostProcess, 1.0, null, null);
-verticalBlur.parameters = function(effect) {
-    effect.setFloat2("screenSize", engine.getRenderingCanvas().width, engine.getRenderingCanvas().height);  
-    effect.setVector2("direction", new BABYLON.Vector2(0, 1.0));
-    effect.setFloat("blurWidth", 10);
-};
+var verticalBlur = new BABYLON.PostProcessRenderEffect(engine, "verticalBlurEffect", 
+	function() { return new BABYLON.BlurPostProcess("vb", new BABYLON.Vector2(0, 1.0), 10, 1.0, null, null, engine, true) });
 
 standardPipeline.addEffect(blackAndWhiteEffect);
 standardPipeline.addEffect(horizontalBlur);
@@ -146,6 +139,7 @@ scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline
 scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "horizontalBlurEffect", camera_03);
 scene.postProcessRenderPipelineManager.disableEffectInPipeline("standardPipeline", "verticalBlurEffect", camera_03);
 
+
 //Render Loop
 engine.runRenderLoop(function () {
     scene.render();
@@ -153,6 +147,8 @@ engine.runRenderLoop(function () {
 ```
 
 http://jsfiddle.net/michael_korbas/nPkND/3/
+(possibly needs update)
 
+Newer:  http://www.babylonjs.com/playground/#21EWA7
 ### Advanced Pipeline
 Coming soon...
