@@ -43,6 +43,7 @@ bumpMaterial.bumpTexture = new BABYLON.Texture("normalMap.jpg", scene);
 That’s it! The bump texture disturbs/perturbs the normal to produce a result like this, where you should recognize our normal map:
 
 ![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
+
 _Resulting gorgeous bumpy sphere_
  
 * **Video**
