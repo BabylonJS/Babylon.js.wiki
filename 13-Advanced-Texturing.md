@@ -1,17 +1,16 @@
-## What you could expect
-You have already seen how you can apply some textures on meshes, but here you are going one step further, with more complex textures like mirrors, videos, bump mapping, and multi-texture.
+You have already seen how you can apply textures on meshes, but here you are going one step further, with more complex textures like mirrors, videos, bump mapping, and multi-texture.
 
 ![AdvancedTexturing](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14.png)
 
-_Final result_
+A picture from our [Advanced Texturing playground demo](http://www.babylonjs.com/playground/?13).
 
 ## How can I do this ?
 
-These new types of textures are considered advanced because we are not used to dealing with them, but you’ll see that it is very easy to develop them in JavaScript!
+These new types of textures are considered advanced because we are not used to dealing with them, but you’ll see that it is very easy to create them with JavaScript and Babylon.js!
 
 * **Mirror**
 
-Mirror textures are used to simulate “mirrors” (!) which means that babylon.js will compute the reflection and fill the texture with the results. A Mirror texture must be set in the _reflectionTexture_  channel of a _standardMaterial_ :
+Mirror textures are used to simulate “mirrors” (!) which means that babylon.js will compute the reflection and fill the texture with the results. A mirror texture must be set in the _reflectionTexture_  channel of a _StandardMaterial_ :
 
 ```javascript
 var mirrorMaterial = new BABYLON.StandardMaterial("texture4", scene);
@@ -41,21 +40,23 @@ var bumpMaterial = new BABYLON.StandardMaterial("texture1", scene);
 bumpMaterial.bumpTexture = new BABYLON.Texture("normalMap.jpg", scene);
 ```
 
-That’s it, the bump texture disturbs/perturbs the normal to produce a result like this, where you should recognize our normal map:
+That’s it! The bump texture disturbs/perturbs the normal to produce a result like this, where you should recognize our normal map:
 
 ![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
-
+_Resulting gorgeous bumpy sphere_
  
 * **Video**
 
-If you want to display a movie in your scene, Babylon engine has a special texture, which works similar to other textures, with a few parameters. These parameters include videos urls (an url array), the size of the video texture (here is 256), the scene, and a final boolean that indicates if you want to use [mipmap](http://en.wikipedia.org/wiki/Mipmap) or not. Here is an example from our Flat2009 demo. This plays a video on the demo's tv screen (ecran = screen).  
+If you want to display a video in your scene, the Babylon engine has a special texture for that. This special texture works similar to other textures, with the exception of a few parameters. These parameters include video urls (an url array), the size of the video texture (here is 256), the scene, and a final optional boolean that indicates if you want to use [mipmap](http://en.wikipedia.org/wiki/Mipmap) or not. 
+
+Here is an example from our [Flat2009 demo](http://www.babylonjs.com/?9). This plays a video on the demo's tv screen (ecran = screen).  
 ```javascript
 ecran.material.diffuseTexture = new BABYLON.VideoTexture("video", 
 ["Scenes/Flat2009/babylonjs.mp4", "Scenes/Flat2009/babylonjs.webm"], 256, scene, true);
 ```
-The _VideoTexture_ object accepts an array of videos (to take into account various codecs).  The first video in the array that can be loaded... is the one used as content source.  Currently, HTML5 supports .mp4, .webm, and .ogv video formats.
+The [_VideoTexture_ object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.VideoTexture.html) accepts an array of videos (to take into account various codecs).  The first video in the array that can be loaded... is the one used as content source.  Currently, HTML5 supports .mp4, .webm, and .ogv video formats.
 
-The internal video DOM object is accessible via the VideoTexture.video property to allow you to control the status of the video (play/pause/stop).
+The internal [video DOM object](http://www.w3.org/wiki/HTML/Elements/video) is accessible via the VideoTexture.video property... which allows you to control some characteristics and monitor the status of the video (things such as play, pause, stop, loop, autoplay).  See the link above for the full story.
 
 ![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
 
@@ -64,22 +65,19 @@ Even though we are working with advanced material techniques, _VideoTexture_ wor
 ecran.material.emissiveColor = new BABYLON.Color3(1,1,1);
 ```
 
-You can also change the loop or autoplay parameter with a boolean variable.
+* **Multi Materials**
 
-
-* **Multi materials**
-
-Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want your mesh to look different at diferent locations along its height, or depth, or… E.g. you can see below a map with multi materials texture (sand, rock, and snow).
+Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want your mesh to look different at diferent locations along its width, height, or depth. (such as a cutaway cross-section of the Earth's mantle).
 
 ![multimap](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/0513.image_5F00_thumb_5F00_69C156E1.png)
 
-David Catuhe has provided a comprehensive post about multi materials... on his blog:
+Sometimes it is a bit diffiicult to determine which indices of a mesh should be textured by which of the multiple textures. David Catuhe has provided a comprehensive post about multi materials... on his blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
 
 You can also have a look at this article to learn more about textures:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
 
-## Next step
-Now your scene looks like a professional one. But we can go deeper, by learning how you can replace the default background by a wonderful sky, in the next tutorial about [environment](https://github.com/BabylonJS/Babylon.js/wiki/15-Environment).
+You can view and play-with the demo used in this tutorial... [right here](http://www.babylonjs.com/playground/?13).
 
-Download source code [HERE](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14 - Advanced Texturing.zip)
+## Next step
+Now your scene looks like a professional one, but we can go even further. Next, we will learn to use a HeightMap to make your world have some beautiful hills and valleys.  It is all in our next tutorial about [HeightMaps](https://github.com/BabylonJS/Babylon.js/wiki/14-Height-map).
