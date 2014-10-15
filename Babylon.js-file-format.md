@@ -13,717 +13,454 @@ https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Loading/Plugins/baby
 
 ##  Global structure
 The global structure of a .babylon file is the following:
-
+```javascript
 {
-
     "autoClear": boolean,
-
     "clearColor": color3,
-
     "ambientColor": color3,
-
     "gravity": vector3 (usually [0,-9,0]),
-
     "cameras": array of Cameras (see below),
-
     "activeCamera_": string,
-
     "lights": array of Lights (see below),
-
     "materials": array of Materials (see below),
-
     "geometries": {...} (see below),
-
     "meshes": array of Meshes (see below),
-
     "multiMaterials": array of MultiMaterials (see below),
-
     "shadowGenerators": array of ShadowGenerators (see below),
-
     "skeletons": array of Skeletons (see below),
-
     "particleSystems": array of ParticleSystems (see below),
-
     "lensFlareSystems": array of LensFlareSystems (see below)
-
 }
-
+```
 ##  Cameras
 A camera is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "type": string,
-
     "tags": string,
-
     "parentId": string,
-
     "lockedTargetId": string,
-
     "position": vector3,
-
     "target": vector3,
-
     "alpha": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
-
     "beta": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
-
     "radius": float, // only for ArcRotateCamera and AnaglyphArcRotateCamera
-
     "eye_space": float, // only for AnaglyphFreeCamera and AnaglyphArcRotateCamera
-
     "heightOffset": float, // only for FollowCamera
-
     "radius": float, // only for FollowCamera
-
     "rotationOffset": float, // only for FollowCamera
-
     "fov": float (in radians),
-
     "minZ": float,
-
     "maxZ": float,
-            
     "speed": float,
-
     "inertia": float (between 0 and 1),
-
     "checkCollisions": boolean,
-
     "applyGravity": boolean,
-
     "ellipsoid": vector3,
-
     "animations": array of Animations (see below, can be omitted),
-
     "autoAnimate": boolean,
-
     "autoAnimateFrom": int,
-
     "autoAnimateTo": int,
-
     "autoAnimateLoop": boolean
-
 }
+```
 
 ##  Lights
 A light is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "tags": string,
-
     "type": int (0 for point light, 1 for directional, 2 for spot and 3 for hemispheric),
-
     "position": vector3,
-
     "direction": vector3,
-
     "angle": float (for spot lights),
-
     "exponent": float (for spot lights),
-
     "groundColor": color3 (for hemispheric lights),
-
     "intensity": float,
-
     "range": float,
-
     "diffuse": color3,
-
     "specular": color3,
-
     "excludedMeshesIds": array of string,
-
     "includedOnlyMeshesIds": array of string
-
 }
+```
 
 ##  Materials
 A material is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "tags": string,
-
     "ambient": color3,
-
     "diffuse": color3,
-
     "specular": color3,
-
     "specularPower": float,
-
     "emissive": color3,
-
     "alpha": float,
-
     "backFaceCulling": boolean,
-
     "wireframe": boolean,
-
     "diffuseTexture": Texture (see below),
-
     "ambientTexture": Texture (see below),
-
     "opacityTexture": Texture (see below),
-
     "reflectionTexture": Texture (see below),
-
     "emissiveTexture": Texture (see below),
-
     "specularTexture": Texture (see below),
-
     "bumpTexture": Texture (see below),
-
 }
+```
 
 ##  Textures
 A texture is defined by the following JSON:
-
+```javascript
 {
-
     "name": string (filename),
-
     "level": float (between 0 and 1),
-
     "hasAlpha": boolean,
-
     "getAlphaFromRGB": boolean,
-
     "coordinatesMode": int (0 = explicit, 1 spherical, 2 = planar, 3 = cubic, 4 = projection, 5 = skybox),
-
     "uOffset": float,
-
     "vOffset": float,
-
     "uScale": float,
-
     "vScale": float,
-                
     "uAng": float,
-
     "vAng": float,
-
     "wAng": float,
-
     "wrapU": boolean,
-
     "wrapV": boolean,
-
     "coordinatesIndex": int,
-
     "animations": array of Animations (see below, can be omitted)
-
 }
+```
 
-## MultiMaterials 
+## MultiMaterials
 A multiMaterial is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "tags": string,
-
     "materials": array of string (which are the ids of sub-materials)
-
 }
+```
 
 ##  Geometries
 The structure of "geometries" is the following:
-
+```javascript
 {
-
     "boxes": array of Boxes (see below),
-
     "spheres": array of Spheres (see below),
-
     "cylinders": array of Cylinders (see below),
-
     "toruses": array of Toruses (see below),
-
     "grounds": array of Grounds (see below),
-
     "planes": array of Planes (see below),
-
     "torusKnots": array of TorusKnots (see below),
-
     "vertexData": array of VertexData (see below)
-
 }
+```
 
 ##  Boxes
 A box is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "size": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  Spheres
 A sphere is defined by the following JSON:
-
+```javascript
 {
-    
     "id": string,
-
     "segments": float,
-
     "diameter": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  Cylinders
 A cylinder is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "height": float,
-
     "diameterTop": float,
-
     "diameterBottom": float,
-
     "tessellation": float,
-
     "subdivisions": integer,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  Toruses
 A torus is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "diameter": float,
-
     "thickness": float,
-
     "tessellation": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  Grounds
 A ground is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "width": float,
-
     "height": float,
-
     "subdivisions": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  Planes
 A plane is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "size": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  TorusKnots
 A torusKnot is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "radius": float,
-
     "tube": float,
-
     "radialSegments": float,
-
     "tubularSegments": float,
-
     "p": float,
-
     "q": float,
-
     "canBeRegenerated": bool,
-
     "tags": string
-
 }
+```
 
 ##  VertexData
 A vertexData is defined by the following JSON:
-
+```javascript
 {
-
     "id": string,
-
     "updatable": bool,
-
     "positions": array of floats (3 per vertex),
-
     "normals": array of floats (3 per vertex),
-
     "uvs": array of floats (2 per vertex),
-
     "uv2s": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
-
     "colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
-
     "matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
-
     "matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
-
     "indices": array of ints (3 per face),
-
     "tags": string
-
 }
+```
 
 ## Instances
 A instance is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "tags": string,
-
     "position": vector3,
-
     "rotation": vector3 (can be omitted),
-
     "rotationQuaternion": vector4 (can be omitted),
-
     "scaling": vector3
-
 }
+```
 
-##  Meshes 
+##  Meshes
 A mesh is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "tags": string,
-
     "parentId": string,
-
     "materialId": string,
-
     "geometryId": string (can be omitted),
-
     "position": vector3,
-
     "rotation": vector3 (can be omitted),
-
     "rotationQuaternion": vector4 (can be omitted),
-
     "scaling": vector3,
-
     "pivotMatrix": matrix,
-
     "infiniteDistance": boolean,
-
     "showBoundingBox": boolean,
-
     "showSubMeshesBoundingBox": boolean,
-
     "isVisible": boolean,
-
     "isEnabled": boolean,
-
     "pickable": boolean,
-
     "checkCollisions": boolean,
-
     "billboardMode": int (0 = None, 1 = X, 2 = Y, 4 = Z, 7 = All),
-
     "receiveShadows": boolean,
-
     "physicsImpostor": int (0 = None, 1 = Box, 2 = Sphere),
-
     "physicsMass": float,
-
     "physicsFriction": float,
-
     "physicsRestitution": float,
-
     "positions": array of floats (3 per vertex),
-
     "normals": array of floats (3 per vertex),
-
     "uvs": array of floats (2 per vertex),
-
     "uvs2": array of floats (2 per vertex) which is the 2nd texture coordinates (can be omitted),
-
     "colors": array of floats (3 per vertex) which is the per vertex color (can be omitted),
-
     "matricesIndices": array of ints (4 per vertex) which is the matrices indices for bones (can be omitted),
-
     "matricesWeights": array of floats (4 per vertex) which is the matrices weights for bones (can be omitted),
-
     "indices": array of ints (3 per face),
-
     "subMeshes": array of SubMeshes (see below),
-
     "animations": array of Animations (see below, can be omitted),
-
     "autoAnimate": boolean,
-
     "autoAnimateFrom": int,
-
     "autoAnimateTo": int,
-
     "autoAnimateLoop": boolean,
-
     "instances": array of Instances (see below, can be omitted),
 }
+```
 
 Please note that a parent mesh must be described before their children nodes
 
 ## SubMeshes
 A subMesh is defined by the following JSON:
-
+```javascript
 {
-
     "materialIndex": int,
-
     "verticesStart": int,
-
     "verticesCount": int,
-
     "indexStart": int,
-
     "indexCount": int
-
 }
+```
 
 ## Animations
 An animation can be defined by the following JSON:
-
+```javascript
 {
-
     "dataType": int (0 = float, 1 = vector3, 2 = quaternion, 3 = matrix),
-
     "framePerSecond": int,
-
     "loopBehavior": int (0 = relative, 1 = cycle, 2 = constant),
-
     "name": string,
-
     "property": string,
-
     "keys": array of AnimationKeys (see below),
-
     "autoAnimate": boolean,
-
     "autoAnimateFrom": int,
-
     "autoAnimateTo": int,
-
     "autoAnimateLoop": boolean
-
 }
+```
 
 ## AnimationKeys
 An animationKey is defined by the following JSON:
-
+```javascript
 {
-
     "frame": int,
-
     "values": array of float (depending of animated value)
-
 }
+```
 
 ## ShadowGenerators
 A shadowGenerator is defined by the following JSON:
-
+```javascript
 {
-
     "useVarianceShadowMap": boolean,
-
     "usePoissonSampling": boolean,
-
     "mapSize": int (between 64 and 2048, must be a power of 2),
-
     "lightId": string,
-
     "renderList": array of string (which are IDs of meshes)
 }
+```
 
 ## Skeletons
 A skeleton is defined by the following JSON:
-
+```javascript
 {
-
     "name": string,
-
     "id": string,
-
     "bones": array of Bones (see below)
-
 }
+```
 
 ## Bones
 A bone is defined by the following JSON:
-
+```javascript
 {
-
-    "parentBoneIndex": int, 
-
+    "parentBoneIndex": int,
     "name": string,
-
     "matrix": matrix,
-
     "animations": array of Animations (must be of matrix type)
-
 }
+```
 
 ## ParticleSystems
 A particle system is defined by the following JSON:
-
+```javascript
 {
-
      "emitterId": string,
-
      "gravity": vector3,
-
      "direction1": vector3,
-
      "direction2": vector3,
-
      "minEmitBox": vector3,
-
      "maxEmitBox": vector3,
-
      "color1": color3,
-
      "color2": color3,
-
      "colorDead": color3,
-
      "deadAlpha": float,
-
      "emitRate": float,
-
      "updateSpeed": float,
-
      "targetStopFrame": int,
-
      "minEmitPower": int,
-
      "maxEmitPower": float,
-
      "minLifeTime": float,
-
      "maxLifeTime": float,
-
      "minSize": float,
-
      "maxSize": float,
-
      "minAngularSpeed": float,
-
      "maxAngularSpeed": float,
-
      "textureName": string,
-
      "blendMode": int,
-
      "capacity": int,
-
      "textureMask": color4,
-
      "linkToEmitter": bool
-
 }
+```
 
 ## LensFlareSystems
 A lens flare system is defined by the following JSON:
-
+```javascript
 {
-
      "emitterId": string,
-
      "borderLimit": int,
-
      "flares": array of LensFlares (see below)
-
 }
+```
 
 ## LensFlares
 A lens flare is defined by the following JSON:
-
+```javascript
 {
-
      "position": float,
-
      "size": float,
-
      "color": color3,
-
      "textureName": string
-
 }
+```
 
 ##  Example
 Here is a simple example of .babylon file:
-```
+```javascript
 {
     "autoClear": true,
     "clearColor": [0, 0, 0],
