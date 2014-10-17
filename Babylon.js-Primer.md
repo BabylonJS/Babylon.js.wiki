@@ -20,7 +20,7 @@ Simply stated, you will need to use a browser that supports WebGL and has Javasc
 
 ## Scene File Layout ##
 
-Although we will not be covering basic scenes until the next tutorial in this series, I would like you to now SEE a basic Babylon.js scene file.  So here we go:
+Although we have another tutorial that covers basic scenes, I would like you to now SEE a basic Babylon.js scene file.  So here we go:
 
 ![](http://urbanproductions.com/wingy/babylon/misc/codepic04.jpg)
 
