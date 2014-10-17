@@ -75,7 +75,7 @@ Let's pretend that you have been working on a scene file at home, and after many
 
 ### http://www.babylonjs.com/playground/#QKQHS ###
 
-Now you can bookmark that unique URL, and then visit to the Babylon.js forum at:
+Now you can bookmark that unique URL, and then visit the Babylon.js forum at:
 
 ### http://www.html5gamedevs.com/forum/16-babylonjs/ ###
 
@@ -355,7 +355,7 @@ Once you have that folder made, you can use the 4 links shown below... to get co
 
 Store each of those files into the new js folder.  Also, you might want to copy them to some other folder as well, for using later.  Try to remember to repeat these actions fairly often, maybe once per month, to ensure that you are always using a reasonably fresh version of The Big 4 files.  Babylon.js is always evolving.  New features are being added very quickly, and you want your home versions of The Big 4... to be fresh, so you can take advantage of those new features.
 
-Once you have those external includes saved into your new js folder, you need to makes some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all four external includes (the first four SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
+Once you have those external includes saved into your new js folder, you need to make some adjustments to the HTML.  In your index.html file, you will need to change the .src attributes of all four external includes (the first four SCRIPT elements).  Likely, you will want to make your SCRIPT elements look like this:
 ``` html
      <script src="./js/hand.minified-1.2.js"></script>
      <script src="./js/cannon.js"></script>  <!-- optional -->
