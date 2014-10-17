@@ -3,7 +3,7 @@ Welcome to the Babylon.js wiki!
 
 First of all, please use the [official forum](http://www.html5gamedevs.com/forum/16-babylonjs) for your questions/thoughts: http://www.html5gamedevs.com/forum/16-babylonjs
 
-To discover what Babylon.js is, you should first read this blog post: [**Introducing Babylon.js**](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
+To discover what Babylon.js is, please read this blog post: [**Introducing Babylon.js**](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
 
 ### The Playpen - Basic Tutorials with Playground Demos ###
 1. [Create a Basic Scene](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene)
@@ -74,7 +74,7 @@ To discover what Babylon.js is, you should first read this blog post: [**Introdu
 1. [How to use FresnelParameters](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters%3F)
 
 ### Misc. ###
-A long and unique beginner-level document called The Babylon.js Primer can be found [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
+A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
 
 Learn about our handy on-line Playground [here](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground).
 
