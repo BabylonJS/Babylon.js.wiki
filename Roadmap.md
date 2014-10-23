@@ -1,18 +1,15 @@
 Here are the next updates we will *probably* add to babylon.js:
 
-v1.14:
- * IncludeOnlyMeshes in lights
- * "Export only selected" feature for both max and blender
- * Fresnel support for diffuse, reflection and opacity
- * Support instances for 3dsmax exporter
- * Custom shader for particles
-
-vNext++:
+v2.0:
  * Support for camera type for 3dsmax exporter
- * MeshExtruder
  * ProceduralTexture
+ * WebAudio support
  * Support physics for 3dsmax exporter
  * SceneOptimizer
+ * Unity3D exporter
+
+vNext++:
+ * MeshExtruder
  * Morph targets
  * LOD system
  * Axis display
