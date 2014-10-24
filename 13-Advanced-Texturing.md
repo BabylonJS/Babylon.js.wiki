@@ -28,7 +28,7 @@ material.reflectionTexture = new BABYLON.CubeTexture("textures/TropicalSunnyDay"
 ```
 Like the CubeTextures used in skyboxes, the textures/TropicalSunnyDay directory must contain 6 textures, covering all 6 directions of the cube.  Each image must be named according to the corresponding CubeTexture face: “TropicalSunnyDay_nx.jpg”, “TropicalSunnyDay_ny.jpg”, “TropicalSunnyDay_nz.jpg”, “TropicalSunnyDay_px.jpg”, “TropicalSunnyDay_py.jpg”, “TropicalSunnyDay_pz.jpg”.
 
-You can see this nice advanced texturing technique... in [this playground scene](http://babylonjs-playground.azurewebsites.net/#IRZYH), and in [this playground scene](http://www.babylonjs.com/playground/#SBTYP), as well.
+You can see this nice advanced texturing technique... in [this playground scene](http://babylonjs-playground.azurewebsites.net/#IRZYH), and in this [Fresnel](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters)-enhanced [playground scene](http://www.babylonjs.com/playground/#SBTYP), as well.
 
 
 * **Bump Mapping**
