@@ -22,6 +22,15 @@ mirrorMaterial.reflectionTexture.renderList = [sphere1, sphere2];
 A _mirrorTexture_ is created with a parameter that specifies the size of the rendering buffer (512x512 here, better reflection quality if increased).
 Then you have to define the reflection plane and a render list (the list of meshes to render inside the mirror).
 
+You can also use a [CubeTexture](http://www.sokrate.fr/documentation/babylonjs/BABYLON.CubeTexture.html) as a reflectionTexture on a StandardMaterial.
+```javascript
+material.reflectionTexture = new BABYLON.CubeTexture("textures/TropicalSunnyDay", scene);
+```
+Like the CubeTextures used in skyboxes, the textures/TropicalSunnyDay directory must contain 6 textures, covering all 6 directions of the cube.  Each image must be named according to the corresponding CubeTexture face: “TropicalSunnyDay_nx.jpg”, “TropicalSunnyDay_ny.jpg”, “TropicalSunnyDay_nz.jpg”, “TropicalSunnyDay_px.jpg”, “TropicalSunnyDay_py.jpg”, “TropicalSunnyDay_pz.jpg”.
+
+You can see this nice advanced texturing technique... in [this playground scene](http://babylonjs-playground.azurewebsites.net/#IRZYH), and in [this playground scene](http://www.babylonjs.com/playground/#SBTYP), as well.
+
+
 * **Bump Mapping**
 
 Bump mapping is a technique in computer graphics to make a rendered surface look more realistic without modifying surface geometry. This is only a texture modification, so computation is the same but rendering is much better, have a look:
@@ -61,7 +70,7 @@ The internal [video DOM object](http://www.w3.org/wiki/HTML/Elements/video) is a
 
 ![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
 
-Even though we are working with advanced material techniques, _VideoTexture_ works in conjunction with a StandardMaterial. Simply put, it needs to have some light. As a handy alternative or video illumination assistant, you may want to set an _emissiveColor_ on the base material of the mesh.
+Even though we are working with advanced texturing techniques, _VideoTexture_ works in conjunction with a StandardMaterial. Simply put, it needs to have some light. As a handy alternative or video illumination assistant, you may want to set an _emissiveColor_ on the base material of the mesh.
 ```javascript
 ecran.material.emissiveColor = new BABYLON.Color3(1,1,1);
 ```
