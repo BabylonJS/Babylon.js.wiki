@@ -157,5 +157,11 @@ materialSphere1.wireframe = true;
 
 Again, you can see things from this tutorial... come to life... by browsing to [the Babylon.js Playground scene 4](http://www.babylonjs.com/playground/?4).
 
+### More information: ###
+[**Unleash the Standard Material**](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
+
+[**Advanced Texturing**](https://github.com/BabylonJS/Babylon.js/wiki/Advanced-Texturing)
+
+
 ## Next step
 Great, your scene is looking better than ever with those materials! Later we will see how to use advanced techniques with materials.  But for now, we have to learn [how to use cameras](https://github.com/BabylonJS/Babylon.js/wiki/05-Cameras).
