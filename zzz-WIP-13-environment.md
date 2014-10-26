@@ -1,6 +1,6 @@
 You have come a long way, and your scene is full of shapes, lights, sprites, particles, materials, it looks pretty good.  But there is something missing... a proper environment.  This is the first of three tutorials... that talk about scene environment factors and effects.  We will start off with simple scene _clearColor_ (background color), then talk briefly about scene _ambientColor_, then on to 6-texture skyboxes, and then fog... to give an illusion of depth to your scenes.
 
-![Environment](http://www.babylonjs.com/tutorials/15 - Environment/15.png)
+![Environment](http://www.babylonjs.com/tutorials/13 - Environment/13.png)
 _A picture showing babylon.js fog... in action_
 
 ## How can I do this ?
@@ -39,7 +39,7 @@ Please see the section on ambientColors... in our [Unleash the Standard Material
 
 To give a perfect illusion of a beautiful sunny sky, we are going to create a simple box, but with a special texture.
 
-![Skybox](http://www.babylonjs.com/tutorials/15 - Environment/15-1.png)
+![Skybox](http://www.babylonjs.com/tutorials/13 - Environment/13-1.png)
 
 First, our box, nothing new, just take notice of the disabled backface culling:
 ```javascript
@@ -64,7 +64,7 @@ More about reflectionTextures can be found in our [Unleash the Standard Material
 
 In that /skybox directory, we must find 6 sky textures, one for each face of our box. Each image must be named per the corresponding face: “skybox_nx.png”, “skybox_ny.png”, “skybox_nz.png”, “skybox_px.png”, “skybox_py.png”, “skybox_pz.png”.
 
-![Skybox](http://www.babylonjs.com/tutorials/15 - Environment/15-2.png)
+![Skybox](http://www.babylonjs.com/tutorials/13 - Environment/13-2.png)
 
 If you want some free skybox texture samples, point your browser to: http://3delyvisions.co/skf1.htm (look at licenses before use, please.)  As you can see by those examples, skybox textures need not be textures of sky alone.  Buildings, hills, mountains, trees, lakes, planets, stars, you name it... all can be used nicely... as part of skybox textures.
 
