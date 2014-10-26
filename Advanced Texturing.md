@@ -2,7 +2,7 @@ You have already seen how you can apply textures on meshes, but here you are goi
 
 ![AdvancedTexturing](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14.png)
 
-A picture from our [Advanced Texturing playground demo](http://www.babylonjs.com/playground/?13).
+A picture from our [Advanced Texturing playground demo](http://www.babylonjs.com/playground/#EKFLA).
 
 ## How can I do this ?
 
@@ -87,7 +87,6 @@ Sometimes it is a bit diffiicult to determine which indices of a mesh should be 
 You can also have a look at this article to learn more about textures:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
 
-You can view and play-with the demo used in this tutorial... [right here](http://www.babylonjs.com/playground/?13).
+You can view and play-with the demo used in this tutorial... [right here](http://www.babylonjs.com/playground/#EKFLA).
 
-## Next step
-Now your scene looks like a professional one, but we can go even further. Next, we will learn to use a HeightMap to make your world have some beautiful hills and valleys.  It is all in our next tutorial about [HeightMaps](https://github.com/BabylonJS/Babylon.js/wiki/14-Height-map).
+You might also be interested in our [Unleash the Standard Material](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx) tutorial, and our [basic materials](https://github.com/BabylonJS/Babylon.js/wiki/04-Materials) tutorial.
