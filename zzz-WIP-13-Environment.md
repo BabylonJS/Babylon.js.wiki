@@ -22,7 +22,7 @@ This color and property is not used in any calculations for the final colors of 
 
 * **scene.ambientColor**
 
-Conversely, the _ambientColor_ property on the scene object is a very powerful and influential enviroment property/adjustment.  First, let's have a look at its syntax:
+Conversely, the _ambientColor_ property on the scene object is a very powerful and influential environment property/adjustment.  First, let's have a look at its syntax:
 
 ```javascript
 scene.ambientColor = new BABYLON.Color3(0.3, 0.3, 0.3);
