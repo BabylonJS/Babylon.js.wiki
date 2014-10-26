@@ -25,7 +25,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 
 ### Mid-Level Tutorials ###
 
-1. [Advanced Texturing](https://github.com/BabylonJS/Babylon.js/wiki/13-Advanced-Texturing)
+1. [Advanced Texturing](https://github.com/BabylonJS/Babylon.js/wiki/Advanced-Texturing)
 1. [Loading a scene produced with Blender](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/28/babylon-js-how-to-load-a-babylon-file-produced-with-blender.aspx)
 1. [Unleash the StandardMaterial](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx)
 1. [Using lights](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/08/babylon-js-using-lights-in-your-babylon-js-game.aspx)
