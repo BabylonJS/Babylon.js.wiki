@@ -1,7 +1,7 @@
 ## What you could expect
 Today we are going to learn how to create shadows in Babylon JS. Shadows are now becoming dynamic, and they are now dynamically generated depending upon a light.
 
-![Shadows](http://www.babylonjs.com/tutorials/17 - Shadows/17.png)
+![Shadows](http://www.babylonjs.com/tutorials/15 - Shadows/15.png)
 
 _Final result_
 
@@ -9,7 +9,7 @@ _Final result_
 
 Shadows are easy to generate using the babylon.js “ShadowGenerator”. This function uses a shadow map: a map of your scene generated from the light’s point of view, as you can see here:
 
-![Shadows2](http://www.babylonjs.com/tutorials/17 - Shadows/17-1.png)
+![Shadows2](http://www.babylonjs.com/tutorials/15 - Shadows/15-1.png)
 
 The two parameters used by the shadow generator are: the size of the shadow map, and which light is used for the shadow map's computation.
 ```javascript
@@ -60,9 +60,10 @@ You must also define a _position_ for your light (because Babylon.js must have a
 light.position = new BABYLON.Vector3(20, 40, 20);
 ```
 
-The light's position, as well as the positions of the mesh that you have pushed into the renderlist, determine where the shadows will appear.
+The light's position, as well as the positions of the mesh that you have pushed into the renderlist, determine 
+where the shadows will appear.
+
+Now you might want to visit [**the playground scene**](http://babylonjs-playground.azurewebsites.net/?15) for this tutorial.
 
 ## Next step
 Now that you are becoming a real professional about Babylon, maybe it’s time to go deeper in the code to manipulate complex shaders, mesh, or texture. You can also participate in this project by going to our Github page: [https://github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) and also by participating in our very active forum: [http://www.html5gamedevs.com/forum/16-babylonjs](http://www.html5gamedevs.com/forum/16-babylonjs). See you there.
-
-Download source code [HERE](http://www.babylonjs.com/tutorials/17 - Shadows/17 - Shadows.zip)
