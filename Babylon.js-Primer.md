@@ -1,12 +1,13 @@
 ### Welcome to the... ###
 ## Babylon.js WebGL Game Creation System!##
 
-Hi! This, the first of the Basic Series tutorials, is an introduction to some of the things you will need to know... in order to get the most out of this useful Javascript-based WebGL framework.  What is a framework, you ask?  You can think of a framework as a layer or wrapper.  A framework is a device that makes a complicated system (webGL)... much easier to use.
+Hi! This is the first of the Basic Series tutorials, an introduction to some of the things you will need to know in order to get the most out of this useful Javascript-based WebGL framework.
+What is a framework, you ask?  You can think of a framework as scaffolding for a building, allowing you to build around it without worrying about the foundation. It makes a complicated system, (WebGL,) much easier to use.
 
-This tutorial is going to give you a large amount of information in a very quick manner.  Many times, I will explain one way of doing something, but there will be other ways of doing it, as well.  I will let you discover those other ways, yourself.  Here, we will be telling you the quickest and easiest ways, determined by studying the traits of other new users of Babylon.js.
+We hope to teach you a large amount of information in a very quick manner.  Often there are more ways than one to accomplish a task here.  I will let you discover those other ways by yourself.  For now we will teach you the quickest and easiest ways, determined by studying the traits of other new users of Babylon.js.
 
 ## The Browser ##
-Simply stated, you will need to use a browser that supports WebGL and has Javascript activated.  Internet Explorer 11+, Firefox 4+, Google Chrome 9+, Opera 12+, etc.  WebGL is also supported by many browsers for mobile devices.  I will let you investigate the details of mobile webGL, but know that Babylon.js has many features designed with mobile webGL in mind.  Babylon.js also has features for full-immersion stereoscopic viewing and virtual reality head gear.
+Simply put, you will need to use a browser that supports WebGL and has Javascript activated.  Internet Explorer 11+, Firefox 4+, Google Chrome 9+, Opera 12+, etc.  WebGL is also supported by many browsers for mobile devices.  I will let you investigate the details of mobile WebGL, but know that Babylon.js has many features designed with mobile WebGL in mind.  Additionally, Babylon.js has complete support for full-immersion stereoscopic viewing and virtual reality head gear!
 
 ## Useful Links ##
 | Clickable Link  | What you will find |
@@ -20,30 +21,31 @@ Simply stated, you will need to use a browser that supports WebGL and has Javasc
 
 ## Scene File Layout ##
 
-Although we have another tutorial that covers basic scenes, I would like you to now SEE a basic Babylon.js scene file.  So here we go:
+Although we have another tutorial that covers basic scenes, I would like you to now EXAMINE a basic Babylon.js scene file.  So here we go:
 
 ![](http://urbanproductions.com/wingy/babylon/misc/codepic04.jpg)
 
-That is a BIG picture, isn't it?  This is a complete Babylon.js scene, using the 'single HTML file' method.  This single file method is not the only way to do it, but it is fast and easy.  I have colored important sections of 'the big picture' above, and we will now talk about each section.
+That is a BIG picture, isn't it?  This is a complete Babylon.js scene, using the 'single HTML file' method.  This  is not the only (or best) method of setting up a scene, but it is fast and easy.  I have colored important sections of 'the big picture' above.
+Now we will now examine each section individually.
 
 ### The External Includes - Red Section ###
 
-'Includes' is not necessarily the best term to describe the red section of the big picture, but I will be using that term often in this tutorial.  Three external Javascript files are being included-into this scene.  
+'Includes' is not necessarily the best term to describe the red section of the big picture, but I will be using that term often in this tutorial.  Three external Javascript files are being included into this scene.  
 
 The first external include is hand.minified-1.2.js (often simply called hand.js) - a small Javascript framework that assists the Babylon.js cameras.  
 
-The next external include is cannon.js - an optional physics 'engine' that allows webGL shapes (mesh) to act like real life objects.  
+The next is cannon.js - an optional physics 'engine' that allows WebGL shapes (meshes) to act like real life objects.  
 
-The next external include is oimo.js - a different optional physics 'engine' that allows webGL shapes (mesh) to act like real life objects.
+After that comes oimo.js - a different physics 'engine' that performs a similar function to cannon.js, but is generally faster although it lacks some of the more advanced features present in cannon.js.
 
-The next external include is Babylon.js framework, our pride and joy.  
+Most important, though, is the Babylon.js framework, our pride and joy.  
 
-Each of these includes are JavaSCRIPT files, and so they are included-in by using HTML SCRIPT elements/tags.  The shown 'src' (location) of these files is at the Babylon.js web site folders, but later I will tell you how to put these files on your home hard drive if you wish, and include them from there.  They load-in faster when they are 'local', but you will need to change the 'src' URL once you have saved them locally.  I will show you how to do that soon.
+Each of these includes are JavaSCRIPT files, and so they are included-in by using HTML &lt;SCRIPT&gt; elements/tags.  The shown 'src' (source location) of these files is at the Babylon.js web site folders, but later I will tell you how to put these files on your home hard drive if you wish, and include them from there.  They load-in faster when they are 'local', but you will need to change the 'src' URL once you have saved them locally.  I will show you how to do that soon.
 
 ### The CSS Styles - Blue Section ###
- Notice the blue section of the big picture.  That is the CSS (Cascading Style Sheets) styles used to present the scene's web page,  and adjust its webGL canvas to be centered and filled-out nicely in your browser.  
+ Notice the blue section of the big picture.  That is the CSS (Cascading Style Sheets) styles used to present the scene's web page,  and adjust its WebGL canvas to be centered and filled-out nicely in your browser.  
 
-Someday, you may want to 'externalize' these styles... by placing them in a separate file, possibly called styles.css.  Then you could remove the blue section from this HTML file, and use a HTML LINK element/tag... to include-in that separate CSS style document.  I will not be telling you how to do that, but there are plenty of documents on the web that will show you how.  It is very easy.
+Someday, you may want to 'externalize' these styles by placing them in a separate file, possibly called styles.css.  Then you could remove the blue section from this HTML file, and use a HTML LINK element/tag to include-in that separate CSS style document.  I will not be telling you how to do that, but there are plenty of documents on the web that will show you how.  It is very easy.
 
 ### The Internal Include - Green Section ###
 
