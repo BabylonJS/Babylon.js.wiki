@@ -1,7 +1,7 @@
 ## What you could expect
 Our goal is to understand height maps, and to learn how to generate realistic grounds..
 
-![HeightMap](http://www.babylonjs.com/tutorials/16 - Height map/16.png)
+![HeightMap](http://www.babylonjs.com/tutorials/14- Height map/14.png)
 
 _Final result_
 
@@ -19,7 +19,7 @@ var groundPlane = BABYLON.Mesh.CreatePlane("groundPlane", 200.0, scene);
 groundPlane.material = groundMaterial;
 ```
 
-![HeightMap2](http://www.babylonjs.com/tutorials/16 - Height map/16-1.png)
+![HeightMap2](http://www.babylonjs.com/tutorials/14 - Height map/14-1.png)
 
 _This flat material applied on a plane_
 
@@ -27,7 +27,7 @@ _This flat material applied on a plane_
 
 Understanding height maps is the main difficulty in this tutorial. A height map is simply a greyscale image like the one we are going to use:
 
-![HeightMap3](http://www.babylonjs.com/tutorials/16 - Height map/worldHeightMap.jpg)
+![HeightMap3](http://www.babylonjs.com/tutorials/14 - Height map/worldHeightMap.jpg)
 
 This image will now be used to generate our ground, using the different variants of gray of our picture. This image is like the elevation’s data for your ground. Each pixel’s color is interpreted as a distance of displacement or “height” from the “floor” of your mesh. So whiter the pixel is, the steeper your mountain is.
 
@@ -48,7 +48,7 @@ Many parameters here:
 * > _Height_
 * _Number of subdivisions_: increase the complexity of this mesh in order to improve the visual quality of it:
 
-![HeightMap4](http://www.babylonjs.com/tutorials/16 - Height map/16-2.png)
+![HeightMap4](http://www.babylonjs.com/tutorials/14 - Height map/14-2.png)
 
 * _Minimum height_ : The lowest level of the mesh
 * _Maximum height_ : the highest level of the mesh
@@ -62,13 +62,13 @@ ground.material = groundMaterial;
 
 And we have a beautiful 3D view of the earth!
 
-![HeightMap4](http://www.babylonjs.com/tutorials/16 - Height map/16-3.png)
+![HeightMap4](http://www.babylonjs.com/tutorials/14 - Height map/14-3.png)
 
 In my example I have only added one skybox (like we have learned before), and a spotlight to simulate sun activity.
 
 Here is one another example that you can achieve in BabylonJS with height maps:
 
-![HeightMap5](http://www.babylonjs.com/tutorials/16 - Height map/16-4.png)
+![HeightMap5](http://www.babylonjs.com/tutorials/14 - Height map/14-4.png)
 
 * **Tips**
 
@@ -93,8 +93,7 @@ var camerasBorderFunction = function () {
     scene.registerBeforeRender(camerasBorderFunction);
 ```
 
+You may be interesting in visiting [**the playground demo**](http://babylonjs-playground.azurewebsites.net/?14) that goes with this tutorial.
 
 ## Next step
-Well done, you scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows). Shadows will give to your scene a beautiful rendering effect, don't forget it !
-
-Download source code [HERE](http://www.babylonjs.com/tutorials/16 - Height map/16 - Height map.zip)
+Well done, you scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows). Shadows will give to your scene a beautiful rendering effect, don't forget it!
