@@ -105,7 +105,7 @@ scene.fogColor = new BABYLON.Color3(0.9, 0.9, 0.85);
 ```
 See, we told you it was easy.
 
-Coming soon... a playground demo scene to go with this tutorial.
+If you want to see and play with the scene for this tutorial, you can [**click right here**](http://babylonjs-playground.azurewebsites.net/?13).
 
 ## Next step
 You should have a beautiful scene now, but except from your 3D models, your world is pretty flat, and that’s a shame for your scene. So, in our next enviroment tutorial, we are going to transform your flat ground into beautiful mountains.
