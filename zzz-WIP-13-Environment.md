@@ -55,7 +55,7 @@ skyboxMaterial.diffuseColor = new BABYLON.Color3(0, 0, 0);
 skyboxMaterial.specularColor = new BABYLON.Color3(0, 0, 0);
 ```
 
-And finally, we apply our special sky texture to it. This texture must have been prepared to be a skybox, in a dedicated directory, named “skybox” in our example:
+Next, we apply our special sky texture to it. This texture must have been prepared to be a skybox, in a dedicated directory, named “skybox” in our example:
 ```javascript
 skyboxMaterial.reflectionTexture = new BABYLON.CubeTexture("textures/skybox", scene);
 skyboxMaterial.reflectionTexture.coordinatesMode = BABYLON.Texture.SKYBOX_MODE;
@@ -67,6 +67,13 @@ In that /skybox directory, we must find 6 sky textures, one for each face of our
 ![Skybox](http://www.babylonjs.com/tutorials/13 - Environment/13-2.png)
 
 If you want some free skybox texture samples, point your browser to: http://3delyvisions.co/skf1.htm (look at licenses before use, please.)  As you can see by those examples, skybox textures need not be textures of sky alone.  Buildings, hills, mountains, trees, lakes, planets, stars, you name it... all can be used nicely... as part of skybox textures.
+
+Final note, if you want your skybox to render behind everything else, set the skybox's renderingGroupId to zero, and every other renderable object's renderingGroupId greater than zero, for example:
+```javascript
+skybox.renderingGroupId = 0;
+
+myFancySphere.renderingGroupId = 1;
+```
 
 * **Fog**
 
