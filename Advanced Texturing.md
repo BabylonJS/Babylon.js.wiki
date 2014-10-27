@@ -1,6 +1,6 @@
 You have already seen how you can apply textures on meshes, but here you are going one step further, with more complex textures like mirrors, videos, bump mapping, and multi-texture.
 
-![AdvancedTexturing](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14.png)
+![AdvancedTexturing](http://www.babylonjs.com/tutorials/Advanced Texturing/0.png)
 
 A picture from our [Advanced Texturing playground demo](http://www.babylonjs.com/playground/#EKFLA).
 
@@ -35,11 +35,11 @@ You can see this nice advanced texturing technique... in [this playground scene]
 
 Bump mapping is a technique in computer graphics to make a rendered surface look more realistic without modifying surface geometry. This is only a texture modification, so computation is the same but rendering is much better, have a look:
 
-![bumpMap](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-1.png)
+![bumpMap](http://www.babylonjs.com/tutorials/Advanced Texturing/1.png)
 
 The bump texture simulates bumps and dents using a map called a normal map.
 
-![normalMap](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/normalMap.jpg)
+![normalMap](http://www.babylonjs.com/tutorials/Advanced Texturing/2.jpg)
 
 _A normal map_
 
@@ -51,7 +51,7 @@ bumpMaterial.bumpTexture = new BABYLON.Texture("normalMap.jpg", scene);
 
 That’s it! The bump texture disturbs/perturbs the normal to produce a result like this, where you should recognize our normal map:
 
-![finalResult](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-2.png)
+![finalResult](http://www.babylonjs.com/tutorials/Advanced Texturing/3.png)
 
 _Resulting gorgeous bumpy sphere_
  
@@ -68,7 +68,7 @@ The [_VideoTexture_ object](http://www.sokrate.fr/documentation/babylonjs/BABYLO
 
 The internal [video DOM object](http://www.w3.org/wiki/HTML/Elements/video) is accessible via the VideoTexture.video property... which allows you to control some characteristics and monitor the status of the video (things such as play, pause, stop, loop, autoplay).  See the link above for the full story.
 
-![video](http://www.babylonjs.com/tutorials/14 - Advanced Texturing/14-3.png)
+![video](http://www.babylonjs.com/tutorials/Advanced Texturing/4.png)
 
 Even though we are working with advanced texturing techniques, _VideoTexture_ works in conjunction with a StandardMaterial. Simply put, it needs to have some light. As a handy alternative or video illumination assistant, you may want to set an _emissiveColor_ on the base material of the mesh.
 ```javascript
@@ -79,7 +79,7 @@ ecran.material.emissiveColor = new BABYLON.Color3(1,1,1);
 
 Using a dedicated texture, multi materials can be assigned to one single mesh. It can be useful if you want your mesh to look different at diferent locations along its width, height, or depth. (such as a cutaway cross-section of the Earth's mantle).
 
-![multimap](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-44-73-metablogapi/0513.image_5F00_thumb_5F00_69C156E1.png)
+![multimap](http://www.babylonjs.com/tutorials/Advanced Texturing/5.png)
 
 Sometimes it is a bit diffiicult to determine which indices of a mesh should be textured by which of the multiple textures. David Catuhe has provided a comprehensive post about multi materials... on his blog:
 [http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/10/babylon-js-using-multi-materials.aspx)
