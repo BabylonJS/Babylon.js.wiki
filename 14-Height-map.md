@@ -1,7 +1,7 @@
 ## What you could expect
 Our goal is to understand height maps, and to learn how to generate realistic grounds..
 
-![HeightMap](http://www.babylonjs.com/tutorials/14- Height map/14.png)
+![HeightMap](http://www.babylonjs.com/tutorials/14 - Height map/14.png)
 
 _Final result_
 
