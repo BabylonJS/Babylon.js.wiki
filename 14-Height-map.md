@@ -64,7 +64,7 @@ And we have a beautiful 3D view of the earth!
 
 ![HeightMap4](http://www.babylonjs.com/tutorials/14 - Height map/14-3.png)
 
-In my example I have only added one skybox (like we have learned before), and a spotlight to simulate sun activity.
+In my example I have only added one skybox (like we have learned before [here](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment)), and a spotlight to simulate sun activity.
 
 Here is one another example that you can achieve in BabylonJS with height maps:
 
