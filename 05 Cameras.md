@@ -2,7 +2,7 @@
 
 In any Babylon.js scene, you can create as many cameras as you wish, but only one camera can be active at a time (unless you are using multi-viewports).
 
-Camera management in Babylon.js is pretty simple.  Babylon.js supports many types of cameras.  We will begin with the two most-common types - the FreeCamera and the ArcRotateCamera.  
+Camera management in Babylon.js is pretty simple.  Babylon.js supports many types of cameras.  We will begin with the two most-common types - the FreeCamera and the ArcRotateCamera.
 
 *  **FreeCamera** - This is a 'first person shooter' (FPS) type of camera where you control the camera with the mouse and the cursors keys.  Like many of our cameras, you can also add control keys, or reassign them to other keys, such as keys 'w', 'a', 's', and 'd'.
 
@@ -139,7 +139,7 @@ var camera = new BABYLON.OculusCamera("Camera", new BABYLON.Vector3(0, 20, -45),
 
 You might want to look at the [**source code**](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.oculusCamera.js) for this camera.  Notice that the Oculus OVR settings (OculusRiftDevKit2013_Metric) and the neutralOrientation values... are set to some default values.  The OculusCamera works closely with our Babylon.js OculusController class. More will be written about that, soon, and nearby.
 
-*  **AnaglyphCamera** - The AnaglyphCamera is for use with red and cyan 3D glasses.  It is very new to Babylon.js.  It uses post-processing filtering techniques.  There are actually two types of AnaglyphCamera.
+*  **AnaglyphCamera** - The AnaglyphCamera is for use with red and cyan 3D glasses.  It is very new to Babylon.js, and to be honest quite sexy.  It uses post-processing filtering techniques.  There are actually two types of AnaglyphCamera.
 
 
 The first is the **AnaglyphArcRotateCamera**.  Its constructor looks like this:
