@@ -3,7 +3,7 @@ You have come a long way, and your scene is full of shapes, lights, sprites, par
 ![Environment](http://www.babylonjs.com/tutorials/13 - Environment/13.png)
 _A picture showing babylon.js fog... in action_
 
-## How can I do this ?
+## How can I do this?
 
 We will talk about that nice fog effect, shortly.  First, I want to introduce you to two interesting properties on the [scene class object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Scene.html).
 
