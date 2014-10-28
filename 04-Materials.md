@@ -6,7 +6,7 @@ Now that you can create different basic mesh elements anywhere in the scene, we 
 [**Playground Demo Scene 4 - Materials**](http://www.babylonjs.com/playground/?4)
 
 ## How can I do this ?
-We are so adept at makng createScene functions that we can do it in our sleep, right? So let's get rolling with an omni-directional PointLight and an orbiting ArcRotateCamera.  After that, we'll start making some basic mesh elements to test our materials upon.
+We are so adept at making createScene functions that we can do it in our sleep, right? So let's get rolling with an omni-directional PointLight and an orbiting ArcRotateCamera.  After that, we'll start making some basic mesh elements to test our materials upon.
 
 ```javascript
 function createScene() {
@@ -24,7 +24,7 @@ function createScene() {
     sphere2.position.x = -30;
 ```
 
-So far, you only have some grey-colored meshes. To apply a material to them, you will need to create a new material object like this:
+So far, you only have some grey-colored meshes. How drab! To apply a material to them, you will need to create a new material object like this:
 ```javascript
 var materialSphere1 = new BABYLON.StandardMaterial("texture1", scene);
 ```
