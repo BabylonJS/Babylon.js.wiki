@@ -93,7 +93,7 @@ var camerasBorderFunction = function () {
     scene.registerBeforeRender(camerasBorderFunction);
 ```
 
-You may be interesting in visiting [**the playground demo**](http://babylonjs-playground.azurewebsites.net/?14) that goes with this tutorial.
+You may be interested in visiting [**the playground demo**](http://babylonjs-playground.azurewebsites.net/?14) that goes with this tutorial.
 
 ## Next step
 Well done, you scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/17-Shadows). Shadows will give to your scene a beautiful rendering effect, don't forget it!
