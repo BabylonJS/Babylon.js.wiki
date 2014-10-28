@@ -1,12 +1,12 @@
 ## Materials
-Now that you can create different basic mesh elements anywhere in the scene, we are going to give those meshes some materials, to define how those mesh look.
+Now that you can create different basic mesh elements anywhere in the scene, we are going to give those meshes some materials, which define how those mesh look.
 
 ![Elements](http://www.babylonjs.com/tutorials/04 - Materials/04.png)
 
 [**Playground Demo Scene 4 - Materials**](http://www.babylonjs.com/playground/?4)
 
 ## How can I do this ?
-We are so adept at makng createScene functions that we can do it in our sleep, right? So let's get rolling with an omni-directional PointLight and an orbiting ArcRotateCamera.  After that, we'll start making some basic mesh elements to test our materials upon.
+We are so adept at making createScene functions that we can do it in our sleep, right? So let's get rolling with an omni-directional PointLight and an orbiting ArcRotateCamera.  After that, we'll start making some basic mesh elements to test our materials upon.
 
 ```javascript
 function createScene() {
@@ -24,7 +24,7 @@ function createScene() {
     sphere2.position.x = -30;
 ```
 
-So far, you only have some grey-colored meshes. To apply a material to them, you will need to create a new material object like this:
+So far, you only have some grey-colored meshes. How drab! To apply a material to them, you will need to create a new material like this:
 ```javascript
 var materialSphere1 = new BABYLON.StandardMaterial("texture1", scene);
 ```
@@ -136,7 +136,7 @@ There, we have visited the primary color and texture properties of StandardMater
 
 * **Back-Face Culling**
 
-Simply put, “back-face culling” determines whether or not a StandardMaterial is visible from its back side (from behind).  TRUE = NOT visible.  More precisely, this rendering-speed-optimization technique determines if a polygon of a graphical object is visible or not. If set to TRUE or boolean 1, the  Babylon engine won’t render hidden face(s) of the meshes that use this material. It is set TRUE by default, but can be changed to false as wanted. You may want to read more about back-face culling at [the wikipedia page about it](http://en.wikipedia.org/wiki/Back_face_culling).  
+Simply put, “back-face culling” determines whether or not a StandardMaterial is visible from its back side (from behind).  TRUE = NOT visible.  More precisely, this rendering-speed-optimization technique determines if a polygon of a graphical object is visible or not. If set to TRUE or boolean 1, the  Babylon engine won't render hidden face(s) of the meshes that use this material. It is set TRUE by default, but can be changed to false as wanted. You may want to read more about back-face culling at [the wikipedia page about it](http://en.wikipedia.org/wiki/Back_face_culling).  
 
 In this example, the texture has some alpha, and back-face culling is set to false for the front sphere... in order to see its black inside face:
 
