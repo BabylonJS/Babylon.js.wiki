@@ -85,7 +85,10 @@ So now, add this entire createScene function to your web page:
 
     // Now create a basic Babylon Scene object 
     var scene = new BABYLON.Scene(engine);
-  
+
+    // Change the scene background color to green.
+    scene.clearColor = new BABYLON.Color3(0, 1, 0);
+
     // This creates and positions a free camera
     var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
 
@@ -208,6 +211,9 @@ Here is what the entire web page should look like:
 
          // Now create a basic Babylon Scene object
          var scene = new BABYLON.Scene(engine);
+
+         // Change the scene background color to green.
+         scene.clearColor = new BABYLON.Color3(0, 1, 0);
 
          // This creates and positions a free camera
          var camera = new BABYLON.FreeCamera("camera1", new BABYLON.Vector3(0, 5, -10), scene);
