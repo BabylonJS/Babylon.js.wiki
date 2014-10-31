@@ -75,6 +75,9 @@ A long and unique beginner-level document called The Babylon.js Primer is [here]
 
 Learn about our handy on-line Playground [here](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground).
 
+Here is some information about [building your own mini-fied version of Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Creating-the-minified-version).
+
+
 The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender).
 
 If you are interested in the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format).
