@@ -18,7 +18,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [Object Collisions](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions)
 1. [Picking Collisions](https://github.com/BabylonJS/Babylon.js/wiki/11---Picking-collisions)
 1. [Particles](https://github.com/BabylonJS/Babylon.js/wiki/12-Particles)
-1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/zzz-WIP-13-Environment)
+1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment)
 1. [Height Map](https://github.com/BabylonJS/Babylon.js/wiki/14-Height-map)
 1. [Shadows](https://github.com/BabylonJS/Babylon.js/wiki/15-Shadows)
 
