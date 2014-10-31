@@ -113,3 +113,5 @@ To create the minified version of Babylon.js you can:
 * Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.exe) with the following [command batch](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.bat). You'll find the minified version (ourOwnBabylonJS.js) under the parent folder of the tool.
 
 * Use [gulp](https://github.com/BabylonJS/Babylon.js/tree/master/Tools/Gulp)
+
+* Use [Visual Studio](https://github.com/BabylonJS/Babylon.js/tree/master/Tools/BuildOurOwnBabylonJS)
