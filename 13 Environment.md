@@ -5,11 +5,16 @@ _A picture showing babylon.js fog... in action_
 
 ## How can I do this?
 
-We will talk about that nice fog effect, shortly.  First, I want to introduce you to two interesting properties on the [scene class object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Scene.html).
+We will talk about that nice fog effect, shortly.  First, I want to introduce you to two interesting properties on the [scene class object](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Scene.html):
 
-* **scene.clearColor**
+* `scene.clearColor` - changes the 'background' color.
+* `scene.ambientColor` - changes the color used in several effects, including ambient lighting.
 
-The _clearColor_ property on the scene object is the most rudimentary of enviroment properties/adjustments. Simply stated, this is how you change the background color of the scene.  Here is how it is done:
+Both of them are very useful, and powerful in their own right.
+
+### Changing the Background color (`scene.clearColor`)
+
+The 'clearColor' property on the scene object is the most rudimentary of environment properties/adjustments. Simply stated, this is how you change the background color of the scene.  Here is how it is done:
 
 ```javascript
 scene.clearColor = new BABYLON.Color3(0.5, 0.8, 0.5);
@@ -20,7 +25,7 @@ scene.clearColor = BABYLON.Color3.Blue();
 ```
 This color and property is not used in any calculations for the final colors of mesh, materials, textures, or anything else. It is simply the background color of the scene.  Easy.
 
-* **scene.ambientColor**
+### Changing the Ambient color (`scene.ambientColor`)
 
 Conversely, the `ambientColor` property on the scene object is a very powerful and influential environment property/adjustment.  First, let's have a look at its syntax:
 
@@ -35,7 +40,7 @@ By default, `scene.ambientColor` is set to `Color3(0, 0, 0)`, which means there 
 
 (Please see the section on ambientColors in our [Unleash the Standard Material](http://blogs.msdn.com/b/eternalcoding/archive/2013/07/01/babylon-js-unleash-the-standardmaterial-for-your-babylon-js-game.aspx) tutorial, for more information.)
 
-* **Skybox**
+### Skybox
 
 To give a perfect illusion of a beautiful sunny sky, we are going to create a simple box, but with a special texture.
 
@@ -76,7 +81,7 @@ skybox.renderingGroupId = 0;
 myMesh.renderingGroupId = 1;
 ```
 
-* **Fog**
+### Fog
 
 Fog is quite an advanced effect, but fog in Babylon.js has been simplified to the maximum.  It’s now very easy to add fog to your scenes.  First, we define the fog mode like this:
 
