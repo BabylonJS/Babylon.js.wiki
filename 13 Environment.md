@@ -1,7 +1,7 @@
-You have come a long way, and your scene is full of shapes, lights, sprites, particles, materials, it looks pretty good.  But there is something missing... a proper environment.  This is the first of three tutorials... that talk about scene environment factors and effects.  We will start off with simple scene `clearColor` (background color), then talk briefly about scene `ambientColor`, then on to 6-texture skyboxes, and then fog... to give an illusion of depth to your scenes.
+You have come a long way, and your scene is full of shapes, lights, sprites, particles, materials, it looks pretty good.  But there is something missing: a proper environment.  This is the first of three tutorials that talk about scene environment factors and effects.  We will start off with simple scene `clearColor` (background color), then talk briefly about scene `ambientColor`, then on to 6-texture skyboxes, and then fog to give an illusion of depth to your scenes.
 
 ![Environment](http://www.babylonjs.com/tutorials/13 - Environment/13.png)
-_A picture showing babylon.js fog... in action_
+_A picture showing babylon.js fog in action_
 
 ## How can I do this?
 
@@ -19,7 +19,7 @@ The 'clearColor' property on the scene object is the most rudimentary of environ
 ```javascript
 scene.clearColor = new BABYLON.Color3(0.5, 0.8, 0.5);
 ```
-Or... maybe you want to use one of our preset colors and avoid using the `new` keyword... just like this:
+Or maybe you want to use one of our preset colors and avoid using the `new` keyword:
 ```javascript
 scene.clearColor = BABYLON.Color3.Blue();
 ```
@@ -32,9 +32,9 @@ Conversely, the `ambientColor` property on the scene object is a very powerful a
 ```javascript
 scene.ambientColor = new BABYLON.Color3(0.3, 0.3, 0.3);
 ```
-As you can see, it is set using the same format as `clearColor`, but `ambientColor` is used in quite a few calculations toward determining the final colors of scene items.  Mainly, it is used in conjunction with a mesh's `StandardMaterial.ambientColor`... to determine a FINAL `ambientColor` for the mesh material.  
+As you can see, it is set using the same format as `clearColor`, but `ambientColor` is used in quite a few calculations toward determining the final colors of scene items.  Mainly, it is used in conjunction with a mesh's `StandardMaterial.ambientColor` to determine a FINAL `ambientColor` for the mesh material.  
 
-You will find that when there is no `scene.ambientColor`, then `StandardMaterial.ambientColor` and `StandardMaterial.ambientTexture`... will appear to do nothing.  Set a `scene.ambientColor` of some value, like the example above, and `StandardMaterial.ambientColor`/`StandardMaterial.ambientTexture` will become active on meshes where you have applied such.
+You will find that when there is no `scene.ambientColor`, then `StandardMaterial.ambientColor` and `StandardMaterial.ambientTexture` will appear to do nothing.  Set a `scene.ambientColor` of some value, like the example above, and `StandardMaterial.ambientColor`/`StandardMaterial.ambientTexture` will become active on meshes where you have applied such.
 
 By default, `scene.ambientColor` is set to `Color3(0, 0, 0)`, which means there is no `scene.ambientColor`.
 
