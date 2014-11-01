@@ -54,6 +54,11 @@ skyboxMaterial.backFaceCulling = false;
 skybox.material = skyboxMaterial;
 ```
 
+Next, we set the `infiniteDistance` property. This makes the skybox follow our camera's position.
+```javascript
+skybox.infiniteDistance = true;
+```
+
 Now we must remove all light reflections on our box (the sun doesn't reflect on the sky!):
 ```javascript
 skyboxMaterial.diffuseColor = new BABYLON.Color3(0, 0, 0);
