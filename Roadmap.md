@@ -9,6 +9,7 @@ v2.0:
  * Unity3D exporter
 
 vNext++:
+ * Generate incremental and binary format from 3dsmax
  * MeshExtruder
  * Morph targets
  * LOD system
