@@ -1,4 +1,3 @@
-## What you could expect
 Now that you have learned about the camera types and how to place them into your scene, we will continue our tutorial series with learning about babylon.js lights.
 
 ![Elements](http://www.babylonjs.com/Screenshots/testlight.jpg)
