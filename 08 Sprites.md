@@ -1,4 +1,3 @@
-## What you could expect
 In this tutorial, we are going to learn how to manipulate Sprites. Sprites are 2D image/animation, and we will use them to display an image with alpha channel. Sprites always face the camera.
 
 Nowadays, sprites are often used to display animated characters, and for particles, and to simulate 3D complex objects like trees. 
