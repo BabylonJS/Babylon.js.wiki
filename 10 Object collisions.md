@@ -1,5 +1,3 @@
-## What you could expect
-
 In dynamic scenes, objects are moving and interacting with each other. To get the best rendering, you will have to know when your meshes are in contact with each other.
 
 In this example, we are going to discover how the collision system works:
@@ -55,6 +53,6 @@ You can play with the code used in this tutorial... by visiting [**a demo at our
 
 
 ## Next step
-With those two functions, your scene is becoming a lot more dynamic: you can define a specific reaction to object intersecting and colliding, and begin to introduce physics notions into your scene.
+With those two functions, your scenes are becoming a lot more dynamic: you can define a specific reaction to object intersecting and colliding, and begin to introduce physics notions into your scene.
 
 In our next tutorial, you will discover how to [check collisions between your scene and the mouse](https://github.com/BabylonJS/Babylon.js/wiki/11---Picking-collisions).
