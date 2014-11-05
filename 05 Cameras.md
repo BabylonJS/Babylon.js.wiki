@@ -1,6 +1,6 @@
 # Babylon.js Cameras #
 
-In any Babylon.js scene, you can create as many cameras as you wish, but only one camera can be active at a time (unless you are using multi-viewports).
+In any Babylon.js scene, you can create as many cameras as you wish, but only one camera can be active at a time (unless you are using [multi-viewports](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)).
 
 Camera management in Babylon.js is pretty simple.  Babylon.js supports many types of cameras.  We will begin with the two most-common types - the FreeCamera and the ArcRotateCamera.
 
