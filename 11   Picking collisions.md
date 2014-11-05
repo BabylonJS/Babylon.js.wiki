@@ -1,4 +1,3 @@
-## What you could expect
 The last collision type could be very useful for you: it’s picking an object with your mouse. The main difficulty is to click on a 3D object whereas your screen is a flat 2D display.
 
 Let’s see how we can get your mouse position transposed in your 3D scene by this gun shooting example:
