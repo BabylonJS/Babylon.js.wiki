@@ -1,5 +1,4 @@
-## What you could expect
-Our goal is to understand height maps, and to learn how to generate realistic grounds..
+In this tutorial, uur goal is to understand height maps, and to learn how to generate realistic grounds.
 
 ![HeightMap](http://www.babylonjs.com/tutorials/14 - Height map/14.png)
 
@@ -9,7 +8,7 @@ _Final result_
 
 * **Introduction**
 
-Those mountains are very easy to generate with BabylonJS, with only one function. But before this, we have to create a new material, like we have always do:
+Those mountains are very easy to generate with Babylon.js, and with only a single function. But before we do that, we have to create a new material, like we have done many times before:
 
 ```javascript
 var groundMaterial = new BABYLON.StandardMaterial("ground", scene);
@@ -21,17 +20,17 @@ groundPlane.material = groundMaterial;
 
 ![HeightMap2](http://www.babylonjs.com/tutorials/14 - Height map/14-1.png)
 
-_This flat material applied on a plane_
+_Our material, a texture, applied to the plane_
 
 * **Explanations of a height map**
 
-Understanding height maps is the main difficulty in this tutorial. A height map is simply a greyscale image like the one we are going to use:
+Understanding height maps is the main objective of this tutorial. A height map is simply a greyscale image like the one we are going to use:
 
 ![HeightMap3](http://www.babylonjs.com/tutorials/14 - Height map/worldHeightMap.jpg)
 
-This image will now be used to generate our ground, using the different variants of gray of our picture. This image is like the elevation’s data for your ground. Each pixel’s color is interpreted as a distance of displacement or “height” from the “floor” of your mesh. So whiter the pixel is, the steeper your mountain is.
+This image will now be used to generate our ground, using the different variants of gray of our picture. This image is the elevation data for your ground. Each pixel’s color is interpreted as a distance of displacement or “height” from the “floor” of your mesh. So, the whiter the pixel is, the taller your mountain will be.
 
-To help you generating those height maps, you can use some software like “Terragen”, or ”Picogen”. 
+To help you generate those gray-scale height maps, you can use software such as “Terragen”, or ”Picogen”. 
 
 * **Javascript code**
 
@@ -53,26 +52,26 @@ Many parameters here:
 * _Minimum height_ : The lowest level of the mesh
 * _Maximum height_ : the highest level of the mesh
 * _Scene_: the actual scene
-* _Updatable_: say if this mesh can be updated dynamically in the future (Boolean)
+* _Updatable_: indicates if this mesh can be updated dynamically in the future (Boolean)
 
-Finally, when our new mesh is ready, we only have to apply our material:
+Finally, when our new mesh is ready, we simply apply our material:
 ```javascript
 ground.material = groundMaterial;
 ```
 
-And we have a beautiful 3D view of the earth!
+And now we have a beautiful 3D view of the earth!
 
 ![HeightMap4](http://www.babylonjs.com/tutorials/14 - Height map/14-3.png)
 
-In my example I have only added one skybox (like we have learned before [here](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment)), and a spotlight to simulate sun activity.
+In my example, I have added a skybox (like we have learned before [here](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment)), and a spotlight to simulate sun activity.
 
-Here is one another example that you can achieve in BabylonJS with height maps:
+Here is another example showing what you can achieve with BabylonJS height maps:
 
 ![HeightMap5](http://www.babylonjs.com/tutorials/14 - Height map/14-4.png)
 
 * **Tips**
 
-When the user is manipulating the camera, it can be awkward if he can see under the ground, or if he zooms-out outside the skybox. So to avoid that kind of situation, we can constrain the camera movement:
+When the user is manipulating the camera, it can be awkward if he can see under the ground, or if he zooms-out outside the skybox. So, to avoid that kind of situation, we can constrain the camera movement:
 
 ```javascript
 var camerasBorderFunction = function () {
@@ -96,4 +95,4 @@ var camerasBorderFunction = function () {
 You may be interested in visiting [**the playground demo**](http://babylonjs-playground.azurewebsites.net/?14) that goes with this tutorial.
 
 ## Next step
-Well done, you scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/15-Shadows). Shadows will give to your scene a beautiful rendering effect, don't forget it!
+Well done! Your scene looks good now, and you can imagine a lot of new landscapes! One more important thing you need to know is [how to create shadows](https://github.com/BabylonJS/Babylon.js/wiki/15-Shadows). Shadows will give your scene a beautiful rendering effect, don't forget it!
