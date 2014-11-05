@@ -272,4 +272,4 @@ Try to memorize this web page layout, and see how the createScene function is at
 ## Next step
 Now you are ready to go further and learn how to create more elements like spheres, cylinders, boxes, etc.
 
-Next in the Basic Series - [**02-Basic elements**](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
+Next in the Playpen Series - [**02-Basic elements**](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
