@@ -1,7 +1,7 @@
 ### Welcome to the... ###
 ## Babylon.js WebGL Game Creation System!##
 
-Hi! This is the first of the Basic Series tutorials, an introduction to some of the things you will need to know in order to get the most out of this useful Javascript-based WebGL framework.
+Hi! Welcome to The Babylon.js Primer, an introduction to some of the things you will need to know in order to get the most out of this useful Javascript-based WebGL framework.
 What is a framework, you ask?  You can think of a framework as scaffolding for a building, allowing you to build around it without worrying about the foundation. It makes a complicated system, (WebGL,) much easier to use.
 
 We hope to teach you a large amount of information in a very quick manner.  Often there are more ways than one to accomplish a task here.  I will let you discover those other ways by yourself.  For now we will teach you the quickest and easiest ways, determined by studying the traits of other new users of Babylon.js.
@@ -16,7 +16,7 @@ Simply put, you will need to use a browser that supports WebGL and has Javascrip
 | [**BabylonJS Forum**](http://www.html5gamedevs.com/forum/16-babylonjs/) | Ask questions, help others, meet great friends |
 | [**BabylonJS GitHub Site**](http://www.babylonjs.com/) |  Downloads, tutorials, and many links (scroll down when there) |
 | [**BabylonJS API Documentation**](http://www.html5gamedevs.com/forum/16-babylonjs/) | A complete API map of all BabylonJS classes |
-| [**BabylonJS Playground**](http://www.babylonjs.com/playground/) |  On-line white-boarding and basic scene testing site |
+| [**BabylonJS Playground**](http://babylonjs-playground.azurewebsites.net/) |  On-line white-boarding and basic scene testing site |
 | [**BabylonJS Sandbox**](http://www.babylonjs.com/sandbox) | On-line site for testing .babylon files exported from modelers |
 
 ## Scene File Layout ##
@@ -62,7 +62,7 @@ The JS code you see inside the green section... will be talked about soon.  Main
 ### The createScene() Function - Purple Section ###
 The purple section of the big picture... is the createScene() 'function'... a Javascript 'function'.  It is the most important section of a 'single HTML file' Babylon.js scene.  You are not required to use a createScene() function in your Javascript code, but please do... in these early days of your webGL learning.  I have some magic to show you... which is available if you keep most of your scene code... inside a function called createScene().  (Like the one shown in the big picture.)
 
-Inside the createScene() function (the purple section)... we will be doing the actual Babylon.js commands and directives that cause beautiful webGL to happen.  The rest of the big picture sections... are simply helpers and preparations... for the fantastic purple section... the createScene() function.  Remember its name, because I will be mentioning it often in many Basic Series tutorials.  It will become your best friend.  This I can promise.
+Inside the createScene() function (the purple section)... we will be doing the actual Babylon.js commands and directives that cause beautiful webGL to happen.  The rest of the big picture sections... are simply helpers and preparations... for the fantastic purple section... the createScene() function.  Remember its name, because I will be mentioning it often in many Playpen Series tutorials.  It will become your best friend.  This I can promise.
 
 ## A Visit to The Playground ##
 We have worked hard and learned much, so we deserve some playground time, at the Babylon.js Playground web site.  Here is a scene that I once created and then saved... at the playground:
@@ -110,15 +110,15 @@ Click on it, please.  Notice that there is a wide variety of pre-installed scene
 
 Now for the good stuff.  Every createScene() (every scene)... in Babylon.js... generally REQUIRES three things.
 
-**1. A Camera.**  The three most commonly used TYPES of cameras... are ArcRotateCamera, FreeCamera, and TouchCamera.  There are many types of camera available in Babylon.js, but these three are the most common.  ANY number of cameras can be coded into a scene, but only one of those cameras... is the 'active camera'.  We have a tutorial in our Basic Series... dedicated to talking about cameras.
+**1. A Camera.**  The three most commonly used TYPES of cameras... are ArcRotateCamera, FreeCamera, and TouchCamera.  There are many types of camera available in Babylon.js, but these three are the most common.  ANY number of cameras can be coded into a scene, but only one of those cameras... is the 'active camera'.  We have a tutorial in our Playpen Series... dedicated to talking about cameras.
 
 **2. A Light.**   There are 4 basic types of lights available in Babylon.js.  They are PointLight, SpotLight, DirectionalLight, and HemisphericLight.  ANY number of lights can be coded into a scene,  but only the first 4 lights in the scene's lights list... will be used by the scene. 
 
-To be honest, a light is not an absolute requirement.  If the mesh in a scene... all have a material.emissiveColor or material.emissiveTexture properly set, then they will each produce their own light.  They will be 'self-illuminated'.  Careful, it is easy to get lost in a scene without a light.  Good advice would be to ALWAYS have one light (a HemisphericLight aimed to the sky, is a very handy wide-lighting tool).  You can adjust its .intensity value to set its brightness.  We have a tutorial in our Basic Series... dedicated to talking about lights.
+To be honest, a light is not an absolute requirement.  If the mesh in a scene... all have a material.emissiveColor or material.emissiveTexture properly set, then they will each produce their own light.  They will be 'self-illuminated'.  Careful, it is easy to get lost in a scene without a light.  Good advice would be to ALWAYS have one light (a HemisphericLight aimed to the sky, is a very handy wide-lighting tool).  You can adjust its .intensity value to set its brightness.  We have a tutorial in our Playpen Series... dedicated to talking about lights.
 
 **2. A Shape.**  A shape is also called a **mesh**.  Every scene needs something to be viewed, right?  Cameras are invisible, and so are lights.  Every scene needs a mesh, or many.  There is no limit to the number of mesh in your scene.  A mesh can be one of the many shapes that are built-in to Babylon.js, or it can be a shape that you plotted yourself using Babylon's VertexData system, or it can be a mesh that has been 'imported' into the scene... from a modeling package such as Blender or 3D Studio Max.
 
-You can learn many more things about Babylon.js scenes... in the other Basic Series and Advanced Series tutorials and wikis.  And don't forget to look at the 'createScene()' functions of the playground's pre-installed demo scenes.  The Babylon.js playground is a learning wonderland, and it is a whole lot of fun, too.
+You can learn many more things about Babylon.js scenes... in the other [tutorials and documentation](https://github.com/BabylonJS/Babylon.js/wiki).  And don't forget to look at the 'createScene()' functions of the playground's pre-installed demo scenes.  The Babylon.js playground is a learning wonderland, and it is a whole lot of fun, too.
 
 ## Babylon.js Objects, Properties, Methods, and Values ##
 
@@ -336,7 +336,7 @@ Again, take some time to watch the scene.  And once more, the yellow text shows 
 
 I would like you to take note... that scaling is **for mesh only**.  For example, you can POSITION a mesh, camera, or light.  You can often ROTATE a mesh, camera, or light.  But SCALING... is for mesh.  If you stretch or shrink (scale) a camera or light, you will break its electrical parts.  (It's a joke, ok?)   There is no reason to set scaling for a camera or light.  They are invisible scene items.
 
-Another tutorial in our Basic Series is dedicated to translations (positioning),  rotations, and scaling... can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling).
+Another tutorial in our Playpen Series is dedicated to translations (positioning),  rotations, and scaling... can be viewed by clicking [**right here**](https://github.com/BabylonJS/Babylon.js/wiki/03-Rotation-&-Scaling).
 
 ## Quick Downloading 'The Big 4' Externals ##
 Remember 'The Big Picture' far above?  In that section, I introduced you to 'The Big 4' external include files...  hand.js, cannon.js, oimo.js, and babylon.js.  Many people use GitHub version-management systems to download those files from the Babylon.js GitHub source code repository.  Some people make their own 'minified' versions of Babylon.js... using the absolute latest source code files.  Others like to be able to grab reasonably fresh versions of The Big 4... in simpler ways.
@@ -375,6 +375,6 @@ Easy.  Most of these things you already know, don't you?  I thought so.
 
 ## Hey, you made it! ##
 
-You are finally at the bottom of this tutorial.  It was a long, but fun trip, wasn't it?  Things will be easy from now on.  The next tutorial in the Basic Series tutorials... is about building a very basic scene.  I think it will be quite easy and fast, for you.  You have graduated from tutorial #0... this tutorial.  You are already a Babylon.js expert.
+You are finally at the bottom of this tutorial.  It was a long, but fun trip, wasn't it?  Things will be easy from now on.  The next tutorial in the Playpen Series tutorials... is about building a very basic scene.  I think it will be quite easy and fast, for you.  You have graduated from tutorial #0... this tutorial.  You are already a Babylon.js expert.
 
-[**Click here**](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene) to begin the next tutorial in the series, or [**return to the Basic Series tutorial menu**](https://github.com/BabylonJS/Babylon.js/wiki/Tutorials).  I hope you are having fun.
+[**Click here**](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene) to begin the next tutorial in the series, or [**return to the Wiki Home menu**](https://github.com/BabylonJS/Babylon.js/wiki).  I hope you are having fun.
