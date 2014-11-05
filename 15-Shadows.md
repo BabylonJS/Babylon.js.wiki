@@ -1,5 +1,4 @@
-## What you could expect
-Today we are going to learn how to create shadows in Babylon JS. Shadows are now becoming dynamic, and they are now dynamically generated depending upon a light.
+In this tutorial, we are going to learn how to create shadows in Babylon JS. Shadows are now becoming dynamic, and they are now dynamically generated depending upon a light.
 
 ![Shadows](http://www.babylonjs.com/tutorials/15 - Shadows/15.png)
 
@@ -42,7 +41,7 @@ It is _true_ by default, because it is useful to decrease the aliasing of the sh
 ```javascript
 shadowGenerator.usePoissonSampling = true;
 ```
-If you set this one to _true_, Variance shadow maps will be disabled. This filter uses Poisson sampling to soften shadows. Result is better but slower
+If you set this one to _true_, Variance shadow maps will be disabled. This filter uses Poisson sampling to soften shadows. The result is better, but slower.
 
 
 ## About the light
@@ -66,4 +65,4 @@ where the shadows will appear.
 Now you might want to visit [**the playground scene**](http://babylonjs-playground.azurewebsites.net/?15) for this tutorial.
 
 ## Next step
-Now that you are becoming a real professional about Babylon, maybe it’s time to go deeper in the code to manipulate complex shaders, mesh, or texture. You can also participate in this project by going to our Github page: [https://github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) and also by participating in our very active forum: [http://www.html5gamedevs.com/forum/16-babylonjs](http://www.html5gamedevs.com/forum/16-babylonjs). See you there.
+Now that you are becoming a real professional about Babylon.js, maybe it’s time to go deeper into the code to manipulate complex shaders, mesh, or textures. Our [home menu for our wiki](https://github.com/BabylonJS/Babylon.js/wiki/) is your portal to many advanced topics. You can also participate in this project by going to our Github page: [https://github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) and also by participating in our very active forum: [http://www.html5gamedevs.com/forum/16-babylonjs](http://www.html5gamedevs.com/forum/16-babylonjs). See you there.
