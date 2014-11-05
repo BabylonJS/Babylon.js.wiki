@@ -1,4 +1,3 @@
-## What you could expect
 Did you ever play a FPS (First Person Shooter) game? In this tutorial, we are going to simulate the same camera movements: the camera is on the floor, in collision with the ground, and potentially in collision with any objects in the scene.
 
 ![Elements](http://www.babylonjs.com/tutorials/09 - Collisions Gravity/09.png)
