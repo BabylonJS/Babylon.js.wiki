@@ -47,6 +47,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [Learn about Actions and ActionManager](http://pixelcodr.com/tutos/plane/plane.html)
 1. [Learn about shaders and a new physics engine plugin: Oimo.js](http://pixelcodr.com/tutos/oimo/oimo.html)
 1. [How to manipulate vertices in a mesh geometry](http://pixelcodr.com/tutos/trees/trees.html)
+1. [How to create a loading screen by creating a preloader](http://pixelcodr.com/tutos/preloader/preloader.html)
 1. [Create your first FPS with Babylon.js](http://pixelcodr.com/tutos/shooter/shooter.html)
 
 
