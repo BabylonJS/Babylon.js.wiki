@@ -8,7 +8,7 @@ The main function you have to know is ```BABYLON.SceneOptimizer.OptimizeAsync()`
 BABYLON.SceneOptimizer.OptimizeAsync(scene);
 ```
 
-You have to provide at least a scene. The previous code is actually equivalent to this one:
+You have to provide at least a scene. That previous code line is actually equivalent to this:
 ```
 BABYLON.SceneOptimizer.OptimizeAsync(scene, BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed(), 
 function() {
