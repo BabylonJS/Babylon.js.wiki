@@ -10,8 +10,6 @@ BABYLON.SceneOptimizer.OptimizeAsync(scene);
 
 You have to provide at least a scene. The previous code is actually equivalent to this one:
 ```
-BABYLON.SceneOptimizer.OptimizeAsync(scene);
-```
 BABYLON.SceneOptimizer.OptimizeAsync(scene, BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed(), 
 function() {
    // On success
