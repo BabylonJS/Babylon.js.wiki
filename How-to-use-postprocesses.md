@@ -1,28 +1,30 @@
 Postprocesses allow you to create 2D effects on top of your scene.
-A postprocess is linked to a camera and can be part of a chain of postprocesses where each postprocess use the result of the previous one as input for its own processing.
+A postprocess is linked to a camera and can be part of a chain of postprocesses where each postprocess uses the result of the previous one as input for its own processing.
 
 # Base postprocess
-Every postprocess is based upon ```BABYLON.PostProcess``` which constructor is:
+Every postprocess is based upon ```BABYLON.PostProcess``` which uses this constructor:
 ```
 BABYLON.PostProcess = function (name, fragmentUrl, parameters, samplers, ratio, camera, samplingMode, engine, reusable)
 ```
 
-We will get back to _fragmentUrl_, _parameters _and _samplers _parameters.
+We will get back to _fragmentUrl_, _parameters_ and _samplers_ parameters.
 
-The ratio is used to define the size of the postprocess (0.5 means that your postprocess will have a width = canvas.width * 0.5 and a height = canvas.height * 0.5).
+The _ratio_ is used to define the size of the postprocess (0.5 means that your postprocess will have a width = canvas.width * 0.5 and a height = canvas.height * 0.5).
 
-The samplingMode can be one of the following:
+The _camera_ parameter is self-explanatory.
+
+The _samplingMode_ can be one of the following:
 * BABYLON.Texture.NEAREST_SAMPLINGMODE
 * BABYLON.Texture.BILINEAR_SAMPLINGMODE (**default**)
 * BABYLON.Texture.TRILINEAR_SAMPLINGMODE
 
-The engine is the engine where you want to attach your postprocess.
+The _engine_ parameter is the engine where you want to attach your postprocess.
 
-The parameter reusable defined if you're postprocess can be reusable serval time on the same camera (default is false).
+The _reusable_ paameter indicates if your postprocess can be reused multiple times on the same camera (default is false).
 
 # Attach postprocess
-Depending on how you have defined a postprocess can be attached to one or more times with the same camera. 
-Same instance can be attached to multiple camera.
+Depending on how you have defined a postprocess, it can be attached one or more times to the same camera. 
+The same instance can also be attached to multiple cameras.
 
 A camera has two methods:
 #### **attachPostProcess**
@@ -86,7 +88,7 @@ _colorLevel_ is the coefficient of the base color (0 to remove base color tainti
 # Custom postprocesses
 You can also develop your own postprocess using ```BABYLON.PostProcess``` object.
 
-To do so you need to create a .fragment.fx file where you will code the GLSL shader used for every pixel of the screen:
+To do so, you need to create a .fragment.fx file, a shader-storing DOM node, or a ShaderStore entry where you will store the GLSL shader code used for every pixel of the screen:
 
 ```GLSL
 #ifdef GL_ES
@@ -131,7 +133,7 @@ var postProcess = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postp
 
 You have to specify:
 * A name
-* The URL of the shader coder
+* The URL of the shader coder*
 * A list of your uniforms parameters
 * A list of additionnal samplers
 * The ratio
@@ -139,6 +141,8 @@ You have to specify:
 * The sampling mode
 * The engine
 * Can be reusable
+
+(*Please see the link at the bottom of this document to learn more ways to store shader code.)
 
 You can set up things before the postprocess is applied by specifying a onApply function:
 ```
@@ -148,7 +152,7 @@ postProcess.onApply = function (effect) {
 };
 ```
 
-Please note that you can also used the output of a previous postprocess as source for one of your own sampler:
+Please note that you can also use the output of a previous postprocess as the source for your own sampler:
 ```
 effect.setTextureFromPostProcess("sceneSampler", postProcess0);
 ```
@@ -174,4 +178,4 @@ postProcess4.onApply = function (effect) {
     effect.setFloat("highlightIntensity", 1.0);
 };
 ```
-
+You might want to read more about shaders and try our CYOS shader editor [**RIGHT HERE**](http://blogs.msdn.com/b/eternalcoding/archive/2014/04/17/learning-shaders-create-your-own-shaders-with-babylon-js.aspx).
