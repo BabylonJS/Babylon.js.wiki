@@ -1,8 +1,8 @@
-The VirtualJoysticksCamera will create a babylon.js camera that can move into your games thanks to 2 touch-enabled joysticks drawn on the left & right of the screens. It’s designed to be controlled via your 2 thumbs.
+The VirtualJoysticksCamera will create a babylon.js camera that can move within your games, thanks to 2 touch-enabled joysticks drawn on the left & right of the screen. It’s designed to be controlled via your 2 thumbs.
  
 It derives from the [FreeCamera](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.freeCamera.js) to provide a FPS-like experience and instantiate 2 [VirtualJoystick](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Tools/babylon.virtualJoystick.js) for you.
 
-**Note:** We’re using the [W3C Pointer Events](http://www.w3.org/TR/pointerevents/) model. To enable touch on all devices & platforms, we’re then using our [Hand.js polyfill](http://handjs.codeplex.com/). Don’t forget to include it in your project, otherwise the virtual joysticks will only work in IE.
+**Note:** We’re using the [W3C Pointer Events](http://www.w3.org/TR/pointerevents/) model. To enable touch on all devices & platforms, we’re using our [Hand.js polyfill](http://handjs.codeplex.com/) library. Don’t forget to include it in your project, otherwise the virtual joysticks will only work in IE.
 
 ### Using the BABYLON.VirtualJoysticksCamera camera
 
@@ -19,7 +19,7 @@ The camera constructor takes the following parameters:
 
 ### Video
 
-Here is a 1min video demonstrating how it works:
+Here is a 1 minute video demonstrating how it works:
 
 [Virtual Joysticks Camera demo in video](https://www.youtube.com/watch?v=53Piiy71lB0)
 
@@ -27,7 +27,7 @@ Here is a 1min video demonstrating how it works:
 
 ### Complete sample
 
-Here is a complete sample that loads the Espilit demo and switch the default loaded camera included into the scene description by a virtual joysticks one:
+Here is a complete sample that loads the Espilit demo and switches the default camera to a virtual joysticks camera:
 
 ```javascript
 document.addEventListener("DOMContentLoaded", startGame, false);
@@ -62,5 +62,4 @@ function startGame() {
 
 ### If you’re switching back, don’t forget to dispose!
 
-If you’re switch back to another camera, don’t forget to call the dispose() function first. Indeed, the VirtualJoysticks are creating a 2D canvas on top of the 3D WebGL canvas to draw the joysticks with cyan & yellow circles. If you’re forgetting the call the dispose() function, the 2D canvas will remain and take the touch events input.
-
+If you switch back to another camera, don’t forget to call the dispose() function first. Indeed, the VirtualJoysticks are creating a 2D canvas on top of the 3D WebGL canvas to draw the joysticks with cyan & yellow circles. If you forget to call the dispose() function, the 2D canvas will remain, and will cninue to use touch events input.
