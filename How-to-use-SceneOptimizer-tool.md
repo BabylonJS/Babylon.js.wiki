@@ -34,31 +34,31 @@ Here are the properties available on a ```BABYLON.SceneOptimizerOptions``` objec
 * trackerDuration: time in milliseconds between passes (2000 by default)
 
 SceneOptimizer comes with some out-of-the-box optimizations:
-* ```BABYLON.TextureSceneOptimization(maximumSize, priority)```: This optimization tries to reduce the size of render textures.
-* ```BABYLON.HardwareScalingSceneOptimization(maximumScale, priority)```: This optimization increments the value of hardware scaling. This is a really aggressive optimization.
-* ```BABYLON.ShadowsSceneOptimization(priority)```: This optimization disables shadows.
-* ```BABYLON.PostProcessesSceneOptimization(priority)```: This optimization disables post-processes.
-* ```BABYLON.LensFlaresSceneOptimization(priority)```: This optimization disables lens flares.
-* ```BABYLON.ParticlesSceneOptimization(priority)```: This optimization disables particles.
-* ```BABYLON.RenderTargetsSceneOptimization(priority)```: This optimization disables render targets.
+* ```BABYLON.TextureOptimization(maximumSize, priority)```: This optimization tries to reduce the size of render textures.
+* ```BABYLON.HardwareScalingOptimization(maximumScale, priority)```: This optimization increments the value of hardware scaling. This is a really aggressive optimization.
+* ```BABYLON.ShadowsOptimization(priority)```: This optimization disables shadows.
+* ```BABYLON.PostProcessesOptimization(priority)```: This optimization disables post-processes.
+* ```BABYLON.LensFlaresOptimization(priority)```: This optimization disables lens flares.
+* ```BABYLON.ParticlesOptimization(priority)```: This optimization disables particles.
+* ```BABYLON.RenderTargetsOptimization(priority)```: This optimization disables render targets.
 
 Based on these optimizations, the basic sets are configured like this:
 * BABYLON.SceneOptimizerOptions.LowDegradationAllowed():
- * Level 0: ShadowsSceneOptimization and LensFlaresSceneOptimization
- * Level 1: PostProcessesSceneOptimization and ParticlesSceneOptimization
- * Level 2: TextureSceneOptimization(1024)
+ * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 1: PostProcessesOptimization and ParticlesOptimization
+ * Level 2: TextureOptimization(1024)
 * BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed():
- * Level 0: ShadowsSceneOptimization and LensFlaresSceneOptimization
- * Level 1: PostProcessesSceneOptimization and ParticlesSceneOptimization
- * Level 2: TextureSceneOptimization(512) 
- * Level 3: RenderTargetsSceneOptimization 
- * Level 4: HardwareScalingSceneOptimization(2)
+ * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 1: PostProcessesOptimization and ParticlesOptimization
+ * Level 2: TextureOptimization(512) 
+ * Level 3: RenderTargetsOptimization 
+ * Level 4: HardwareScalingOptimization(2)
 * BABYLON.SceneOptimizerOptions.HighDegradationAllowed():
- * Level 0: ShadowsSceneOptimization and LensFlaresSceneOptimization
- * Level 1: PostProcessesSceneOptimization and ParticlesSceneOptimization
- * Level 2: TextureSceneOptimization(256) 
- * Level 3: RenderTargetsSceneOptimization 
- * Level 4: HardwareScalingSceneOptimization(4)
+ * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 1: PostProcessesOptimization and ParticlesOptimization
+ * Level 2: TextureOptimization(256) 
+ * Level 3: RenderTargetsOptimization 
+ * Level 4: HardwareScalingOptimization(4)
 
 # Advanced usage
 You can create your own set of options with the following code:
@@ -66,25 +66,25 @@ You can create your own set of options with the following code:
 var result = new SceneOptimizerOptions(60, 2000);
 
 var priority = 0;
-result.optimizations.push(new ShadowsSceneOptimization(priority));
-result.optimizations.push(new LensFlaresSceneOptimization(priority));
+result.optimizations.push(new ShadowsOptimization(priority));
+result.optimizations.push(new LensFlaresOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new PostProcessesSceneOptimization(priority));
-result.optimizations.push(new ParticlesSceneOptimization(priority));
+result.optimizations.push(new PostProcessesOptimization(priority));
+result.optimizations.push(new ParticlesOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new TextureSceneOptimization(priority, 256));
+result.optimizations.push(new TextureOptimization(priority, 256));
 
 // Next priority
 priority++;
-result.optimizations.push(new RenderTargetsSceneOptimization(priority));
+result.optimizations.push(new RenderTargetsOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new HardwareScalingSceneOptimization(priority, 4));
+result.optimizations.push(new HardwareScalingOptimization(priority, 4));
 
 return result;
 ```
