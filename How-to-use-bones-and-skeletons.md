@@ -11,20 +11,20 @@ BABYLON.Skeleton = function (name, id, scene)
 BABYLON.Bone = function (name, skeleton, parentBone, matrix)
 ```
 
-Inside a skeleton, bones can be found into the ```skeleton.bones``` array.
+Inside a skeleton, bones can be found inside the ```skeleton.bones``` array.
 
-A bone can contains [animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation) to animate its ```matrix``` property.
+A bone can contain [animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation) to animate its ```matrix``` property.
 
 ### Preparing mesh
 A skeleton can be applied to a mesh through the ```mesh.skeleton``` property.
 
-You must note that babylon.js supports up to **4 bones influences per vertex**.
+You should note that babylon.js supports up to **4 bones influences per vertex**.
 
 The mesh must also have additional vertices data:
 * _Matrices weights_: 4 floats to weight bones matrices (```mesh.setVerticesData(matricesWeights, BABYLON.VertexBuffer.MatricesWeightsKind, false)```)
 * _Matrices indices_: 4 floats to index bones matrices (```mesh.setVerticesData(floatIndices, BABYLON.VertexBuffer.MatricesIndicesKind, false)```)
 
-The final matrix applied to each vertex is computed as follow: 
+The final matrix applied to each vertex is computed as follows: 
 ```
 finalMatrix = worldMatrix * (bonesMatrices[index0] * weight0 + bonesMatrices[index1] * weight1 + bonesMatrices[index2] * weight2 + bonesMatrices[index3] * weight3)
 ```
@@ -50,7 +50,7 @@ BABYLON.SceneLoader.ImportMesh("him", "Scenes/Dude/", "Dude.babylon", scene, fun
 A complete running example can be found [here](http://www.babylonjs.com/index.html?BONES)
 
 ### Cloning bones
-Bones and skeletons can be cloned (This is the case of the rabbits in the previous link).
+Bones and skeletons can be cloned (This is the case with the rabbits in the previous link).
 
 Here is a sample of how to load and clone a mesh and its skeleton:
 
