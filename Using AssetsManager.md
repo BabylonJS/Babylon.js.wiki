@@ -4,7 +4,7 @@ This class can be used to import meshes into a scene or load text and binary fil
 
 ## Using AssetsManager
 
-To use it you just have to instantiate it with a current scene:
+To use it, you just have to instantiate it with a current scene:
 
 ```var assetsManager = new BABYLON.AssetsManager(scene);```
 
@@ -12,7 +12,7 @@ Then you can add tasks to the manager:
 
 ```var meshTask = assetsManager.addMeshTask("skull task", "", "./", "skull.babylon");```
 
-Each task provide a ```onSuccess``` and a ```onError``` callback:
+Each task provides an ```onSuccess``` and an ```onError``` callback:
 
 ```
 meshTask.onSuccess = function (task) {
@@ -42,7 +42,7 @@ imageTask.onSuccess = function(task) {
 }
 ```
 
-Textures can be loaded as well through textureTask:
+Textures can also be loaded, through textureTask:
 ```
 var textureTask = assetsManager.addTextureTask("image task", "img.jpg");
 textureTask.onSuccess = function(task) {
@@ -63,20 +63,20 @@ assetsManager.onFinish = function (tasks) {
 };
 ```
 
-Finally to launch all the tasks, you have to call ```assetsManager.load();```
+Finally, to launch all the tasks, you have to call ```assetsManager.load();```
 
 You can see a live demo [here](http://www.babylonjs.com/scenes/assets)
 
 ## Using loading screen
 
-By default the AssetsManager will display a loading screen while loading assets:
+By default, the AssetsManager will display a loading screen while loading assets:
 ![](http://www.babylonjs.com/Screenshots/assets.jpg)
 
 If you want to disable the loading screen, you have to set ```assetsManager.useDefaultLoadingScreen``` to false.
 
-The loading screen will be displayed as well while loading scene using SceneLoader if ```BABYLON.SceneLoader.ShowLoadingScreen``` is set to true (by default).
+The loading screen will also be displayed while loading a scene using SceneLoader if ```BABYLON.SceneLoader.ShowLoadingScreen``` is set to true (by default).
 
-In the same way you can also display or hide the loading screen manually using these functions:
+In the same way, you can also display or hide the loading screen manually using these functions:
 * ```engine.displayLoadingUI()```
 * ```engine.hideLoadingUI()```
 
