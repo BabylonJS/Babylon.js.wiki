@@ -13,7 +13,7 @@ Each instance has the same material as the root mesh. They can only vary on the 
 * ```scaling```
 
 # Support
-Instances are supported for collisions, picking, rendering, shadows. Even if the current hardware does not support hardware accelerated instances, babylon.js will be able to optimize rendering to take instances in account.
+Instances are supported for collisions, picking, rendering and shadows. Even if the current hardware does not support hardware accelerated instances, babylon.js will be able to optimize rendering to take instances into account.
 
 # Using Blender to create instances
 Using Blender, you can create instances of a mesh by just creating a linked object:
