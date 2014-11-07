@@ -1,9 +1,9 @@
 Actions are a simple way to add interactions in your scenes. An action is launched when its trigger is fired.
 
-For instance you can specify that when the user clicks (or touches) a mesh, an action is executed.
+For instance, you can specify that when the user clicks (or touches) a mesh, an action is executed.
 
 # How to use it
-To use actions you have to attach an `BABYLON.ActionManager` to a mesh or to your scene:
+To use actions, you have to attach an `BABYLON.ActionManager` to a mesh or to your scene:
 `mesh.actionManager = new BABYLON.ActionManager(scene);`
 
 Once the ActionManager is created, you can start registering actions:
@@ -11,7 +11,7 @@ Once the ActionManager is created, you can start registering actions:
 mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))
 ```
 
-For instance this action will animate the `light.diffuse` property to black in 1000ms when the user will pick the mesh.
+For instance this action will animate the `light.diffuse` property to black in 1000ms when the user picks the mesh.
 
 You can also chain actions:
 ```
@@ -19,9 +19,9 @@ mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.Act
         .then(new BABYLON.SetValueAction(BABYLON.ActionManager.NothingTrigger, mesh.material, "wireframe", false))
 ```
 
-In this case the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
+In this case, the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
 
-Finally, you can add condition to your actions. In this case, actions are launched when the trigger is fired if the condition is true:
+Finally, you can add a condition to your actions. In this case, actions are launched when the trigger is fired if the condition is true:
 ```
 var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
     return light1.diffuse.equals(BABYLON.Color3.Red());
@@ -57,7 +57,7 @@ The following list defines triggers associated with scene:
 * `BABYLON.ActionManager.OnKeyDownTrigger`: Raised when a key is pressed.
 * `BABYLON.ActionManager.OnKeyUpTrigger`: Raised when a key is released.
 
-For OnKeyUpTrigger and OnKeyDownTrigger triggers, you can filter events based on key either in your code or with a parameter:
+For OnKeyUpTrigger and OnKeyDownTrigger triggers, you can filter events based on a key, either in your code or with a parameter:
 ```
 scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(BABYLON.ActionManager.OnKeyUpTrigger, function (evt) {
    if (evt.sourceEvent.key == "r") {
@@ -134,7 +134,7 @@ There are three kinds of conditions:
 
 `PredicateCondition(actionManager, predicate)`
 
-* `BABYLON.StateCondition`: This condition checks the ```state``` property of an object and compare it to given value:
+* `BABYLON.StateCondition`: This condition checks the ```state``` property of an object and compares it to given value:
 
 `StateCondition(actionManager, target, value)`
 
@@ -144,7 +144,7 @@ First of all you have to add a `BABYLON.ActionManager` on it:
 
 `mesh.actionManager = new BABYLON.ActionManager(scene);`
 
-Then you can create an action that will be associated with the `BABYLON.ActionManager.OnPickTrigger` trigger. this action will interpolate the ```mesh.visibility``` property to 0.2:
+Then you can create an action that will be associated with the `BABYLON.ActionManager.OnPickTrigger` trigger. This action will interpolate the ```mesh.visibility``` property to 0.2:
 
 `var action = new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, mesh, "visibility", 0.2, 1000);`
 
@@ -162,8 +162,8 @@ You can also chain another action to restore the `mesh.visibility` property to d
 
 `mesh.actionManager.registerAction(action).then(action2);`
 
-In this case, the first click will hide the button, the following click will restore it and so on...
+In this case, the first click will hide the button, the following click will restore it, and so on...
 
 # Playground
-If you want to play with actions, you can try them on our playground:
+If you want to play with actions, you can try them at our playground:
 http://www.babylonjs.com/playground/?17
