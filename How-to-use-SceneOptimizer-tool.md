@@ -63,28 +63,28 @@ Based on these optimizations, the basic sets are configured like this:
 # Advanced usage
 You can create your own set of options with the following code:
 ```
-var result = new SceneOptimizerOptions(60, 2000);
+var result = new BABYLON.SceneOptimizerOptions(60, 2000);
 
 var priority = 0;
-result.optimizations.push(new ShadowsOptimization(priority));
-result.optimizations.push(new LensFlaresOptimization(priority));
+result.optimizations.push(new BABYLON.ShadowsOptimization(priority));
+result.optimizations.push(new BABYLON.LensFlaresOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new PostProcessesOptimization(priority));
-result.optimizations.push(new ParticlesOptimization(priority));
+result.optimizations.push(new BABYLON.PostProcessesOptimization(priority));
+result.optimizations.push(new BABYLON.ParticlesOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new TextureOptimization(priority, 256));
+result.optimizations.push(new BABYLON.TextureOptimization(priority, 256));
 
 // Next priority
 priority++;
-result.optimizations.push(new RenderTargetsOptimization(priority));
+result.optimizations.push(new BABYLON.RenderTargetsOptimization(priority));
 
 // Next priority
 priority++;
-result.optimizations.push(new HardwareScalingOptimization(priority, 4));
+result.optimizations.push(new BABYLON.HardwareScalingOptimization(priority, 4));
 
 return result;
 ```
