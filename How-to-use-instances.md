@@ -20,7 +20,7 @@ Using Blender, you can create instances of a mesh by just creating a linked obje
 ![](http://www.html5gamedevs.com/uploads/monthly_05_2014/post-7026-0-82151000-1401073383.jpg)
 
 # Using 3DS Max to create instances
-Using 3DS Max, you can create instances of a mesh by just creating a clone innstance object with clic right on the object:
+Using 3DS Max, you can create instances of a mesh by just creating a clone instance object with clic right on the object:
 ![](http://www.html5gamedevs.com/uploads/monthly_11_2014/post-5292-0-54659600-1415793353.jpg)
 
 # Demo
