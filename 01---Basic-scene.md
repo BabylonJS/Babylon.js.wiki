@@ -54,6 +54,7 @@ Now we load our framework files.  After the CSS, (but still inside the ```<head>
 <script src="babylon.js"></script>
 <script src="hand.js"></script>
 <script src="cannon.js"></script>  <!-- optional physics engine -->
+<!-- <script src="Oimo.js"></script>  New physics engine -->
 ```
 (if you don't already have those files, you can find them here: https://github.com/BabylonJS/Babylon.js, and here: http://handjs.codeplex.com/)
 
