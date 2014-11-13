@@ -1,12 +1,12 @@
 Instances are an excellent way to use hardware accelerated rendering to draw a huge number of identical meshes (let's imagine a forest or an army).
 
 Instances are built from a mesh with the following code:
-
-`var mesh = newMeshes[0];`
-`for (var index = 0; index < 100; index++) {`
-    `var newInstance = mesh.createInstance("i" + index);`
-`}`
-
+````
+var mesh = newMeshes[0];
+for (var index = 0; index < 100; index++) {
+    var newInstance = mesh.createInstance("i" + index);
+}
+```
 A mesh can have as many instances as you want.
 
 Each instance has the same material as the root mesh. They can only vary on the following properties:
