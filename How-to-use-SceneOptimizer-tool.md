@@ -34,8 +34,8 @@ Here are the properties available on a ```BABYLON.SceneOptimizerOptions``` objec
 * trackerDuration: time in milliseconds between passes (2000 by default)
 
 SceneOptimizer comes with some out-of-the-box optimizations:
-* ```BABYLON.TextureOptimization(maximumSize, priority)```: This optimization tries to reduce the size of render textures.
-* ```BABYLON.HardwareScalingOptimization(maximumScale, priority)```: This optimization increments the value of hardware scaling. This is a really aggressive optimization.
+* ```BABYLON.TextureOptimization(priority, maximumSize)```: This optimization tries to reduce the size of render textures.
+* ```BABYLON.HardwareScalingOptimization(priority, maximumScale)```: This optimization increments the value of hardware scaling. This is a really aggressive optimization.
 * ```BABYLON.ShadowsOptimization(priority)```: This optimization disables shadows.
 * ```BABYLON.PostProcessesOptimization(priority)```: This optimization disables post-processes.
 * ```BABYLON.LensFlaresOptimization(priority)```: This optimization disables lens flares.
@@ -46,19 +46,19 @@ Based on these optimizations, the basic sets are configured like this:
 * BABYLON.SceneOptimizerOptions.LowDegradationAllowed():
  * Level 0: ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
- * Level 2: TextureOptimization(1024)
+ * Level 2: TextureOptimization(2, 1024)
 * BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed():
  * Level 0: ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
- * Level 2: TextureOptimization(512) 
+ * Level 2: TextureOptimization(2, 512) 
  * Level 3: RenderTargetsOptimization 
- * Level 4: HardwareScalingOptimization(2)
+ * Level 4: HardwareScalingOptimization(4, 2)
 * BABYLON.SceneOptimizerOptions.HighDegradationAllowed():
  * Level 0: ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
- * Level 2: TextureOptimization(256) 
+ * Level 2: TextureOptimization(2, 256) 
  * Level 3: RenderTargetsOptimization 
- * Level 4: HardwareScalingOptimization(4)
+ * Level 4: HardwareScalingOptimization(4, 4)
 
 # Advanced usage
 You can create your own set of options with the following code:
