@@ -18,5 +18,4 @@ vNext++:
  * Sprites collisions
  * Continuous update of octrees using webworkers
  * Collisions on webworkers
- * Binary file format
  * Support for ContextLost and ContextRestore (https://github.com/BabylonJS/Babylon.js/issues/36)
