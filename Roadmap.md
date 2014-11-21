@@ -7,12 +7,12 @@ v2.0:
  * Support physics for 3dsmax exporter
  * SceneOptimizer
  * Unity3D exporter
+ * LOD system
 
 vNext++:
  * Generate incremental and binary format from 3dsmax
  * MeshExtruder
  * Morph targets
- * LOD system
  * Axis display
  * Position paths
  * Sprites collisions
