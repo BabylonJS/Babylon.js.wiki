@@ -16,7 +16,7 @@ First of all, after creation of a plane representing the wall, and a plane with 
 //When click event is raised
 window.addEventListener("click", function (evt) {
    // We try to pick an object
-   var pickResult = scene.pick(evt.clientX, evt.clientY);
+   var pickResult = scene.pick(scene.pointerX, scene.pointerY);
 });
 ```
  
