@@ -14,7 +14,7 @@ Babylon engine lets you do this very easily by giving you useful functions.
 First of all, after creation of a plane representing the wall, and a plane with our impact’s picture, we have to detect a click on the UI (User Interface). Once the event is raised, use the function “pick” to get some powerful information about the relation between your click and your scene.
 ```javascript
 //When click event is raised
-window.addEventListener("click", function (evt) {
+window.addEventListener("click", function () {
    // We try to pick an object
    var pickResult = scene.pick(scene.pointerX, scene.pointerY);
 });
