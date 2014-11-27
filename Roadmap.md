@@ -8,6 +8,7 @@ v2.0:
  * SceneOptimizer
  * Unity3D exporter
  * LOD system
+ * Vertex color and vertex alpha from 3ds max 
 
 vNext++:
  * Generate incremental and binary format from 3dsmax
