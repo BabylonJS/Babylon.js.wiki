@@ -10,6 +10,7 @@ v2.0:
  * LOD system
  * Vertex color and vertex alpha from 3ds max 
  * Animations easing functions
+ * Debug layer
 
 vNext++:
  * Generate incremental and binary format from 3dsmax
