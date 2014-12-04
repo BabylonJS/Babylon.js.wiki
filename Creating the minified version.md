@@ -60,6 +60,7 @@ To create the minified version of Babylon.js you can:
     <script src="Babylon/Particles/babylon.particleSystem.js"></script>
     <script src="Babylon/Animations/babylon.animation.js"></script>
     <script src="Babylon/Animations/babylon.animatable.js"></script>
+    <script src="Babylon/Animations/babylon.easing.js"></script>
     <script src="Babylon/Culling/Octrees/babylon.octree.js"></script>
     <script src="Babylon/Culling/Octrees/babylon.octreeBlock.js"></script>
     <script src="Babylon/Bones/babylon.bone.js"></script>
