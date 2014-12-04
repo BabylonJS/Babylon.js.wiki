@@ -9,6 +9,7 @@ v2.0:
  * Unity3D exporter
  * LOD system
  * Vertex color and vertex alpha from 3ds max 
+ * Animations easing functions
 
 vNext++:
  * Generate incremental and binary format from 3dsmax
