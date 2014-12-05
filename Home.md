@@ -72,6 +72,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [How to use AssetsManager](https://github.com/BabylonJS/Babylon.js/wiki/Using-AssetsManager)
 1. [How to use FresnelParameters](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters)
 1. [How to use SceneOptimizer tool](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-SceneOptimizer-tool)
+1. [How to use LOD](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-level-of-details)
 
 ### Misc. ###
 A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
