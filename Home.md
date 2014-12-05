@@ -42,7 +42,6 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [The Babylon.JS Sandbox & Editor](http://blogs.msdn.com/b/davrous/archive/2013/12/17/designers-test-amp-create-your-webgl-3d-worlds-inside-the-babylon-js-sandbox-amp-editor.aspx)
 1. [Understanding shaders with babylon.js and ShaderMaterial](http://blogs.msdn.com/b/eternalcoding/archive/2014/04/17/learning-shaders-create-your-own-shaders-with-babylon-js.aspx)
 
-
 ### The Temechon Files ###
 1. [Learn the basics about Babylon.js by creating your first game](http://pixelcodr.com/tutos/toad_attack/toad_attack.html)
 1. [Learn about Actions and ActionManager](http://pixelcodr.com/tutos/plane/plane.html)
@@ -51,26 +50,25 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [How to create a loading screen by creating a preloader](http://pixelcodr.com/tutos/preloader/preloader.html)
 1. [Create your first FPS with Babylon.js](http://pixelcodr.com/tutos/shooter/shooter.html)
 
-
 ### More Advanced Features ###
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
 1. [How to use bones and skeletons](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-bones-and-skeletons)
 1. [How to use postprocesses](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-postprocesses)
+1. [How to use PostProcessRenderPipeline](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-PostProcessRenderPipeline)
 1. [How to merge meshes](https://github.com/BabylonJS/Babylon.js/wiki/How-to-merge-meshes)
 1. [How to use multi-views](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-multi-views)
 1. [How to use lens flares](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-lens-flares)
+1. [How to use FresnelParameters](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters)
 1. [How to create your own file importer](https://github.com/BabylonJS/Babylon.js/wiki/Creating-your-own-file-importer)
 1. [How to use OculusCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-Oculus-Rift-with-Babylon.js)
 1. [How to use VirtualJoysticksCamera](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-VirtualJoysticksCamera-with-Babylon.js)
-1. [How to use PostProcessRenderPipeline](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-PostProcessRenderPipeline)
 1. [Adding your own physics engine plugin to Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Adding-your-own-physics-engine-plugin-to-Babylon.js)
 1. [How to use the tags system](https://github.com/BabylonJS/Babylon.js/wiki/Tags)
 1. [How to use actions](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-Actions)
-1. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
-1.  [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
 1. [How to use tiled grounds](http://makina-corpus.com/blog/metier/how-to-use-multimaterials-with-a-tiled-ground-in-babylonjs)
 1. [How to use AssetsManager](https://github.com/BabylonJS/Babylon.js/wiki/Using-AssetsManager)
-1. [How to use FresnelParameters](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-FresnelParameters)
+1. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
+1. [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
 1. [How to use SceneOptimizer tool](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-SceneOptimizer-tool)
 1. [How to use LOD](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-level-of-details)
 
