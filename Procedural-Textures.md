@@ -165,8 +165,8 @@ Obviously creating a more random texture is a bit more complex.
 
 ## Using a custom procedural texture ##
 
-To use this custom texture, you need to make your folder available to your babylonJS html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
-The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. BabylonJS will automatically read the config.json and custom.fragment.fx files and load everything for you.
+To use this custom texture, you need to make your folder available to your babylon.js html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
+The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. Babylon.js will automatically read the config.json and custom.fragment.fx files and load everything for you.
 ```
     var texture = new BABYLON.CustomProceduralTexture("texture", "./pathtotexture", 1024, scene);
 ```
