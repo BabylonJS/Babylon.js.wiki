@@ -18,7 +18,7 @@ knot00.addLODLevel(55, null);
 The first parameter used with ```addLODLevel``` defines the distance to the camera. Beyond this distance, the specified level is used.
 
 Each level is independent and can have its own material.
-By defining a level of detail to null, you can disable rendering of the current mesh.
+By defining a level of detail to null, you disable rendering of the current mesh.
 
 ## Using LOD and instances
 By default instances will use LOD defined on root mesh. You do not have to specify anything on instances:
