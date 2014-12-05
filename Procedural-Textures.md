@@ -1,5 +1,5 @@
 # What are Procedural Textures ? #
-In classic texturing, we use an image created by the 3D artist. It is a picture that has been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game and you are creating a dwarf pub where there are multiple big old school wood tables. With classic manual texturing you have 3 choices:
+In classic texturing, we use an image created by the 3d/2D artist. It is a picture that has been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game and you are creating a dwarf pub where there are multiple big old school wood tables. With classic manual texturing you have 3 choices:
 
 
 - Creating only one texture and using it on all the tables (but every tables are going to look the same)
