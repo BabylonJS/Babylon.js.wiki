@@ -1,4 +1,3 @@
-# What are Procedural Textures ? #
 In classic texturing, we use an 2D images. It is a picture that has been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game and you are creating a dwarf pub where there are multiple big old school wood tables. With classic manual texturing you have 3 choices:
 
 
