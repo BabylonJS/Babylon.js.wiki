@@ -20,6 +20,8 @@ The first parameter used with ```addLODLevel``` defines the distance to the came
 Each level is independent and can have its own material.
 By defining a level of detail to null, you disable rendering of the current mesh.
 
+When a mesh is used as a level of detail for another mesh, it is linked to it and cannot be rendered directly.
+
 ## Using LOD and instances
 By default instances will use LOD defined on root mesh. You do not have to specify anything on instances:
 
