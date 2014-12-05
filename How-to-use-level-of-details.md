@@ -1,7 +1,7 @@
 Babylon.js comes with an integrated support for level of detail.
 
 This feature allows you to specify different meshes based on distance to viewer.
-For instance, here is to define 4 levels of details for a given mesh:
+For instance, here is how to define 4 levels of details for a given mesh:
 
 ```
 var knot00 = BABYLON.Mesh.CreateTorusKnot("knot0", 0.5, 0.2, 128, 64, 2, 3, scene);
@@ -18,12 +18,12 @@ knot00.addLODLevel(55, null);
 The first parameter used with ```addLODLevel``` defines the distance to the camera. Beyond this distance, the specified level is used.
 
 Each level is independent and can have its own material.
-By defining a level of detail to null, you disable rendering of the current mesh.
+By defining a level of detail to null, you disable rendering of the current mesh, when it is viewed beyond the indicated distance to camera.
 
 When a mesh is used as a level of detail for another mesh, it is linked to it and cannot be rendered directly.
 
 ## Using LOD and instances
-By default instances will use LOD defined on root mesh. You do not have to specify anything on instances:
+By default, instances will use LOD defined on root mesh. You do not have to specify anything on instances:
 
 ```
 var count = 3;
