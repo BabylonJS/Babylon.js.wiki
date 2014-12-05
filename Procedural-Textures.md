@@ -2,17 +2,17 @@
 In classic texturing, we use an 2D images. It is a picture that has been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game and you are creating a dwarf pub where there are multiple big old school wood tables. With classic manual texturing you have 3 choices:
 
 
-- Creating only one texture and using it on all the tables (but every tables are going to look the same)
+- Creating only one texture and using it on all the tables (but every table are going to look the same)
 
 
 - Creating a pool of some different wood textures and apply them randomly to each table
 
 
-- Creating on texture for each table to be sure they all look different 
+- Creating one texture for each table to be sure they all look different 
 No choice seems to be a good one.
 
-Enter **procedural textures**. They are a way to programmatically create a texture. We identify 2 types of procedural textures: the ones created with code only and the ones using one or more textures and applying a random effect using code.
-Another main advantage of procedural textures is that they are written using a fragment shader (using GLSL in the case of BabylonJS). That means that the code generating the texture in ran by the GPU and not the CPU (that is to say, NOT in Javascript code). This has a huge performance impact in a positive way.
+Enter **procedural textures**. They are a way to programmatically create a texture. We identify 2 types of procedural textures: the ones created with code only and the ones using one or more textures used to apply a random effect using code.
+Another main advantage of procedural textures is that they are written using a fragment shader (using GLSL in the case of Babylon.js). That means that the code generating the texture is executed by the GPU and not the CPU (that is to say, NOT in JavaScript code). This has a huge performance impact in a positive way.
 
 Procedural textures can be generated:
 
@@ -22,26 +22,35 @@ Procedural textures can be generated:
 
 - Every 1, 2, 3, or 4, or more frames to be able to create an animated texture (like fire)
 
-# Procedural Textures in BabylonJS #
-**BabylonJS** offer you an easy out of the box way to use this kind of texture. The engine itself provides you standard default textures that you can use right now. It also give anyone the possibility to create custom texture and package them in a simple way.
+# Procedural Textures in Babylon.js #
+**Babylon.js** offers you an easy out of the box way to use this kind of texture. The engine itself provides you standard default textures that you can use right now. It also gives anyone the possibility to create custom texture and package them in a simple way.
 
 ## Using standard procedural textures ##
-Using a procedural texture is just the same as using a classic one. Let’s start with a simple mesh (a cylinder in this sample) and attach it to you scene:
+Using a procedural texture is just the same as using a classic one. Let’s start with a simple mesh (a cylinder in this sample) and attach it to your scene:
 
+```
     var cylinder = BABYLON.Mesh.CreateCylinder("mycylinder", 7, 2, 2, 12, 1, scene);
+```
 
-Then, you need to create a StandardMaterial
+Then, you need to create a StandardMaterial:
 
+```
     var material = new BABYLON.StandardMaterial("material", scene);
+
+```
 
 Now, create a WoodProceduralTexture object for which you need to pass a name, the size of the generated texture and the scene.
 
+```
     var texture = new BABYLON.WoodProceduralTexture("texture", 1024, scene);
+````
 
-You are almost set ! All you need to do now is to associate the texture to the material as a diffuseTexture for instance (you could use which type of texture you want) and then apply the material to the mesh.
+You are almost set! All you need to do now is to associate the texture to the material as a diffuseTexture for instance (you could use which type of texture you want) and then apply the material to the mesh.
 
+```
     material.diffuseTexture = texture;
     cylinder.material = material;
+```
 
 You can optionally change properties :
 
@@ -124,7 +133,7 @@ They can be of type:
 The **custom.fragment.fx** file contains the GLSL code. The purpose of this wiki article is not to teach you how to create a fragment shader and how it work. You simply need to know that the code contained in your main function will be called once for each pixel to create on the texture. In this main function, you only know what are the coordinates of the current pixel in the final texture.
 
 Here is a simple code which is setting all pixels to a specific gray.
-    
+```    
     #ifdef GL_ES
     precision highp float;
     #endif
@@ -133,10 +142,10 @@ Here is a simple code which is setting all pixels to a specific gray.
     	vec3 color = vec3(0.9, 0.9, 0.9);
     	gl_FragColor = vec4(color, 1.0);
     }
-
+```
 Gl_FragColor is the variable in which you put the color object you want the pixel to be.
 Here is a more complex example using 2 samplers and mixing their color equally. 
-
+```
     #ifdef GL_ES
     precision highp float;
     #endif
@@ -151,13 +160,13 @@ Here is a more complex example using 2 samplers and mixing their color equally.
     	vec3 color = mix(texture2D(dirt, vUV).xyz, texture2D(grass, vUV).xyz, 0.5);
     	gl_FragColor = vec4(color, 1.0);
     }
-
+```
 Obviously creating a more random texture is a bit more complex.
 
 ## Using a custom procedural texture ##
 
 To use this custom texture, you need to make your folder available to your babylonJS html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
 The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. BabylonJS will automatically read the config.json and custom.fragment.fx files and load everything for you.
-
+```
     var texture = new BABYLON.CustomProceduralTexture("texture", "./pathtotexture", 1024, scene);
-
+```
