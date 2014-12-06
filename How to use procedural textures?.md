@@ -82,7 +82,7 @@ All standard procedural textures can be used the same way but they have differen
 	- **herb1**, **herb2** and **herb3** are the 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to
 	- **dirt** is a color which is randomly mixed with the herb
 	- **ground** is the base color for the ground
-- **Road**
+- **RoadProceduralTexture**
 	- **macadamColor** is the color for the road
 
 ## Creating and using custom texture ##
