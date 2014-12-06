@@ -79,11 +79,11 @@ All standard procedural textures can be used the same way but they have differen
 	- **shift** controls the direction of the flames
 	- **fireColors** is an array of 6 **BABYLON.Color3** defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
 - **GrassProceduralTexture**
-	- **herb1**, **herb2** and **herb3** are the 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to
-	- **dirt** is a color which is randomly mixed with the herb
-	- **ground** is the base color for the ground
+	- **grassColor** is an array of 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to
+	- **dirtColor** is a color which is randomly mixed with the grass
+	- **groundColor** is the base color for the ground
 - **RoadProceduralTexture**
-	- **macadamColor** is the color for the road
+	- **roadColor** is the color for the road
 
 ## Creating and using custom texture ##
 To create a custom procedural texture you need to create a folder containing at least 2 files:
