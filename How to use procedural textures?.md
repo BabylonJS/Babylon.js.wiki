@@ -53,37 +53,37 @@ You are almost set! All you need to do now is to associate the texture to the ma
 
 You can optionally change properties :
 
+- **texture.woodColor = new BABYLON.Color3(0.49, 0.25, 0);** to modify the color of the wood in the texture
+- **texture.ampScale = new BABYLON.Vector2(1.0, 1.0);** to change the waves amplitude in the wood 
 
-- **woodColor** to modify the color of the wood in the texture
-
-
-- **ampScale** to change the waves amplitude in the wood 
-
-## Other standard procedural textures ##
+## All standard procedural textures ##
 
 All standard procedural textures can be used the same way but they have different properties.
 
+- **WoodProceduralTexture**
+	- **woodColor** to modify the color of the wood in the texture (BABYLON.Color3)
+	- **ampScale** to change the waves amplitude in the wood (BABYLON.Vector2)
 - **MarbleProceduralTexture**
-	- **numberOfTilesHeight** controls the number of tiles in height
-	- **numberOfTilesWidth** controls the number of tiles in width
-	- **jointColor** changes the color for the joint between tiles
-	- **marbleColor** changes the color for the tile itself
+	- **numberOfTilesHeight** controls the number of tiles in height (Int)
+	- **numberOfTilesWidth** controls the number of tiles in width (Int)
+	- **jointColor** changes the color for the joint between tiles (BABYLON.Color3)
+	- **marbleColor** changes the color for the tile itself (BABYLON.Color3)
 - **BrickProceduralTexture**
-	- **numberOfBricksHeight** controls the number of bricks in height
-	- **numberOfBricksWidth** controls the number of bricks in width
-	- **jointColor** changes the color for the joint between bricks
-	- **brickColor** changes the color for the brick itself
+	- **numberOfBricksHeight** controls the number of bricks in height (Int)
+	- **numberOfBricksWidth** controls the number of bricks in width (Int)
+	- **jointColor** changes the color for the joint between bricks (BABYLON.Color3)
+	- **brickColor** changes the color for the brick itself (BABYLON.Color3)
 - **FireProceduralTexture**
-	- **time** can be set manually if autoGenerateTime is set to false. It is used inside the fire shader to animate it
-	- **speed** controls the speed of the flames
-	- **shift** controls the direction of the flames
+	- **time** can be set manually if autoGenerateTime is set to false. It is used inside the fire shader to animate it (Boolean)
+	- **speed** controls the speed of the flames (BABYLON.Vector2)
+	- **shift** controls the direction of the flames (BABYLON.Vector2)
 	- **fireColors** is an array of 6 **BABYLON.Color3** defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
 - **GrassProceduralTexture**
-	- **grassColor** is an array of 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to
-	- **dirtColor** is a color which is randomly mixed with the grass
-	- **groundColor** is the base color for the ground
+	- **grassColor** is an array of 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to (Color3)
+	- **dirtColor** is a color which is randomly mixed with the grass (BABYLON.Color3)
+	- **groundColor** is the base color for the ground (BABYLON.Color3)
 - **RoadProceduralTexture**
-	- **roadColor** is the color for the road
+	- **roadColor** is the color for the road (BABYLON.Color3)
 
 ## Creating and using custom texture ##
 To create a custom procedural texture you need to create a folder containing at least 2 files:
