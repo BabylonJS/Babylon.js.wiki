@@ -53,37 +53,39 @@ You are almost set! All you need to do now is to associate the texture to the ma
 
 You can optionally change properties :
 
-- **texture.woodColor = new BABYLON.Color3(0.49, 0.25, 0);** to modify the color of the wood in the texture
-- **texture.ampScale = new BABYLON.Vector2(1.0, 1.0);** to change the waves amplitude in the wood 
+```
+    texture.woodColor = new BABYLON.Color3(0.49, 0.25, 0);
+    texture.ampScale = new BABYLON.Vector2(1.0, 1.0);
+```
 
 ## All standard procedural textures ##
 
 All standard procedural textures can be used the same way but they have different properties.
 
 - **WoodProceduralTexture**
-	- **woodColor** to modify the color of the wood in the texture (BABYLON.Color3)
-	- **ampScale** to change the waves amplitude in the wood (BABYLON.Vector2)
+	- **woodColor** to modify the color of the wood in the texture (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **ampScale** to change the waves amplitude in the wood (_**BABYLON.Vector2**_)
 - **MarbleProceduralTexture**
-	- **numberOfTilesHeight** controls the number of tiles in height (Int)
-	- **numberOfTilesWidth** controls the number of tiles in width (Int)
-	- **jointColor** changes the color for the joint between tiles (BABYLON.Color3)
-	- **marbleColor** changes the color for the tile itself (BABYLON.Color3)
+	- **numberOfTilesHeight** controls the number of tiles in height (_**Int**_)
+	- **numberOfTilesWidth** controls the number of tiles in width (_**Int**_)
+	- **jointColor** changes the color for the joint between tiles (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **marbleColor** changes the color for the tile itself (_**BABYLON.Color3 or BABYLON.Color4**_)
 - **BrickProceduralTexture**
-	- **numberOfBricksHeight** controls the number of bricks in height (Int)
-	- **numberOfBricksWidth** controls the number of bricks in width (Int)
-	- **jointColor** changes the color for the joint between bricks (BABYLON.Color3)
-	- **brickColor** changes the color for the brick itself (BABYLON.Color3)
+	- **numberOfBricksHeight** controls the number of bricks in height (_**Int**_)
+	- **numberOfBricksWidth** controls the number of bricks in width (_**Int**_)
+	- **jointColor** changes the color for the joint between bricks (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **brickColor** changes the color for the brick itself (_**BABYLON.Color3 or BABYLON.Color4**_)
 - **FireProceduralTexture**
-	- **time** can be set manually if autoGenerateTime is set to false. It is used inside the fire shader to animate it (Boolean)
-	- **speed** controls the speed of the flames (BABYLON.Vector2)
-	- **shift** controls the direction of the flames (BABYLON.Vector2)
-	- **fireColors** is an array of 6 **BABYLON.Color3** defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
+	- **time** can be set manually if autoGenerateTime is set to false. It is used inside the fire shader to animate it (_**Boolean**_)
+	- **speed** controls the speed of the flames (_**BABYLON.Vector2**_)
+	- **shift** controls the direction of the flames (_**BABYLON.Vector2**_)
+	- **fireColors** is an array of 6 (_**BABYLON.Color3 or BABYLON.Color4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
 - **GrassProceduralTexture**
-	- **grassColor** is an array of 3 **BABYLON.Color3** for the grass. Should be green but you can create red grass if you want to (Color3)
-	- **dirtColor** is a color which is randomly mixed with the grass (BABYLON.Color3)
-	- **groundColor** is the base color for the ground (BABYLON.Color3)
+	- **grassColor** is an array of 3 (_**BABYLON.Color3 or BABYLON.Color4**_) for the grass. Should be green but you can create red grass if you want to (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **dirtColor** is a color which is randomly mixed with the grass (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **groundColor** is the base color for the ground (_**BABYLON.Color3 or BABYLON.Color4**_)
 - **RoadProceduralTexture**
-	- **roadColor** is the color for the road (BABYLON.Color3)
+	- **roadColor** is the color for the road (_**BABYLON.Color3 or BABYLON.Color4**_)
 
 ## Creating and using custom texture ##
 To create a custom procedural texture you need to create a folder containing at least 2 files:
