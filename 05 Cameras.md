@@ -176,7 +176,7 @@ Ok, let's create a GamepadCamera:
 var camera = new BABYLON.GamepadCamera("Camera", new BABYLON.Vector3(0, 15, -45), scene);
 ```
 
-Easy.  Many of the powerful properties and methods found on our familiar FreeCamera... are also found on our GamepadCamera.  Take notice of the ._angularSensibility_ and ._moveSensibility_ properties, similar to our DeviceOrientationCamera.  You can explore all the properties and methods available on the GamepadCamera... at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.GamepadCamera.html).
+Easy.  Many of the powerful properties and methods found on our familiar FreeCamera... are also found on our GamepadCamera.  Take notice of the ._angularSensibility_ and ._moveSensibility_ properties, similar to our DeviceOrientationCamera.  You can explore all the properties and methods available on the GamepadCamera... at [our API documentation site](http://www.sokrate.fr/documentation/babylonjs/BABYLON.GamepadCamera.html).
 
 ## Wrapping Up ##
 
