@@ -128,9 +128,119 @@ BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, e
 };
 ```
 
+**3 - Extended function in Animation.js**
+
+You can use an extended function to create a quick animation:
+
+```Javascript
+Animation.CreateAndStartAnimation = function(name, mesh, tartgetProperty, 
+									framePerSecond, totalFrame, from, to, loopMode);
+```
+
+T be able to use this function, you need to know that :
+- Your animation will have predefined key frames (Only 2 keyframes are generated : **Start** and **End**)
+- The animation works only on **AbstractMesh** objects.
+- The animation is starting right after the method call.
+
+Here is a straightforward sample using the **CreateAndStartAnimation()** function :
+
+```Javascript
+BABYLON.Animation.CreateAndStartAnimation('boxscale', box1, 'scaling.x', 30, 120, 1.0, 1.5);
+```
+Pretty straightforward ? :)
+
+**4 - Easing functions**
+
+You can add some behaviors to your animations, using easing functions. 
+If you want more informations about easing functions, here are some useful links : 
+- [MSDN Easing functions documentation](http://msdn.microsoft.com/en-us/library/ee308751.aspx)
+- [Easing functions cheat sheet](http://easings.net/fr)
+
+All those easing functions are implemented in BABYLON allowing you to apply custom mathematical formulas to your animations.
+
+Here are the predefined easing functions you can use : 
+- ```BABYLON.CircleEase()```
+- ```BABYLON.BackEase(amplitude)```
+- ```BABYLON.BounceEase(bounces, bounciness)```
+- ```BABYLON.CubicEase()```
+- ```BABYLON.ElasticEase(oscillations, springiness)```
+- ```BABYLON.ExponentialEase(exponent)```
+- ```BABYLON.PowerEase(power)```
+- ```BABYLON.QuadraticEase()```
+- ```BABYLON.QuarticEase()```
+- ```BABYLON.QuinticEase()```
+- ```BABYLON.SineEase()```
+
+You can use the **EasingMode** property to alter how the easing function behaves, that is, change how the animation interpolates. 
+There are three possible values you can give for EasingMode: 
+- ```BABYLON.EasingFunction.EASINGMODE_EASEIN``` : Interpolation follows the mathematical formula associated with the easing function.
+- ```BABYLON.EasingFunction.EASINGMODE_EASEOUT``` : Interpolation follows 100% interpolation minus the output of the formula associated with the easing function.
+- ```BABYLON.EasingFunction.EASINGMODE_EASEINOUT``` : Interpolation uses EaseIn for the first half of the animation and EaseOut for the second half.
+
+Here is a straightforward sample to animate a torus within a ```CirleEase``` easing function :
+
+```Javascript
+//Create a Vector3 animation at 30 FPS
+var animationTorus = new BABYLON.Animation("torusEasingAnimation", "position", 30, 
+				     BABYLON.Animation.ANIMATIONTYPE_VECTOR3, BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
+
+// the torus destination position
+var nextPos = torus.position.add(new BABYLON.Vector3(-80, 0, 0));
+
+// Animation keys
+var keysTorus = [];
+keysTorus.push({ frame: 0, value: torus.position });
+keysTorus.push({ frame: 120, value: nextPos });
+animationTorus.setKeys(keysTorus);
+
+// Creating an easing function
+var easingFunction = new BABYLON.CircleEase();
+
+// For each easing function, you can choose beetween EASEIN (default), EASEOUT, EASEINOUT
+easingFunction.setEasingMode(BABYLON.EasingFunction.EASINGMODE_EASEINOUT);
+
+// Adding the easing function to the animation
+animationTorus.setEasingFunction(easingFunction);
+
+// Adding animation to my torus animations collection
+torus.animations.push(animationTorus);
+
+//Finally, launch animations on torus, from key 0 to key 120 with loop activated
+scene.beginAnimation(torus, 0, 120, true);
+```
+
+You can play with bezier curve algorithm too, using the **BezierCurveEase(x1, y1, x2, y2)** function. 
+For purpose, here is a good reference to create your curve algorithm : [http://cubic-bezier.com](http://cubic-bezier.com)
+
+Here is a pretty cool implementation using the bezier curve algorithm :
+
+![](http://www.dotmim.com/sitefiles/babylon/bezier.jpg)
+
+```Javascript
+var bezierEase = new BABYLON.BezierCurveEase(0.32, -0.73, 0.69, 1.59);
+```
+
+Finally, you can extend the **EasingFunction** base function to create your own easing function, like this :
+
+```Javascript
+var FunnyEase = (function (_super) {
+    __extends(FunnyEase, _super);
+    function FunnyEase() {
+        _super.apply(this, arguments);
+    }
+    FunnyEase.prototype.easeInCore = function (gradient) {
+        // Here is the core method you should change to make your own Easing Function
+        // Gradient is the percent of value change
+        return Math.pow(Math.pow(gradient, 4), gradient);
+
+    };
+    return FunnyEase;
+})(BABYLON.EasingFunction);
+```
+You will find a complete demonstration of the easing functions behaviors, in the playground : [Easing function playground](http://www.babylonjs-playground.com/?20)
 
 
-**3 - Complex animation**
+**5 - Complex animation**
 
 The complex animation lets you choose everything at each frame of the animation (each tick). The code computed at run time must be located in this function:
 ```javascript
@@ -141,7 +251,7 @@ scene.registerBeforeRender(function () {
 
 This function can be very useful for complex animation like games, where characters have to move depending on many parameters.
 
-Don’t hesitate to combine these two types of animations. If well done, it’s very powerful.
+Don’t hesitate to combine all those types of animations. If well done, it’s very powerful.
 
 Don't forget to [visit our API documentation](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Animation.html) in order to learn more about the [**Babylon.js Animation**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.Animation.html) class.
 
