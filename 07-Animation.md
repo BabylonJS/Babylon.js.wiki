@@ -128,7 +128,7 @@ BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, e
 };
 ```
 
-**3 - Extended function in Animation.js**
+**3 - Helper function**
 
 You can use an extended function to create a quick animation:
 
@@ -137,7 +137,7 @@ Animation.CreateAndStartAnimation = function(name, mesh, tartgetProperty,
 									framePerSecond, totalFrame, from, to, loopMode);
 ```
 
-T be able to use this function, you need to know that :
+To be able to use this function, you need to know that :
 - Your animation will have predefined key frames (Only 2 keyframes are generated : **Start** and **End**)
 - The animation works only on **AbstractMesh** objects.
 - The animation is starting right after the method call.
