@@ -7,14 +7,16 @@ To use actions, you have to attach an `BABYLON.ActionManager` to a mesh or to yo
 `mesh.actionManager = new BABYLON.ActionManager(scene);`
 
 Once the ActionManager is created, you can start registering actions:
-```
+
+```javascript
 mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))
 ```
 
 For instance this action will animate the `light.diffuse` property to black in 1000ms when the user picks the mesh.
 
 You can also chain actions:
-```
+
+```javascript
 mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.ActionManager.OnPickTrigger, light, "diffuse", BABYLON.Color3.Black(), 1000))
         .then(new BABYLON.SetValueAction(BABYLON.ActionManager.NothingTrigger, mesh.material, "wireframe", false))
 ```
@@ -22,7 +24,8 @@ mesh.actionManager.registerAction(new BABYLON.InterpolateValueAction(BABYLON.Act
 In this case, the first click will animate the `light.diffuse` property, the second click will set `mesh.material` to false. The third one will start again and will animate the `light.diffuse` property and so on...
 
 Finally, you can add a condition to your actions. In this case, actions are launched when the trigger is fired if the condition is true:
-```
+
+```javascript
 var condition1 = new BABYLON.PredicateCondition(sphere.actionManager, function () {
     return light1.diffuse.equals(BABYLON.Color3.Red());
 });
@@ -46,10 +49,9 @@ The following list defines triggers associated with meshes:
 * `BABYLON.ActionManager.OnIntersectionExitTrigger`: Raised when the mesh is no more in intersection with another mesh. Raised just once
 
 For intersection triggers, you have to specify the "other" mesh with the following code:
-```
-mesh.actionManager.registerAction(new BABYLON.SetValueAction(
-        { trigger: BABYLON.ActionManager.OnIntersectionEnterTrigger, parameter: otherMesh }, 
-        mesh, "scaling", new BABYLON.Vector3(1.2, 1.2, 1.2)));
+
+```javascript
+mesh.actionManager.registerAction(new BABYLON.SetValueAction({ trigger: BABYLON.ActionManager.OnIntersectionEnterTrigger, parameter: otherMesh }, mesh, "scaling", new BABYLON.Vector3(1.2, 1.2, 1.2)));
 ```
 
 The following list defines triggers associated with scene:
@@ -58,15 +60,15 @@ The following list defines triggers associated with scene:
 * `BABYLON.ActionManager.OnKeyUpTrigger`: Raised when a key is released.
 
 For OnKeyUpTrigger and OnKeyDownTrigger triggers, you can filter events based on a key, either in your code or with a parameter:
-```
+
+```javascript
 scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(BABYLON.ActionManager.OnKeyUpTrigger, function (evt) {
    if (evt.sourceEvent.key == "r") {
        ...
    }
 }));
 
-scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction(
-  { trigger: BABYLON.ActionManager.OnKeyUpTrigger, parameter: "r" },
+scene.actionManager.registerAction(new BABYLON.ExecuteCodeAction({ trigger: BABYLON.ActionManager.OnKeyUpTrigger, parameter: "r" },
   function () {
             ...
   }));
