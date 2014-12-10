@@ -27,12 +27,7 @@ function createScene() {
 Our goal: move this “box1”. First, create our Animation object:
 
 ```javascript
-var animationBox = new BABYLON.Animation(
-"myAnimation",
-"scaling.x",
-30,
-BABYLON.Animation.ANIMATIONTYPE_FLOAT,
-BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
+var animationBox = new BABYLON.Animation("myAnimation", "scaling.x", 30, BABYLON.Animation.ANIMATIONTYPE_FLOAT, BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
 ```
 
 Much information is in the parameters:
@@ -93,6 +88,7 @@ box1.animations.push(animationBox);
 ```
 
 Finally, you can launch your animation in one line of code, at any time in your application:
+
 ```javascript
 scene.beginAnimation(box1, 0, 100, true);
 ```
@@ -114,7 +110,7 @@ Each Animation has a property called ```currentFrame``` that indicates the curre
 
 For advanced keyframe animation, you can also define the functions used to interpolate (transition) between keys. By default these functions are the following:
 
-```
+```javascript
 BABYLON.Animation.prototype.floatInterpolateFunction = function (startValue, endValue, gradient) {
     return startValue + (endValue - startValue) * gradient;
 };
@@ -133,8 +129,7 @@ BABYLON.Animation.prototype.vector3InterpolateFunction = function (startValue, e
 You can use an extended function to create a quick animation:
 
 ```Javascript
-Animation.CreateAndStartAnimation = function(name, mesh, tartgetProperty, 
-									framePerSecond, totalFrame, from, to, loopMode);
+Animation.CreateAndStartAnimation = function(name, mesh, tartgetProperty, framePerSecond, totalFrame, from, to, loopMode);
 ```
 
 To be able to use this function, you need to know that :
@@ -181,8 +176,7 @@ Here is a straightforward sample to animate a torus within a ```CirleEase``` eas
 
 ```Javascript
 //Create a Vector3 animation at 30 FPS
-var animationTorus = new BABYLON.Animation("torusEasingAnimation", "position", 30, 
-				     BABYLON.Animation.ANIMATIONTYPE_VECTOR3, BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
+var animationTorus = new BABYLON.Animation("torusEasingAnimation", "position", 30,  BABYLON.Animation.ANIMATIONTYPE_VECTOR3, BABYLON.Animation.ANIMATIONLOOPMODE_CYCLE);
 
 // the torus destination position
 var nextPos = torus.position.add(new BABYLON.Vector3(-80, 0, 0));
