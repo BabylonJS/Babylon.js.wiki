@@ -33,7 +33,8 @@ For implementation details, you can refer to cannon.js plugin: https://github.co
 
 # Using your plugin
 When you launch the physics simulation, you can add a new parameter to ```enablePhysics``` function to indicate which plugin to use:
-```
+
+```javascript
 scene.enablePhysics(null, new BABYLON.CannonJSPlugin());
 ```
 
