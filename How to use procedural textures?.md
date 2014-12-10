@@ -186,6 +186,24 @@ To use this shader, you just have to create a CustomProceduralTexture and put th
 ```
 var customProcText = new BABYLON.CustomProceduralTexture("customtext", "Lines", 1024, scene);
 ```
+Finally you can also use Dom Elements to store your shader. You just have to create a script tag in your HTML file like this:
+```
+<script type="application/pixelShader" id="LinesPixelShader">
+        #ifdef GL_ES
+        precision highp float;
+        #endif
+        varying vec2 vUV; 
+        void main(void) {
+             gl_FragColor = vec4(vUV.x,vUV.y,-vUV.x, 1.0);
+        }
+</script>
+```
+To use you just have to create a simple object containing one property which is named fragmentElement and contains the id identifying the script DOM element.
+
+```
+var linesShader = { fragmentElement: 'LinesPixelShader' };
+var customProcText = new BABYLON.CustomProceduralTexture("customtext", linesShader, 1024, scene);
+```
 
 ## Using a custom procedural texture ##
 
