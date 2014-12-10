@@ -43,7 +43,8 @@ CSS classes are added to HTML elements (by writing them directly in the HTML cod
 HTML elements can have several CSS classes in their ```class``` attribute and the same CSS class can be used on different HTML elements. CSS classes, just like tags on forums, can then be used to categorize HTML elements. Thus, a same style (background, font, color...) can easily be applied to a group of HTML elements identified by a CSS class (or a list of CSS classes). 
 
 _Style for all HTML elements of the page having the "center" class on them (to find elements with a specific class, write a period character, followed by the name of the class)_
-```
+
+```css
 .center
 {
     text-align: center;
@@ -53,7 +54,7 @@ _Style for all HTML elements of the page having the "center" class on them (to f
 
 Thanks to javascript, you can even retrieve all these elements and then do further javascript operations on them (jQuery plugins largely use CSS classes).
 
-```
+```javascript
 var elements = document.getElementsByClassName(".center");
 ```
 
@@ -73,7 +74,7 @@ The concept was expanded to allow the adding of tags on any javascript object (n
 
 The use of tags for a javascript object can be enabled/disabled like this (javascript code):
 
-```
+```javascript
 var myJSObj = {};
 // enable tags for myJSObj
 BABYLON.Tags.EnableFor(myJSObj);
@@ -94,7 +95,7 @@ Those functions are proxies of static methods of ```Tags``` (```HasTags```, ```A
 
 Remark: Tags.AddTagsTo enables tags for the object if needed
 
-```
+```javascript
 var myJSObj1 = {};
 // enable tags for myJSObj1 
 BABYLON.Tags.EnableFor(myJSObj);// => addTags is available on myJSObj1
@@ -112,7 +113,7 @@ Tags query:
 
 Full example:
 
-```
+```javascript
 var myJSObj1 = {};
 BABYLON.Tags.AddTagsTo(myJSObj1, "tag1 tag2");
 
@@ -176,7 +177,7 @@ BABYLON.Tags.MatchesQuery(myJSObj4); // true
 
 Since it's possible to use tags on any javascript object and since meshes are javascript objects, it's possible to add tags on them and to retrieve them according to a tags query.
 
-```
+```javascript
 var meshes = myScene.getMeshesByTags("tag1 && (tag2 || tag4 || !tag5)) || !(!tag1) && !!!tag5");
 ```
 
@@ -188,18 +189,15 @@ It's up to you!
 
 You can use them to retrieve all the meshes that should be lighted by the light "light1":
 
-```
+```javascript
 var meshesToLightByLight1 = myScene.getMeshesByTags("mustBeLightedByLight1");
 ```
 
 or make some green ghosts appear when you want:
 
-```
+```javascript
 var ghosts = myScene.getMeshesByTags("ghost && green");
 
 for(var index=0; index < ghosts.length; index++) {
     ghosts[index].isVisible = true;
 }
-```
-
-or ...
