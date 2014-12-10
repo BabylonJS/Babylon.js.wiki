@@ -6,7 +6,7 @@ Babylon.js supports octrees through a class named ```BABYLON.Octree```. Dedicate
 # Optimizing meshes selection for rendering
 If your scene has a lot of meshes, it can be useful to create an octree to speed visible meshes selection (e.g. finding meshes the camera can see). To do so, just call this function:
 
-```
+```javascript
 var octree = scene.createOrUpdateSelectionOctree(capacity, maxDepth)
 ```
 
@@ -20,7 +20,7 @@ You can call the function each time you want to update your octree. This functio
 The main problem with octrees is that your meshes must be static. Indeed, an octree is not dynamic which means that it cannot take into account a meshes's movement. 
 If you want to have dynamic meshes while keeping your octree, you can just register a mesh as dynamic like this:
 
-```
+```javascript
 octree.dynamicContent.push(mesh)
 ```
 
@@ -31,7 +31,7 @@ Computing collisions or clicking-on complex meshes (more than 10k vertices for i
 
 Then you can optimize the selection of submeshes for collisions or picking by creating an octree on the mesh for its submeshes:
 
-```
+```javascript
 mesh.createOrUpdateSubmeshesOctree(capacity, maxDepth)
 ```
 
