@@ -1,11 +1,8 @@
 In classic texturing, we use an 2D images. It is a picture that has been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game and you are creating a dwarf pub where there are multiple big old school wood tables. With classic manual texturing you have 3 choices:
 
-
 - Creating only one texture and using it on all the tables (but every table are going to look the same)
 
-
 - Creating a pool of some different wood textures and apply them randomly to each table
-
 
 - Creating one texture for each table to be sure they all look different 
 No choice seems to be a good one.
@@ -15,9 +12,7 @@ Another main advantage of procedural textures is that they are written using a f
 
 Procedural textures can be generated:
 
-
 - Only once to create the texture which is put into cache
-
 
 - Every 1, 2, 3, or 4, or more frames to be able to create an animated texture (like fire)
 
@@ -27,33 +22,32 @@ Procedural textures can be generated:
 ## Using standard procedural textures ##
 Using a procedural texture is just the same as using a classic one. Let’s start with a simple mesh (a cylinder in this sample) and attach it to your scene:
 
-```
+```javascript
     var cylinder = BABYLON.Mesh.CreateCylinder("mycylinder", 7, 2, 2, 12, 1, scene);
 ```
 
 Then, you need to create a StandardMaterial:
 
-```
+```javascript
     var material = new BABYLON.StandardMaterial("material", scene);
-
 ```
 
 Now, create a WoodProceduralTexture object for which you need to pass a name, the size of the generated texture and the scene.
 
-```
+```javascript
     var texture = new BABYLON.WoodProceduralTexture("texture", 1024, scene);
 ````
 
 You are almost set! All you need to do now is to associate the texture to the material as a diffuseTexture for instance (you could use which type of texture you want) and then apply the material to the mesh.
 
-```
+```javascript
     material.diffuseTexture = texture;
     cylinder.material = material;
 ```
 
 You can optionally change properties :
 
-```
+```javascript
     texture.woodColor = new BABYLON.Color3(0.49, 0.25, 0);
     texture.ampScale = new BABYLON.Vector2(1.0, 1.0);
 ```
@@ -98,6 +92,7 @@ To create a custom procedural texture you need to create a folder containing at 
 
 The config file is a Javascript Simple Object Notation file containing 4 elements. Here is an example:
 
+```javascript
     {
 	    "animate": false,
 	    "refreshrate": 0,
@@ -119,6 +114,7 @@ The config file is a Javascript Simple Object Notation file containing 4 element
 		    }
 	    ]
     }
+```
 
 The **animate** property indicates if a time value should be created and increased each time the fragment shader code is executed.
 
@@ -137,7 +133,8 @@ They can be of type:
 The **custom.fragment.fx** file contains the GLSL code. The purpose of this wiki article is not to teach you how to create a fragment shader and how it work. You simply need to know that the code contained in your main function will be called once for each pixel to create on the texture. In this main function, you only know what are the coordinates of the current pixel in the final texture.
 
 Here is a simple code which is setting all pixels to a specific gray.
-```    
+
+```javascript   
     #ifdef GL_ES
     precision highp float;
     #endif
@@ -149,7 +146,8 @@ Here is a simple code which is setting all pixels to a specific gray.
 ```
 Gl_FragColor is the variable in which you put the color object you want the pixel to be.
 Here is a more complex example using 2 samplers and mixing their color equally. 
-```
+
+```javascript
     #ifdef GL_ES
     precision highp float;
     #endif
@@ -168,7 +166,7 @@ Here is a more complex example using 2 samplers and mixing their color equally.
 You can also use the ShaderStore to write a shader inline and use it in a CustomProceduralTexture.
 This can be done easily using the **BABYLON.Effect.ShaderStore** array : 
 
-```
+```javascript
 BABYLON.Effect.ShadersStore["LinesPixelShader"] =
        "#ifdef GL_ES\n" +
        "precision highp float;\n" +
@@ -183,11 +181,12 @@ Note that your shader name should be suffixed with **PixelShader** as the Proced
 
 To use this shader, you just have to create a CustomProceduralTexture and put the name of your shader in the store instead of the path to the files.
 
-```
+```javascript
 var customProcText = new BABYLON.CustomProceduralTexture("customtext", "Lines", 1024, scene);
 ```
 Finally you can also use **Dom Elements** to store your shader. You just have to create a script tag in your HTML file like this:
-```
+
+```javascript
 <script type="application/pixelShader" id="LinesPixelShader">
         #ifdef GL_ES
         precision highp float;
@@ -200,7 +199,7 @@ Finally you can also use **Dom Elements** to store your shader. You just have to
 ```
 To use it you just have to create a simple object containing one property which is named **fragmentElement** and contains the id identifying the script DOM element.
 
-```
+```javascript
 var linesShader = { fragmentElement: 'LinesPixelShader' };
 var customProcText = new BABYLON.CustomProceduralTexture("customtext", linesShader, 1024, scene);
 ```
@@ -209,6 +208,7 @@ var customProcText = new BABYLON.CustomProceduralTexture("customtext", linesShad
 
 To use this custom texture, you need to make your folder available to your babylon.js html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
 The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. Babylon.js will automatically read the config.json and custom.fragment.fx files and load everything for you.
-```
+
+```javascript
     var texture = new BABYLON.CustomProceduralTexture("texture", "./pathtotexture", 1024, scene);
 ```
