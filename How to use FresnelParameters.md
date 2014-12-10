@@ -15,12 +15,14 @@ A fresnel term is computed by the StandardMaterial in order to change the way a 
 For instance, you can simulate great glass or reflection effects by just using a simple fresnel. The fresnel will let you have more reflection on edges and not all on the center.
 
 To do so, just use this code:
-```
+
+```javascript
 material.reflectionFresnelParameters = new BABYLON.FresnelParameters();
 ```
 
 You can then control if the reflection is applied on the edges or on the center. For instance, if you want the reflection on the edges (by default), you can control it using the color properties:
-```
+
+```javascript
 material.reflectionFresnelParameters.leftColor = BABYLON.Color3.White();
 material.reflectionFresnelParameters.rightColor = BABYLON.Color3.Black();
 ```
@@ -28,7 +30,8 @@ material.reflectionFresnelParameters.rightColor = BABYLON.Color3.Black();
 ![](http://www.babylonjs.com/forumpics/fresnel01.jpg)
 
 Conversely, if you only want reflection in the center:
-```
+
+```javascript
 material.reflectionFresnelParameters.leftColor = BABYLON.Color3.Black();
 material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
 ```
@@ -42,7 +45,8 @@ _finalFresnelTerm = pow(**bias** + fresnelTerm, **power**)_
 By default, bias == 0 and power == 1
 
 For instance, the following code:
-```
+
+```javascript
 material.reflectionFresnelParameters = new BABYLON.FresnelParameters();
 material.reflectionFresnelParameters.leftColor = BABYLON.Color3.Black();
 material.reflectionFresnelParameters.rightColor = BABYLON.Color3.White();
@@ -63,7 +67,8 @@ A _FresnelParameter_ is defined by the following properties:
 * power to compute exponent applied to fresnel term
 
 Here is a simple example:
-```
+
+```javascript
 material.reflectionTexture = new BABYLON.CubeTexture("Scenes/Customs/skybox/TropicalSunnyDay", scene);
 material.diffuseColor = new BABYLON.Color3(0, 0, 0);
 material.emissiveColor = new BABYLON.Color3(0.5, 0.5, 0.5);
