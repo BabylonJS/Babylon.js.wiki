@@ -8,11 +8,13 @@ To enable offline support, the first thing you need to do is create a _**.manife
  
 Inside this **.manifest** file, insert the following piece of JSON:
 
+```javascript
 {
   "version" : 1,
   "enableSceneOffline" : true,
   "enableTexturesOffline" : true
 }
+```
 
 When you’re loading a scene using the Babylon engine, one of the first things it will try is loading this manifest file and checking this JSON description. If not found (404), it will directly load the resources from the web. If found, it will load the values. You can then change those values anytime, they will be verified every time the engine loads your scene. 
 
