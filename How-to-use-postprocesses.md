@@ -3,7 +3,8 @@ A postprocess is linked to a camera and can be part of a chain of postprocesses 
 
 # Base postprocess
 Every postprocess is based upon ```BABYLON.PostProcess``` which uses this constructor:
-```
+
+```javascript
 BABYLON.PostProcess = function (name, fragmentUrl, parameters, samplers, ratio, camera, samplingMode, engine, reusable)
 ```
 
@@ -29,35 +30,39 @@ The same instance can also be attached to multiple cameras.
 A camera has two methods:
 #### **attachPostProcess**
 
-```
+```javascript
 NUMBER function(PostProcess postProcess [,NUMBER atIndice])
 ```
 
 #### **detachPostProcess**
 
-```
+```javascript
 NUMBER function(PostProcess postProcess [,NUMBER[] atIndices])
 ```
 
 # Builtin postprocesses
 Babylon.js comes with a set of ready to use postprocesses.
 * Pass: Do nothing. Used to copy the framebuffer into a postprocess for further use
-```
+
+```javascript
 var postProcess = new BABYLON.PassPostProcess("Scene copy", 1.0, null, null, engine, true);
 ```
 
 * Black and white: apply a black and white effect:
-```
+
+```javascript
 var postProcess = new BABYLON.BlackAndWhitePostProcess("bandw", 1.0, null, null, engine, true);
 ```
 
 * Blur: apply a directional blur:
-```
+
+```javascript
 var postProcess = new BABYLON.BlurPostProcess("Horizontal blur", new BABYLON.Vector2(1.0, 0), blurWidth, 0.25, null, null, engine, true);
 ```
 
 * Convolution: apply a kernel matrix to every pixel:
-```
+
+```javascript
 var sepiaKernelMatrix = BABYLON.Matrix.FromValues(
                     0.393, 0.349, 0.272, 0,
                     0.769, 0.686, 0.534, 0,
@@ -68,16 +73,19 @@ var postProcess = new BABYLON.ConvolutionPostProcess("Sepia", sepiaKernelMatrix,
 ```
 
 * FXAA: apply a full screen antialiasing filter:
-```
+
+```javascript
 var postProcess = new BABYLON.FxaaPostProcess("fxaa", 1.0, null, null, engine, true);
 ```
 
 * Refraction: apply a refraction texture:
-```
+
+```javascript
 var postProcess = new BABYLON.RefractionPostProcess("Refraction", "refMap.jpg", new BABYLON.Color3(1.0, 1.0, 1.0), 0.5, 0.5, 1.0, null, null, engine, true);
 ```
 The constructor of this postprocess is the following:
-```
+
+```javascript
 BABYLON.RefractionPostProcess = function (name, refractionTextureUrl, color, depth, colorLevel, ratio, null, samplingMode, engine, reusable)
 ```
 _refractionTextureUrl_ is the URL of the refraction map. The luminance of every pixel is used to define the refraction level (white = min, black = max)
@@ -90,7 +98,8 @@ You can also develop your own postprocess using ```BABYLON.PostProcess``` object
 
 To do so, you need to create a .fragment.fx file, a shader-storing DOM node, or a ShaderStore entry where you will store the GLSL shader code used for every pixel of the screen:
 
-```GLSL
+```javascript
+GLSL
 #ifdef GL_ES
 precision mediump float;
 #endif
@@ -121,13 +130,15 @@ void main(void)
 	gl_FragColor = baseColor;
 }
 ```
+
 Your shader must define the following values:
 * Precision must be set to mediump
 * A varying vUV must be used to read texture coordinates
 * The first sampler must be named textureSampler
 
 Once you created your sampler, you can create a postprocess:
-```
+
+```javascript
 var postProcess = new BABYLON.PostProcess("Down sample", "./Scenes/Customs/postprocesses/downsample", ["screenSize", "highlightThreshold"], null, 0.25, null, BABYLON.Texture.BILINEAR_SAMPLINGMODE, engine, true);
 ```
 
@@ -145,7 +156,8 @@ You have to specify:
 (*Please see the link at the bottom of this document to learn more ways to store shader code.)
 
 You can set up things before the postprocess is applied by specifying a onApply function:
-```
+
+```javascript
 postProcess.onApply = function (effect) {
     effect.setFloat2("screenSize", postProcess1.width, postProcess1.height);
     effect.setFloat("highlightThreshold", 0.90);
@@ -153,13 +165,15 @@ postProcess.onApply = function (effect) {
 ```
 
 Please note that you can also use the output of a previous postprocess as the source for your own sampler:
-```
+
+```javascript
 effect.setTextureFromPostProcess("sceneSampler", postProcess0);
 ```
 
 # Chaining postprocesses
 You can chain postprocesses on a specific camera. They are processed using the creation order. For instance here is the code used to simulate a bloom effect:
-```
+
+```javascript
 var blurWidth = 1.0;
 
 var postProcess0 = new BABYLON.PassPostProcess("Scene copy", 1.0, camera);
