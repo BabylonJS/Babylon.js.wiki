@@ -118,7 +118,6 @@ So now, add this entire createScene function to your web page:
     return scene;
 
   };  // End of createScene function
-
 ```
 
 Yes, that is quite a function, but do not let it scare you.  You will learn more about the parameters and properties for lights, cameras, and built-in shapes... in the tutorials to come.  The main thing to know is that our createScene function has all requirements complete.  It contains:  
@@ -168,7 +167,8 @@ A near-exact duplicate of the createScene function used in this tutorial... can 
 
 ## Got Troubles? ##
 Here is what the entire web page should look like:
-```
+
+```html
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
