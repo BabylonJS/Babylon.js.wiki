@@ -4,12 +4,14 @@ The SceneOptimizer tool is designed to help you reach a specific framerate by gr
 
 # Basic usage
 The main function you have to know is ```BABYLON.SceneOptimizer.OptimizeAsync()```. You can call this function when you want to optimize your scene. The simplest call you can do is the following:
-```
+
+```javascript
 BABYLON.SceneOptimizer.OptimizeAsync(scene);
 ```
 
 You have to provide at least a scene. That previous code line is actually equivalent to this:
-```
+
+```javascript
 BABYLON.SceneOptimizer.OptimizeAsync(scene, BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed(), 
 function() {
    // On success
@@ -22,9 +24,12 @@ As you can see, you can provide success/fail callbacks and a set of options.
 A set of options contains a list of optimization to apply in a specific order. As soon as the target FPS is reached, the SceneOptimizer stops. There are different layers (or passes) that are applied one after another. The SceneOptimizer pauses between each layer to ensure a stable FPS, for measuring.
 
 By default, there are 3 sets available:
-* ```BABYLON.SceneOptimizerOptions.LowDegradationAllowed()```
-* ```BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed()```
-* ```BABYLON.SceneOptimizerOptions.HighDegradationAllowed()```
+
+```javascript
+BABYLON.SceneOptimizerOptions.LowDegradationAllowed()
+BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed()
+BABYLON.SceneOptimizerOptions.HighDegradationAllowed()
+```
 
 All these sets return a ```BABYLON.SceneOptimizerOptions``` object configured with progressive degradations.
 
@@ -62,7 +67,8 @@ Based on these optimizations, the basic sets are configured like this:
 
 # Advanced usage
 You can create your own set of options with the following code:
-```
+
+```javascript
 var result = new BABYLON.SceneOptimizerOptions(60, 2000);
 
 var priority = 0;
@@ -90,7 +96,8 @@ return result;
 ```
 
 You can also create your own optimization by creating your own object:
-```
+
+```javascript
 function mySceneOptimization(priority) {
   if (typeof priority === "undefined") { 
      priority = 0; 
