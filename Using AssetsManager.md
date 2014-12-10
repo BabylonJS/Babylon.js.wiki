@@ -6,15 +6,19 @@ This class can be used to import meshes into a scene or load text and binary fil
 
 To use it, you just have to instantiate it with a current scene:
 
-```var assetsManager = new BABYLON.AssetsManager(scene);```
+```javascript
+var assetsManager = new BABYLON.AssetsManager(scene);
+```
 
 Then you can add tasks to the manager:
 
-```var meshTask = assetsManager.addMeshTask("skull task", "", "./", "skull.babylon");```
+```javascript
+var meshTask = assetsManager.addMeshTask("skull task", "", "./", "skull.babylon");
+```
 
 Each task provides an ```onSuccess``` and an ```onError``` callback:
 
-```
+```javascript
 meshTask.onSuccess = function (task) {
     task.loadedMeshes[0].position = new BABYLON.Vector3(0, 0, 0);
 }
@@ -22,7 +26,7 @@ meshTask.onSuccess = function (task) {
 
 You can do the same thing but with text and binary files:
 
-```
+```javascript
 var textTask = assetsManager.addTextFileTask("text task", "msg.txt");
 textTask.onSuccess = function(task) {
     console.log(task.text);
@@ -35,7 +39,8 @@ binaryTask.onSuccess = function (task) {
 ```
 
 Images are also supported through imageTask:
-```
+
+```javascript
 var imageTask = assetsManager.addImageTask("image task", "img.jpg");
 imageTask.onSuccess = function(task) {
     console.log(task.image.width);
@@ -43,7 +48,8 @@ imageTask.onSuccess = function(task) {
 ```
 
 Textures can also be loaded, through textureTask:
-```
+
+```javascript
 var textureTask = assetsManager.addTextureTask("image task", "img.jpg");
 textureTask.onSuccess = function(task) {
     material.diffuseTexture = task.texture;
@@ -55,7 +61,7 @@ The manager itself provides three callbacks:
 * onTaskSuccess
 * onTaskError
 
-```
+```javascript
 assetsManager.onFinish = function (tasks) {
     engine.runRenderLoop(function () {
         scene.render();
