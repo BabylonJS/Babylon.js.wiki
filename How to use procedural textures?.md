@@ -76,7 +76,7 @@ All standard procedural textures can be used the same way but they have differen
 	- **jointColor** changes the color for the joint between bricks (_**BABYLON.Color3 or BABYLON.Color4**_)
 	- **brickColor** changes the color for the brick itself (_**BABYLON.Color3 or BABYLON.Color4**_)
 - **FireProceduralTexture**
-	- **time** can be set manually if autoGenerateTime is set to false. It is used inside the fire shader to animate it (_**Boolean**_)
+	- **time** can be set manually (float) if autoGenerateTime (boolean) is set to false. It is used inside the fire shader to animate it
 	- **speed** controls the speed of the flames (_**BABYLON.Vector2**_)
 	- **shift** controls the direction of the flames (_**BABYLON.Vector2**_)
 	- **fireColors** is an array of 6 (_**BABYLON.Color3 or BABYLON.Color4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
@@ -86,6 +86,9 @@ All standard procedural textures can be used the same way but they have differen
 	- **groundColor** is the base color for the ground (_**BABYLON.Color3 or BABYLON.Color4**_)
 - **RoadProceduralTexture**
 	- **roadColor** is the color for the road (_**BABYLON.Color3 or BABYLON.Color4**_)
+- **CloudProceduralTexture**
+	- **skyColor** is the color for the sky (_**BABYLON.Color3 or BABYLON.Color4**_)
+        - **cloudColor** is the color for the cloud (_**BABYLON.Color3 or BABYLON.Color4**_)
 
 ## Creating and using custom texture ##
 To create a custom procedural texture you need to create a folder containing at least 2 files:
@@ -155,14 +158,34 @@ Here is a more complex example using 2 samplers and mixing their color equally.
     varying vec2 vUV;
     
     uniform sampler2D grass;
-    uniform sampler2D grass;
+    uniform sampler2D dirt;
     
     void main(void) {
     	vec3 color = mix(texture2D(dirt, vUV).xyz, texture2D(grass, vUV).xyz, 0.5);
     	gl_FragColor = vec4(color, 1.0);
     }
 ```
-Obviously creating a more random texture is a bit more complex.
+You can also use the ShaderStore to write a shader inline and use it in a CustomProceduralTexture.
+This can be done easily using the **BABYLON.Effect.ShaderStore** array : 
+
+```
+BABYLON.Effect.ShadersStore["LinesPixelShader"] =
+       "#ifdef GL_ES\n" +
+       "precision highp float;\n" +
+       "#endif\n\n" +
+       "varying vec2 vUV; \n" +
+       "void main(void) {\n" +
+       "   gl_FragColor = vec4(vUV.x,vUV.y,-vUV.x, 1.0);\n" +
+       "}\n" +
+       "";
+```
+Note that your shader name should be suffixed with **PixelShader** as the Procedural Texture shader is always a pixel shader. Babylon.JS will automatically understand it is a pixel shader.
+
+To use this shader, you just have to create a CustomProceduralTexture and put the name of your shader in the store instead of the path to the files.
+
+```
+var customProcText = new BABYLON.CustomProceduralTexture("customtext", "Lines", 1024, scene);
+```
 
 ## Using a custom procedural texture ##
 
