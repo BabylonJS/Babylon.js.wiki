@@ -3,7 +3,7 @@ Babylon.js comes with an integrated support for level of detail.
 This feature allows you to specify different meshes based on distance to viewer.
 For instance, here is how to define 4 levels of details for a given mesh:
 
-```
+```javascript
 var knot00 = BABYLON.Mesh.CreateTorusKnot("knot0", 0.5, 0.2, 128, 64, 2, 3, scene);
 var knot01 = BABYLON.Mesh.CreateTorusKnot("knot1", 0.5, 0.2, 32, 16, 2, 3, scene);
 var knot02 = BABYLON.Mesh.CreateTorusKnot("knot2", 0.5, 0.2, 24, 12, 2, 3, scene);
@@ -24,7 +24,7 @@ When a mesh is used as a level of detail for another mesh, it is linked to it an
 
 You can remove a LOD level by using ```removeLODLevel```:
 
-```
+```javascript
 knot00.removeLODLevel(knot02);
 knot00.removeLODLevel(null);
 ```
@@ -32,7 +32,7 @@ knot00.removeLODLevel(null);
 ## Using LOD and instances
 By default, instances will use LOD defined on root mesh. You do not have to specify anything on instances:
 
-```
+```javascript
 var count = 3;
 var scale = 4;
 
