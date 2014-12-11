@@ -36,7 +36,7 @@ Now, create a WoodProceduralTexture object for which you need to pass a name, th
 
 ```javascript
     var texture = new BABYLON.WoodProceduralTexture("texture", 1024, scene);
-````
+```
 
 You are almost set! All you need to do now is to associate the texture to the material as a diffuseTexture for instance (you could use which type of texture you want) and then apply the material to the mesh.
 
@@ -57,34 +57,36 @@ You can optionally change properties :
 All standard procedural textures can be used the same way but they have different properties.
 
 - **WoodProceduralTexture**
-	- **woodColor** to modify the color of the wood in the texture (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **woodColor** to modify the color of the wood in the texture (_**BABYLON.Color3/4**_)
 	- **ampScale** to change the waves amplitude in the wood (_**BABYLON.Vector2**_)
 - **MarbleProceduralTexture**
 	- **numberOfTilesHeight** controls the number of tiles in height (_**Int**_)
 	- **numberOfTilesWidth** controls the number of tiles in width (_**Int**_)
-	- **jointColor** changes the color for the joint between tiles (_**BABYLON.Color3 or BABYLON.Color4**_)
-	- **marbleColor** changes the color for the tile itself (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **jointColor** changes the color for the joint between tiles (_**BABYLON.Color3/4**_)
+	- **marbleColor** changes the color for the tile itself (_**BABYLON.Color3/4**_)
 - **BrickProceduralTexture**
 	- **numberOfBricksHeight** controls the number of bricks in height (_**Int**_)
 	- **numberOfBricksWidth** controls the number of bricks in width (_**Int**_)
-	- **jointColor** changes the color for the joint between bricks (_**BABYLON.Color3 or BABYLON.Color4**_)
-	- **brickColor** changes the color for the brick itself (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **jointColor** changes the color for the joint between bricks (_**BABYLON.Color3/4**_)
+	- **brickColor** changes the color for the brick itself (_**BABYLON.Color3/4**_)
 - **FireProceduralTexture**
 	- **time** can be set manually (float) if autoGenerateTime (boolean) is set to false. It is used inside the fire shader to animate it
 	- **speed** controls the speed of the flames (_**BABYLON.Vector2**_)
 	- **shift** controls the direction of the flames (_**BABYLON.Vector2**_)
-	- **fireColors** is an array of 6 (_**BABYLON.Color3 or BABYLON.Color4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
+	- **fireColors** is an array of 6 (_**BABYLON.Color3/4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
 - **GrassProceduralTexture**
-	- **grassColor** is an array of 3 (_**BABYLON.Color3 or BABYLON.Color4**_) for the grass. Should be green but you can create red grass if you want to (_**BABYLON.Color3 or BABYLON.Color4**_)
-	- **dirtColor** is a color which is randomly mixed with the grass (_**BABYLON.Color3 or BABYLON.Color4**_)
-	- **groundColor** is the base color for the ground (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **grassColor** is an array of 3 (_**BABYLON.Color3/4**_) for the grass. Should be green but you can create red grass if you want to (_**BABYLON.Color3/4**_)
+	- **dirtColor** is a color which is randomly mixed with the grass (_**BABYLON.Color3/4**_)
+	- **groundColor** is the base color for the ground (_**BABYLON.Color3/4**_)
 - **RoadProceduralTexture**
-	- **roadColor** is the color for the road (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **roadColor** is the color for the road (_**BABYLON.Color3/4**_)
 - **CloudProceduralTexture**
-	- **skyColor** is the color for the sky (_**BABYLON.Color3 or BABYLON.Color4**_)
-        - **cloudColor** is the color for the cloud (_**BABYLON.Color3 or BABYLON.Color4**_)
+	- **skyColor** is the color for the sky (_**BABYLON.Color3/4**_)
+        - **cloudColor** is the color for the cloud (_**BABYLON.Color3/4**_)
 
 ## Creating and using custom texture ##
+
+## Creating a files-based custom procedural texture ##
 To create a custom procedural texture you need to create a folder containing at least 2 files:
 
 - config.json
@@ -163,6 +165,17 @@ Here is a more complex example using 2 samplers and mixing their color equally.
     	gl_FragColor = vec4(color, 1.0);
     }
 ```
+
+## Using a files-based custom procedural texture ##
+
+To use this custom texture, you need to make your folder available to your babylon.js html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
+The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. Babylon.js will automatically read the config.json and custom.fragment.fx files and load everything for you.
+
+```javascript
+    var texture = new BABYLON.CustomProceduralTexture("texture", "./pathtotexture", 1024, scene);
+```
+
+## Creating a ShaderStore procedural texture ##
 You can also use the ShaderStore to write a shader inline and use it in a CustomProceduralTexture.
 This can be done easily using the **BABYLON.Effect.ShaderStore** array : 
 
@@ -184,7 +197,8 @@ To use this shader, you just have to create a CustomProceduralTexture and put th
 ```javascript
 var customProcText = new BABYLON.CustomProceduralTexture("customtext", "Lines", 1024, scene);
 ```
-Finally you can also use **Dom Elements** to store your shader. You just have to create a script tag in your HTML file like this:
+## Creating DOM elements defined shader procedural texture ##
+Finally you can also use **DOM Elements** to store your shader. You just have to create a script tag in your HTML file like this:
 
 ```javascript
 <script type="application/pixelShader" id="LinesPixelShader">
@@ -204,11 +218,4 @@ var linesShader = { fragmentElement: 'LinesPixelShader' };
 var customProcText = new BABYLON.CustomProceduralTexture("customtext", linesShader, 1024, scene);
 ```
 
-## Using a custom procedural texture ##
-
-To use this custom texture, you need to make your folder available to your babylon.js html/javascript files and use a **CustomProceduralTexture** class instead of a standard one.
-The difference is only that you specify a new parameter which is the relative path to the folder containing the custom texture. Babylon.js will automatically read the config.json and custom.fragment.fx files and load everything for you.
-
-```javascript
-    var texture = new BABYLON.CustomProceduralTexture("texture", "./pathtotexture", 1024, scene);
-```
+**Note :** when using ShaderStore or DOM shader for custom procedural textures : the config.json file is not needed anymore and you can just use setFloat or setVector3 (and so on) and setTexture  on the CustomProceduralTexture to give values and Sampler2D to the shader code
