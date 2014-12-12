@@ -10,13 +10,12 @@ v2.0:
  * LOD system
  * Vertex color and vertex alpha from 3ds max 
  * Animations easing functions
- * Debug layer
+ * Debug layer (labels + Axis display)
 
 vNext++:
  * Generate incremental and binary format from 3dsmax
  * MeshExtruder
- * Morph targets
- * Axis display
+ * Morph targets 
  * Position paths
  * Sprites collisions
  * Continuous update of octrees using webworkers
