@@ -76,7 +76,6 @@ All standard procedural textures can be used the same way but they have differen
 	- **fireColors** is an array of 6 (_**BABYLON.Color3/4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
 - **GrassProceduralTexture**
 	- **grassColor** is an array of 3 (_**BABYLON.Color3/4**_) for the grass. Should be green but you can create red grass if you want to (_**BABYLON.Color3/4**_)
-	- **dirtColor** is a color which is randomly mixed with the grass (_**BABYLON.Color3/4**_)
 	- **groundColor** is the base color for the ground (_**BABYLON.Color3/4**_)
 - **RoadProceduralTexture**
 	- **roadColor** is the color for the road (_**BABYLON.Color3/4**_)
