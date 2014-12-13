@@ -307,6 +307,7 @@ A mesh is defined by the following JSON:
     "isEnabled": boolean,
     "pickable": boolean,
     "applyFog": boolean,
+    "alphaIndex": int,
     "checkCollisions": boolean,
     "billboardMode": int (0 = None, 1 = X, 2 = Y, 4 = Z, 7 = All),
     "receiveShadows": boolean,
