@@ -60,4 +60,4 @@ for (var x = -count; x <= count; x++) {
 }
 ```
 
-Try: Try: [LOD and instances playground](http://www.babylonjs-playground.com/#14ESWC)
+Try: [LOD and instances playground](http://www.babylonjs-playground.com/#14ESWC)
