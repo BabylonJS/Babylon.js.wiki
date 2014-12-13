@@ -29,6 +29,8 @@ knot00.removeLODLevel(knot02);
 knot00.removeLODLevel(null);
 ```
 
+Try: [LOD playground](http://www.babylonjs-playground.com/#QE7KM)
+
 ## Using LOD and instances
 By default, instances will use LOD defined on root mesh. You do not have to specify anything on instances:
 
@@ -52,9 +54,10 @@ for (var x = -count; x <= count; x++) {
     for (var y = -count; y <= count; y++) {
         for (var z = 5; z < 10; z++) {
             var knot = knot00.createInstance("knotI");
-
             knot.position = new BABYLON.Vector3(x * scale, y * scale, z * scale);
         }
     }
 }
 ```
+
+Try: Try: [LOD and instances playground](http://www.babylonjs-playground.com/#14ESWC)
