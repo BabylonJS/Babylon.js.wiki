@@ -49,6 +49,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [How to manipulate vertices in a mesh geometry](http://pixelcodr.com/tutos/trees/trees.html)
 1. [How to create a loading screen by creating a preloader](http://pixelcodr.com/tutos/preloader/preloader.html)
 1. [Create your first FPS with Babylon.js](http://pixelcodr.com/tutos/shooter/shooter.html)
+1. [Working with physics engine: Oimo.js](http://pixelcodr.com/tutos/physics/physics.html)
 
 ### More Advanced Features ###
 1. [How rotations and translations work](https://github.com/BabylonJS/Babylon.js/wiki/How-to-handle-rotations-and-translations)
