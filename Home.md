@@ -73,6 +73,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [How to use SceneOptimizer tool](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-SceneOptimizer-tool)
 1. [How to use LOD](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-level-of-details)
 1. [How to use procedural textures](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-procedural-textures%3F)
+1. [Using the debug layer](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-debug-layer)
 
 ### Misc. ###
 A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
