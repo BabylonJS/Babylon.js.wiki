@@ -10,9 +10,9 @@ This panel is designed to control display of all options.
 * Statistics, Logs, Meshes tree check-boxes allow you to enable/disable others panels
 * Bounding boxes check-box can be used to force the display of all bounding boxes
 * Clickable labels check-box can display a label for every node (Meshes, cameras and lights). These labels can be clicked to:
-** Display an overlay on meshes
-** Enable/disable lights
-** Switch to camera
+ * Display an overlay on meshes
+ * Enable/disable lights
+ * Switch to camera
 * Generate user marks check-box can be used with F12 tools to emit performance counters to UI Responsiveness profiler
 * Rendering mode can be used to switch between solid/wireframe/point modes
 * Texture channels can be used to turn specific textures off
