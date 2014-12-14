@@ -138,7 +138,7 @@ You can read information about the interfacing of Oculus Rift to Babylon.js by t
 **Note:**  The OculusCamera was once called The OculusOrientedCamera and it once used 6 parameters in its constructor, as the API documentation may still show.  The new OculusCamera has a simpler constructor, needing only name, position, and scene:
 
 ```javascript
-// OculusCamera >> Move in your scene with on-screen Virtual Joysticks
+// OculusCamera >> Move in your Oculus scene with on-screen Virtual Joysticks
 // Parameters : name, position, scene
 var camera = new BABYLON.OculusCamera("Camera", new BABYLON.Vector3(0, 20, -45), scene);
 ```
@@ -177,6 +177,40 @@ var camera = new BABYLON.GamepadCamera("Camera", new BABYLON.Vector3(0, 15, -45)
 ```
 
 Easy.  Many of the powerful properties and methods found on our familiar FreeCamera... are also found on our GamepadCamera.  Take notice of the ._angularSensibility_ and ._moveSensibility_ properties, similar to our DeviceOrientationCamera.  You can explore all the properties and methods available on the GamepadCamera... at [our API documentation site](http://www.sokrate.fr/documentation/babylonjs/BABYLON.GamepadCamera.html).
+
+
+
+*  **OculusGamepadCamera** - The [OculusGamepadCamera](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.oculusGamepadCamera.js) is yet to be documented.
+
+```javascript
+// OculusGamepadCamera >> Move in your Oculus scene with on-screen Virtual Joysticks
+// Parameters : name, position, scene
+var camera = new BABYLON.OculusGamepadCamera("Camera", new BABYLON.Vector3(0, 20, -45), scene);
+```
+The OculusGamepadCamera uses FreeCameras as its basis, so all of the properties and methods of FreeCamera... are also found on our OculusGamepadCamera. (verify this)  You can explore all of the properties and methods...  at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.OculusGamepadCamera.html).
+
+
+
+*  **VRDeviceOrientationCamera** - The [VRDeviceOrientationCamera](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.vrDeviceOrientationCamera.js) is yet to be documented.
+
+```javascript
+// VRDeviceOrientationCamera >> Move in your VR scene with device orientation
+// Parameters : name, position, scene
+    var camera = new BABYLON.VRDeviceOrientationCamera("VRDO", new BABYLON.Vector3(0, 1, -15), scene);
+```
+The VRDeviceOrientationCamera uses FreeCameras as its basis, so all of the properties and methods of FreeCamera... are also found on our VRDeviceOrientationCamera (verify this).  You can explore all of the properties and methods...  at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.VRDeviceOrientationCamera.html).
+
+
+*  **WebVRCamera** - The [WebVRCamera](https://github.com/BabylonJS/Babylon.js/blob/master/Babylon/Cameras/babylon.webVRCamera.js) is yet to be documented.
+
+```javascript
+// WebVRCamera >> Move in your VR scene
+// Parameters : name, position, scene
+    var camera = new BABYLON.WebVRCamera("WVR", new BABYLON.Vector3(0, 1, -15), scene);
+```
+The WebVRCamera uses FreeCameras as its basis, so all of the properties and methods of FreeCamera... are also found on our WebVRCamera (verify this).  You can explore all of the properties and methods...  at [**our API documentation site**](http://www.sokrate.fr/documentation/babylonjs/BABYLON.WebVRCamera.html).
+
+
 
 ## Wrapping Up ##
 
