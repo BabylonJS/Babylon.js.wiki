@@ -1,7 +1,11 @@
 The main goal of the debug layer is to provide a fully functional UI to help you debug a scene and find potential culprits.
 
 ## Using the UI
-You can display the debug layer by calling ```scene.debugLayer.show()```:
+You can display the debug layer by calling:
+
+```javascript
+scene.debugLayer.show();
+```
 
 ![Debug layer](http://www.babylonjs.com/forumpics/debuglayer.jpg)
 
@@ -28,10 +32,15 @@ The statistics panel gives you a global view of how specific engine parts are pe
 You can use the Logs panel to get log/warn/error message from the engine.
 
 ## Controlling the debug layer by code 
-The debug layer can be used without the UI as well. To do so, you just have to call it like this: ```scene.debugLayer.show(false)```
+The debug layer can be used without the UI as well. To do so, you just have to call it like this:
+
+```javascript
+scene.debugLayer.show(false);
+```
 
 You can then control when labels and axis should be displayed with the following code:
-```
+
+```javascript
 scene.debugLayer.shouldDisplayLabel = function (node) {
     return false;
 }
@@ -42,7 +51,8 @@ scene.debugLayer.shouldDisplayAxis = function (mesh) {
 ```
 
 You can even control the ratio used to determine axis size:
-```
+
+```javascript
 scene.debugLayer.axisRatio = 0.04; // 4% of canvas width
 ```
 
