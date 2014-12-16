@@ -34,7 +34,6 @@ The _ellipsoid_ property on babylon.js cameras is default to size (0.5, 1, 0.5),
 camera.ellipsoid = new BABYLON.Vector3(1, 1, 1);
 ```
 
-
 **3 - Apply collision**
 
 Once you have those previous settings completed, our final step is to declare that we are interested in sensing collisions in our scene:
@@ -46,6 +45,7 @@ camera.checkCollisions = true;
 ```
 
 And declare which meshes could be in collision with our camera:
+
 ```javascript
 ground.checkCollisions = true;
 box.checkCollisions = true;
@@ -57,16 +57,29 @@ Now, your camera is going to fall on the y-axis until it collides with the groun
 
 **4 - Object vs. object collision**
 
-You can also do the same thing with a mesh by playing with ```mesh.ellipsoid``` property and ```mesh.moveWithCollisions(velocity)``` function. This function will try to move the mesh according to given velocity and will check if there is no collision between current mesh and all meshes with checkCollisions activated.
+You can also do the same thing with a mesh by playing with _mesh.ellipsoid_ property and _mesh.moveWithCollisions(velocity)_ function. This function will try to move the mesh according to given velocity and will check if there is no collision between current mesh and all meshes with checkCollisions activated.
 
-You can also use ```mesh.ellipsoidOffset``` to move the ellipsoid on the mesh (By default the ellipsoid is centered on the mesh)
+You can also use _mesh.ellipsoidOffset_ to move the ellipsoid on the mesh (By default the ellipsoid is centered on the mesh)
+
+```javascript
+var velocity = new BABYLON.Vector3(parseFloat(Math.sin(parseFloat(character.rotation.y))) / 8, -0.7, parseFloat(Math.cos(parseFloat(character.rotation.y))) / 8);
+character.ellipsoid = new BABYLON.Vector3(0.5, 1.0, 0.5);
+character.ellipsoidOffset = new BABYLON.Vector3(0, 1.0, 0);
+character.moveWithCollisions(velocity);
+```
+
+Demo By dad72: [Move character with gravity and collision](http://www.castorengine.com/babylon/moveCharacter/)
 
 ## ArcRotateCamera
 The ArcRotateCamera can also check collisions but instead of sliding along obstacles, this camera won't move when a collision appends.
 
-To activate collisions, just call ```camera.checkCollisions = true```. You can define the collision radius with this code: ```camera.collisionRadius = new BABYLON.Vector3(0.5, 0.5, 0.5)```.
+To activate collisions, just call ```camera.checkCollisions = true```. You can define the collision radius with this code:
 
-You can play with the scene used in this tutorial... by visiting the Babylon.js [**playground demo**](http://www.babylonjs.com/playground/?9).
+```javascript
+camera.collisionRadius = new BABYLON.Vector3(0.5, 0.5, 0.5)
+```
+
+You can play with the scene used in this tutorial... by visiting the Babylon.js [**playground demo**](http://www.babylonjs-playground.com/#4HUQQ).
 
 ## Next step
 Great, now you can develop a real FPS game! But maybe you would like to know when a mesh is in collision with another mesh?  Good, because that is exactly the purpose of our [next tutorial](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions).
