@@ -15,7 +15,7 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [Animations](https://github.com/BabylonJS/Babylon.js/wiki/07-Animation)
 1. [Sprites](https://github.com/BabylonJS/Babylon.js/wiki/08-Sprites)
 1. [Cameras and mesh collisions](https://github.com/BabylonJS/Babylon.js/wiki/09-Cameras-and-mesh-collisions)
-1. [Object Collisions](https://github.com/BabylonJS/Babylon.js/wiki/10-Object-collisions)
+1. [Intersect object](https://github.com/BabylonJS/Babylon.js/wiki/10-Intersect-object)
 1. [Picking Collisions](https://github.com/BabylonJS/Babylon.js/wiki/11---Picking-collisions)
 1. [Particles](https://github.com/BabylonJS/Babylon.js/wiki/12-Particles)
 1. [Environment](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment)
