@@ -2,7 +2,6 @@ In dynamic scenes, objects are moving and interacting with each other. To get th
 
 In this example, we are going to discover how the collision system works:
 
-
 ![Collisions](http://www.babylonjs.com/tutorials/10 - Collisions Intersect/10.png)
 
 _Final result_
