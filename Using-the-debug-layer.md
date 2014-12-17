@@ -37,7 +37,11 @@ The debug layer can be used without the UI as well. To do so, you just have to c
 ```javascript
 scene.debugLayer.show(false);
 ```
+You can hide the interface with:
 
+```javascript
+scene.debugLayer.hide();
+```
 You can then control when labels and axis should be displayed with the following code:
 
 ```javascript
