@@ -60,4 +60,10 @@ You can even control the ratio used to determine axis size:
 scene.debugLayer.axisRatio = 0.04; // 4% of canvas width
 ```
 
+You can also control the UI by using CSS and target following IDs:
+* DebugLayerStats
+* DebugLayerTree
+* DebugLayerLogs
+* DebugLayerOptions
+
 Feel free to test it on the [playground](http://www.babylonjs-playground.com/#1IG874)
