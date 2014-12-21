@@ -1,14 +1,15 @@
 Here are the next updates we will *probably* add to babylon.js:
 
 v2.0:
- * Support for camera type for 3dsmax exporter
+ * Support for camera type for 3ds max exporter
+ * Support biped for 3ds max exporter
+ * Support physics for 3ds max exporter
+ * Vertex color and vertex alpha from 3ds max
  * ProceduralTexture
- * WebAudio support
- * Support physics for 3dsmax exporter
+ * WebAudio support 
  * SceneOptimizer
  * Unity3D exporter
- * LOD system
- * Vertex color and vertex alpha from 3ds max 
+ * LOD system  
  * Animations easing functions
  * Debug layer (labels + Axis display)
 
