@@ -1,3 +1,5 @@
+**From version 2.0 of babylonJS**
+
 In classic texturing, we use 2D images, often pictures that have been shaped specifically to match an object. Let’s imagine you are creating a medieval fantasy game, working on a dwarf pub, where there are multiple, big, "old school" wooden tables. With classic 2D texturing, you have 3 choices:
 
 - Create a single texture and use it on all of the tables (but every table is going to look the same)
