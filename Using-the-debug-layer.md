@@ -1,5 +1,3 @@
-**From version 2.0 of babylonJS**
-
 The main goal of the debug layer is to provide a fully functional UI to help you debug a scene and find potential culprits.
 
 ## Using the UI
