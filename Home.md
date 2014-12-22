@@ -1,9 +1,7 @@
-Welcome to the Babylon.js wiki!
+#  Welcome to the BabylonJS wiki!
 
-
-First of all, please use the [official forum](http://www.html5gamedevs.com/forum/16-babylonjs) for your questions/thoughts: http://www.html5gamedevs.com/forum/16-babylonjs
-
-To discover what Babylon.js is, please read this blog post: [**Introducing Babylon.js**](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
+* First of all, please use the [official forum](http://www.html5gamedevs.com/forum/16-babylonjs) for your questions/thoughts.
+* To discover what Babylon.js is, please read this blog post: [Introducing Babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
 
 ### The Playpen - Basic Tutorials with Playground Demos ###
 1. [Create a Basic Scene](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene)
@@ -76,17 +74,10 @@ To discover what Babylon.js is, please read this blog post: [**Introducing Babyl
 1. [Using the debug layer](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-debug-layer)
 
 ### Misc. ###
-A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
-
-Learn about our handy on-line Playground [here](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground).
-
-Here is some information about [building your own mini-fied version of Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Creating-the-minified-version).
-
-
-The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender).
-
-If you are interested in the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format).
-
-If you want to contribute code, please read the [naming conventions](https://github.com/BabylonJS/Babylon.js/wiki/Naming-convention).
-
-Finally, you can discover what we plan to add to Babylon.js on our [roadmap](https://github.com/BabylonJS/Babylon.js/wiki/Roadmap).
+* A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
+* Learn about our handy on-line Playground [here](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground).
+* Here is some information about [building your own mini-fied version of Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Creating-the-minified-version).
+* The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender).
+* If you are interested in the .babylon file format, you can find a description [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-file-format).
+* If you want to contribute code, please read the [naming conventions](https://github.com/BabylonJS/Babylon.js/wiki/Naming-convention).
+* Finally, you can discover what we plan to add to Babylon.js on our [roadmap](https://github.com/BabylonJS/Babylon.js/wiki/Roadmap).
