@@ -1,5 +1,3 @@
-**From version 2.0 of babylonJS**
-
 Babylon.js comes with an integrated support for level of detail.
 
 This feature allows you to specify different meshes based on distance to viewer.
