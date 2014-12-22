@@ -189,4 +189,4 @@ This section of the tutorial is under construction.  We will have much more to s
 ## Next step
 ParticleSystems are very powerful and versatile tools that can help bring realness and movement to your scenes. Don’t hesitate to use them as they are not resource-intensive.
 
-Stay with us, because we are going to learn a new, very interesting thing: [loading your scene from Blender](https://github.com/BabylonJS/Babylon.js/wiki/13-Blender).
+Stay with us, because we are going to learn a new, very interesting thing: [Configuring your environment](https://github.com/BabylonJS/Babylon.js/wiki/13-Environment).
