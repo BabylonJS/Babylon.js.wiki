@@ -1,4 +1,4 @@
-#  Welcome to the BabylonJS wiki!
+Welcome to the BabylonJS wiki!
 
 * First of all, please use the [official forum](http://www.html5gamedevs.com/forum/16-babylonjs) for your questions/thoughts.
 * To discover what Babylon.js is, please read this blog post: [Introducing Babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
