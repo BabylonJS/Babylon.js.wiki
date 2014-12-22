@@ -68,10 +68,10 @@ Welcome to the BabylonJS wiki!
 1. [How to use AssetsManager](https://github.com/BabylonJS/Babylon.js/wiki/Using-AssetsManager)
 1. [Optimizing your scene with octrees](https://github.com/BabylonJS/Babylon.js/wiki/Optimizing-performances-with-octrees)
 1. [How to use instances](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-instances)
-1. [How to use SceneOptimizer tool](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-SceneOptimizer-tool)
-1. [How to use LOD](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-level-of-details)
-1. [How to use procedural textures](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-procedural-textures%3F)
-1. [Using the debug layer](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-debug-layer)
+1. [How to use SceneOptimizer tool](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-SceneOptimizer-tool) (_From version 2.0_)
+1. [How to use LOD](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-level-of-details) (_From version 2.0_)
+1. [How to use procedural textures](https://github.com/BabylonJS/Babylon.js/wiki/How-to-use-procedural-textures%3F) (_From version 2.0_)
+1. [Using the debug layer](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-debug-layer) (_From version 2.0_)
 
 ### Misc. ###
 * A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
