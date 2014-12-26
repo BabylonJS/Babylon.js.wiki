@@ -1,9 +1,7 @@
 Here are the next updates we will *probably* add to babylon.js:
 
 v2.0:
- * Support for camera type for 3ds max exporter
- * Support biped for 3ds max exporter
- * Support physics for 3ds max exporter
+ * Support for camera type, biped et physics for 3ds max exporter
  * Vertex color and vertex alpha from 3ds max
  * ProceduralTexture
  * WebAudio support 
