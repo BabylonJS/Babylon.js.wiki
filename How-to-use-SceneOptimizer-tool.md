@@ -48,20 +48,21 @@ SceneOptimizer comes with some out-of-the-box optimizations:
 * ```BABYLON.LensFlaresOptimization(priority)```: This optimization disables lens flares.
 * ```BABYLON.ParticlesOptimization(priority)```: This optimization disables particles.
 * ```BABYLON.RenderTargetsOptimization(priority)```: This optimization disables render targets.
+* ```BABYLON.MergeMeshesOptimization(priority)```: This optimization will try to merge meshes that share the same material. A mesh can be merged only if it is visible, enabled, has no instance, has no skeleton and no LOD.
 
 Based on these optimizations, the basic sets are configured like this:
 * BABYLON.SceneOptimizerOptions.LowDegradationAllowed():
- * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 0: MergeMeshesOptimization, ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
  * Level 2: TextureOptimization(2, 1024)
 * BABYLON.SceneOptimizerOptions.ModerateDegradationAllowed():
- * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 0: MergeMeshesOptimization, ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
  * Level 2: TextureOptimization(2, 512) 
  * Level 3: RenderTargetsOptimization 
  * Level 4: HardwareScalingOptimization(4, 2)
 * BABYLON.SceneOptimizerOptions.HighDegradationAllowed():
- * Level 0: ShadowsOptimization and LensFlaresOptimization
+ * Level 0: MergeMeshesOptimization, ShadowsOptimization and LensFlaresOptimization
  * Level 1: PostProcessesOptimization and ParticlesOptimization
  * Level 2: TextureOptimization(2, 256) 
  * Level 3: RenderTargetsOptimization 
@@ -74,6 +75,7 @@ You can create your own set of options with the following code:
 var result = new BABYLON.SceneOptimizerOptions(60, 2000);
 
 var priority = 0;
+result.optimizations.push(new BABYLON.MergeMeshesOptimization(priority));
 result.optimizations.push(new BABYLON.ShadowsOptimization(priority));
 result.optimizations.push(new BABYLON.LensFlaresOptimization(priority));
 
