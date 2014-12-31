@@ -190,54 +190,54 @@ You can get even more control over particles by using custom functions:
 * ```startDirectionFunction: (emitPower: number, worldMatrix: Matrix, directionToUpdate: Vector3)```: This function can be defined to specify initial direction for every new particle. By default, this function is defined with the following code:
 ```
 startDirectionFunction = (emitPower: number, worldMatrix: Matrix, directionToUpdate: Vector3): void => {
-                var randX = randomNumber(this.direction1.x, this.direction2.x);
-                var randY = randomNumber(this.direction1.y, this.direction2.y);
-                var randZ = randomNumber(this.direction1.z, this.direction2.z);
+ var randX = randomNumber(this.direction1.x, this.direction2.x);
+ var randY = randomNumber(this.direction1.y, this.direction2.y);
+ var randZ = randomNumber(this.direction1.z, this.direction2.z);
 
-                Vector3.TransformNormalFromFloatsToRef(randX * emitPower, randY * emitPower, randZ * emitPower, worldMatrix, directionToUpdate);
-            }
+ Vector3.TransformNormalFromFloatsToRef(randX * emitPower, randY * emitPower, randZ * emitPower, worldMatrix, directionToUpdate);
+}
 ```
 
 * ```startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3)```: This function can be defined to specify initial position for every new particle. By default, this function is defined with the following code:
 ```
 startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3): void => {
-                var randX = randomNumber(this.minEmitBox.x, this.maxEmitBox.x);
-                var randY = randomNumber(this.minEmitBox.y, this.maxEmitBox.y);
-                var randZ = randomNumber(this.minEmitBox.z, this.maxEmitBox.z);
+ var randX = randomNumber(this.minEmitBox.x, this.maxEmitBox.x);
+ var randY = randomNumber(this.minEmitBox.y, this.maxEmitBox.y);
+ var randZ = randomNumber(this.minEmitBox.z, this.maxEmitBox.z);
 
-                Vector3.TransformCoordinatesFromFloatsToRef(randX, randY, randZ, worldMatrix, positionToUpdate);
-            }
+ Vector3.TransformCoordinatesFromFloatsToRef(randX, randY, randZ, worldMatrix, positionToUpdate);
+}
 ```
 
 * ```customUpdateFunction: (particles: Particle[])```: This function can be defined to provide custom update for active particles. This function will be called instead of regular update (age, position, color, etc.). Do not forget that this function will be called on every frame so try to keep it simple and fast :). By default the following code is used:
 ```
 updateFunction = (particles: Particle[]): void => {
-                for (var index = 0; index < this.particles.length; index++) {
-                    var particle = this.particles[index];
-                    particle.age += this._scaledUpdateSpeed;
+ for (var index = 0; index < this.particles.length; index++) {
+     var particle = this.particles[index];
+     particle.age += this._scaledUpdateSpeed;
 
-                    if (particle.age >= particle.lifeTime) {
-                        this._stockParticles.push(this.particles.splice(index, 1)[0]);
-                        index--;
-                        continue;
-                    }
-                    else {
-                        particle.colorStep.scaleToRef(this._scaledUpdateSpeed, this._scaledColorStep);
-                        particle.color.addInPlace(this._scaledColorStep);
+     if (particle.age >= particle.lifeTime) {
+         this._stockParticles.push(this.particles.splice(index, 1)[0]);
+         index--;
+         continue;
+     }
+     else {
+         particle.colorStep.scaleToRef(this._scaledUpdateSpeed, this._scaledColorStep);
+         particle.color.addInPlace(this._scaledColorStep);
 
-                        if (particle.color.a < 0)
-                            particle.color.a = 0;
+         if (particle.color.a < 0)
+             particle.color.a = 0;
 
-                        particle.angle += particle.angularSpeed * this._scaledUpdateSpeed;
+         particle.angle += particle.angularSpeed * this._scaledUpdateSpeed;
 
-                        particle.direction.scaleToRef(this._scaledUpdateSpeed, this._scaledDirection);
-                        particle.position.addInPlace(this._scaledDirection);
+         particle.direction.scaleToRef(this._scaledUpdateSpeed, this._scaledDirection);
+         particle.position.addInPlace(this._scaledDirection);
 
-                        this.gravity.scaleToRef(this._scaledUpdateSpeed, this._scaledGravity);
-                        particle.direction.addInPlace(this._scaledGravity);
-                    }
-                }
-            }
+         this.gravity.scaleToRef(this._scaledUpdateSpeed, this._scaledGravity);
+         particle.direction.addInPlace(this._scaledGravity);
+     }
+ }           
+}
 ```
 
 ## Next step
