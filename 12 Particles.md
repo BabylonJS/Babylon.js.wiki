@@ -198,7 +198,7 @@ startDirectionFunction = (emitPower: number, worldMatrix: Matrix, directionToUpd
             }
 ```
 
-* ```startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3)```: This function can be defined to specify initial direction for every new particle. By default, this function is defined with the following code:
+* ```startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3)```: This function can be defined to specify initial position for every new particle. By default, this function is defined with the following code:
 ```
 startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3): void => {
                 var randX = randomNumber(this.minEmitBox.x, this.maxEmitBox.x);
