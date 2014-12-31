@@ -212,31 +212,31 @@ startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3): void =
 * ```customUpdateFunction: (particles: Particle[])```: This function can be defined to provide custom update for active particles. This function will be called instead of regular update (age, position, color, etc.). Do not forget that this function will be called on every frame so try to keep it simple and fast :). By default the following code is used:
 ```
 updateFunction = (particles: Particle[]): void => {
- for (var index = 0; index < this.particles.length; index++) {
-     var particle = this.particles[index];
-     particle.age += this._scaledUpdateSpeed;
+    for (var index = 0; index < particles.length; index++) {
+        var particle = particles[index];
+        particle.age += this._scaledUpdateSpeed;
 
-     if (particle.age >= particle.lifeTime) {
-         this._stockParticles.push(this.particles.splice(index, 1)[0]);
-         index--;
-         continue;
-     }
-     else {
-         particle.colorStep.scaleToRef(this._scaledUpdateSpeed, this._scaledColorStep);
-         particle.color.addInPlace(this._scaledColorStep);
+        if (particle.age >= particle.lifeTime) { // Recycle
+            this._stockParticles.push(particles.splice(index, 1)[0]);
+            index--;
+            continue;
+        }
+        else {
+            particle.colorStep.scaleToRef(this._scaledUpdateSpeed, this._scaledColorStep);
+            particle.color.addInPlace(this._scaledColorStep);
 
-         if (particle.color.a < 0)
-             particle.color.a = 0;
+            if (particle.color.a < 0)
+                particle.color.a = 0;
 
-         particle.angle += particle.angularSpeed * this._scaledUpdateSpeed;
+            particle.angle += particle.angularSpeed * this._scaledUpdateSpeed;
 
-         particle.direction.scaleToRef(this._scaledUpdateSpeed, this._scaledDirection);
-         particle.position.addInPlace(this._scaledDirection);
+            particle.direction.scaleToRef(this._scaledUpdateSpeed, this._scaledDirection);
+            particle.position.addInPlace(this._scaledDirection);
 
-         this.gravity.scaleToRef(this._scaledUpdateSpeed, this._scaledGravity);
-         particle.direction.addInPlace(this._scaledGravity);
-     }
- }           
+            this.gravity.scaleToRef(this._scaledUpdateSpeed, this._scaledGravity);
+            particle.direction.addInPlace(this._scaledGravity);
+        }
+    }  
 }
 ```
 
