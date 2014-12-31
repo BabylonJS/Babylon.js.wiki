@@ -217,7 +217,8 @@ updateFunction = (particles: Particle[]): void => {
         particle.age += this._scaledUpdateSpeed;
 
         if (particle.age >= particle.lifeTime) { // Recycle
-            this._stockParticles.push(particles.splice(index, 1)[0]);
+            particles.splice(index, 1);
+            this._stockParticles.push(particle);
             index--;
             continue;
         }
