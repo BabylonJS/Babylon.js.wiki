@@ -209,7 +209,36 @@ startPositionFunction = (worldMatrix: Matrix, positionToUpdate: Vector3): void =
             }
 ```
 
-* ```customUpdateFunction: (particles: Particle[])```: This function can be defined to provide custom update for active particles. This function will be called after regular update (age, position, color, etc.). Do not forget that this function will be called on every frame so try to keep it simple and fast :)
+* ```customUpdateFunction: (particles: Particle[])```: This function can be defined to provide custom update for active particles. This function will be called instead of regular update (age, position, color, etc.). Do not forget that this function will be called on every frame so try to keep it simple and fast :). By default the following code is used:
+```
+updateFunction = (particles: Particle[]): void => {
+                for (var index = 0; index < this.particles.length; index++) {
+                    var particle = this.particles[index];
+                    particle.age += this._scaledUpdateSpeed;
+
+                    if (particle.age >= particle.lifeTime) {
+                        this._stockParticles.push(this.particles.splice(index, 1)[0]);
+                        index--;
+                        continue;
+                    }
+                    else {
+                        particle.colorStep.scaleToRef(this._scaledUpdateSpeed, this._scaledColorStep);
+                        particle.color.addInPlace(this._scaledColorStep);
+
+                        if (particle.color.a < 0)
+                            particle.color.a = 0;
+
+                        particle.angle += particle.angularSpeed * this._scaledUpdateSpeed;
+
+                        particle.direction.scaleToRef(this._scaledUpdateSpeed, this._scaledDirection);
+                        particle.position.addInPlace(this._scaledDirection);
+
+                        this.gravity.scaleToRef(this._scaledUpdateSpeed, this._scaledGravity);
+                        particle.direction.addInPlace(this._scaledGravity);
+                    }
+                }
+            }
+```
 
 ## Next step
 ParticleSystems are very powerful and versatile tools that can help bring realness and movement to your scenes. Don’t hesitate to use them as they are not resource-intensive.
