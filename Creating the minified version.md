@@ -31,8 +31,8 @@ To create the minified version of Babylon.js you can:
     <script src="Babylon/Cameras/babylon.touchCamera.js"></script>
     <script src="Babylon/Cameras/babylon.arcRotateCamera.js"></script>
     <script src="Babylon/Cameras/babylon.deviceOrientationCamera.js"></script>
-    <script src="Babylon/Cameras/babylon.oculusCamera.js"></script>
-    <script src="Babylon/Cameras/babylon.oculusGamepadCamera.js"></script>
+    <script src="Babylon/Cameras/VR/babylon.oculusCamera.js"></script>
+    <script src="Babylon/Cameras/VR/babylon.oculusGamepadCamera.js"></script>
     <script src="Babylon/Rendering/babylon.renderingManager.js"></script>
     <script src="Babylon/Rendering/babylon.renderingGroup.js"></script>
     <script src="Babylon/babylon.scene.js"></script>
@@ -111,8 +111,8 @@ To create the minified version of Babylon.js you can:
     <script src="Babylon/Mesh/babylon.linesMesh.js"></script>
     <script src="Babylon/Rendering/babylon.outlineRenderer.js"></script>
     <script src="Babylon/Tools/babylon.assetsManager.js"></script>
-    <script src="Babylon/Cameras/babylon.vrDeviceOrientationCamera.js"></script>
-    <script src="Babylon/Cameras/babylon.webVRCamera.js"></script>
+    <script src="Babylon/Cameras/VR/babylon.vrDeviceOrientationCamera.js"></script>
+    <script src="Babylon/Cameras/VR/babylon.webVRCamera.js"></script>
     <script src="Babylon/Tools/babylon.sceneOptimizer.js"></script>
     <script src="Babylon/Mesh/babylon.meshLODLevel.js"></script>
     <script src="Babylon/Audio/babylon.audioengine.js"></script>
