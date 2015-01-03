@@ -10,9 +10,9 @@ v2.0:
  * LOD system  
  * Animations easing functions
  * Debug layer (labels + Axis display)
+ * Generate binary format from 3dsmax
 
 vNext++:
- * Generate incremental and binary format from 3dsmax
  * MeshExtruder
  * Morph targets 
  * Position paths
