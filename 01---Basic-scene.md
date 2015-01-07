@@ -169,6 +169,7 @@ A near-exact duplicate of the createScene function used in this tutorial... can 
 Here is what the entire web page should look like:
 
 ```html
+<!doctype html>
 <html>
 <head>
    <meta charset="utf-8">
