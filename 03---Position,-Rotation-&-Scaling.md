@@ -25,6 +25,11 @@ Then create as many boxes as you want:
 ```
 * **Position**
 
+The first thing you should know is that Babylon.js is a left-handed coordinate system : the z-axis is in front of you, y-axis on the top and x-axis on the right.
+
+![left-handed coordinate system](http://jnoodle.com/Blitz3D/xyz.gif)
+
+
 You can easily position any boxes in the scene, anywhere you like. For example:
 
 ```javascript
