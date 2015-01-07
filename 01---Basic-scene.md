@@ -201,7 +201,7 @@ Here is what the entire web page should look like:
    <script type="text/javascript">
 
       // Get the canvas element from our HTML below
-      var canvas = document.getElementById("renderCanvas");
+      var canvas = document.querySelector("#renderCanvas");
 
       // Load the BABYLON 3D engine
       var engine = new BABYLON.Engine(canvas, true);
