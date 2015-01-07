@@ -13,10 +13,10 @@ First, create a basic HTML5 web page:
 
 ```html
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html>
 
    <head>
-      <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+      <meta charset="utf-8">
       <title>Babylon - Basic scene</title>
    </head>
 
@@ -169,9 +169,9 @@ A near-exact duplicate of the createScene function used in this tutorial... can 
 Here is what the entire web page should look like:
 
 ```html
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html>
 <head>
-   <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+   <meta charset="utf-8">
    <title>Babylon - Basic scene</title>
 
    <style>
