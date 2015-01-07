@@ -70,7 +70,7 @@ Now, we make the jump from HTML5 into Javascript.  Still inside the ```<body>```
 <script>
 
   // Get the canvas element from our HTML above
-  var canvas = document.getElementById("renderCanvas");
+  var canvas = document.querySelector("#renderCanvas");
 
   // Load the BABYLON 3D engine
   var engine = new BABYLON.Engine(canvas, true);
