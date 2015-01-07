@@ -74,7 +74,7 @@ All standard procedural textures can be used the same way, but they each have sp
 	- **jointColor** changes the color for the joint between bricks (_**BABYLON.Color3/4**_)
 	- **brickColor** changes the color for the brick itself (_**BABYLON.Color3/4**_)
 - **FireProceduralTexture**
-	- **time** can be set manually (float) if autoGenerateTime (boolean) is set to false. It is used inside the fire shader to animate it
+	- **time** can be set manually(float) if autoGenerateTime(boolean) is set to false. It is used inside the fire shader to animate it
 	- **speed** controls the speed of the flames (_**BABYLON.Vector2**_)
 	- **shift** controls the direction of the flames (_**BABYLON.Vector2**_)
 	- **fireColors** is an array of 6 (_**BABYLON.Color3/4**_) defining the different color of the fire. You can define them manually of use presets available as static properties of the classe (**PurpleFireColors**, **GreenFireColors**, **RedFireColors**, **BlueFireColors**)  
@@ -85,7 +85,7 @@ All standard procedural textures can be used the same way, but they each have sp
 	- **roadColor** is the color for the road (_**BABYLON.Color3/4**_)
 - **CloudProceduralTexture**
 	- **skyColor** is the color for the sky (_**BABYLON.Color3/4**_)
-        - **cloudColor** is the color for the cloud (_**BABYLON.Color3/4**_)
+	- **cloudColor** is the color for the cloud (_**BABYLON.Color3/4**_)
 
 ## Creating Custom Procedural Textures ##
 
@@ -103,19 +103,19 @@ The config file is a Javascript Simple Object Notation file containing 4 element
 	    "refreshrate": 0,
 	    "uniforms": [
 		    {
-		    "type": "float",
-		    "name": "dirtAmplifier",
-		    "value": "6.0"
+		        "type": "float",
+		        "name": "dirtAmplifier",
+		        "value": "6.0"
 		    }
 		],
 	    "texture2Ds": [
 		    {
-			    "textureName": "dirt",
-			    "textureRelativeUrl": "textures/dirt.jpg"
+		        "textureName": "dirt",
+		        "textureRelativeUrl": "textures/dirt.jpg"
 		    },
 		    {
-			    "textureName": "grass",
-			    "textureRelativeUrl": "textures/grass.png"
+		        "textureName": "grass",
+		        "textureRelativeUrl": "textures/grass.png"
 		    }
 	    ]
     }
