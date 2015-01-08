@@ -3,7 +3,7 @@ To create the minified version of Babylon.js you can:
 * Download the code and use the following includes (be aware to have the babylon folder at the root of your site. If you want to use your own shaders in this case, you just have to reference them with a "./" at beginning):ca
 
 ```
-<script src="Babylon/Math/babylon.math.js"></script>
+    <script src="Babylon/Math/babylon.math.js"></script>
     <script src="Babylon/Tools/babylon.database.js"></script>
     <script src="Babylon/Tools/babylon.tools.tga.js"></script>
     <script src="Babylon/Tools/babylon.tools.dds.js"></script>
