@@ -143,7 +143,7 @@ var ground = BABYLON.Mesh.CreateGroundFromHeightMap("ground", "heightmap.jpg", 2
 ```
 Parameters are: name, heightmapPath, width, depth, subdivs, minheight, maxheight, scene, updatable
 
-HeightMap grounds are easy, but we decided to create a separate tutorial so we could say more about this important Babylon.js feature.  Please see our [**HeightMap Tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/16-Height-map) to learn all about heightMap grounds.
+HeightMap grounds are easy, but we decided to create a separate tutorial so we could say more about this important Babylon.js feature.  Please see our [**HeightMap Tutorial**](https://github.com/BabylonJS/Babylon.js/wiki/14-Height-map) to learn all about heightMap grounds.
 
 * **Creation of a Tiled Ground**
 
