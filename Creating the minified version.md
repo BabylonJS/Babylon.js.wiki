@@ -120,6 +120,7 @@ To create the minified version of Babylon.js you can:
     <script src="Babylon/Audio/babylon.soundtrack.js"></script>
     <script src="Babylon/Debug/babylon.debugLayer.js"></script>
     <script src="Babylon/Materials/Textures/babylon.rawTexture.js"></script>
+    <script src="Babylon/Mesh/babylon.polygonMesh.js"></script>
 ```
 
 * Use this command line [tool](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.exe) with the following [command batch](https://github.com/BabylonJS/Babylon.js/blob/master/Tools/BuildOurOwnBabylonJS/BuildOurOwnBabylonJS/executables/BuildOurOwnBabylonJS.bat). You'll find the minified version (ourOwnBabylonJS.js) under the parent folder of the tool.
