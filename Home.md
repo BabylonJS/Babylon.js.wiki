@@ -4,6 +4,9 @@ Welcome to the BabylonJS wiki!
 * To discover what Babylon.js is, please read this blog post: [Introducing Babylon.js](http://blogs.msdn.com/b/eternalcoding/archive/2013/06/27/babylon-js-a-complete-javascript-framework-for-building-3d-games-with-html-5-and-webgl.aspx)
 
 ### The Playpen - Basic Tutorials with Playground Demos ###
+
+[Optionally, start with the Babylon.js Primer](https://github.com/BabylonJS/Babylon.js/wiki/00-Babylon.js-Primer), for a *very* basic-level introduction.
+
 1. [Create a Basic Scene](https://github.com/BabylonJS/Babylon.js/wiki/01---Basic-scene)
 1. [Discover Basic Elements](https://github.com/BabylonJS/Babylon.js/wiki/02-Basic-elements)
 1. [Position, Rotation & Scaling](https://github.com/BabylonJS/Babylon.js/wiki/03---Position,-Rotation-&-Scaling)
@@ -74,7 +77,6 @@ Welcome to the BabylonJS wiki!
 1. [Using the debug layer](https://github.com/BabylonJS/Babylon.js/wiki/Using-the-debug-layer) (_From version 2.0_)
 
 ### Misc. ###
-* A long and unique beginner-level document called The Babylon.js Primer is [here](https://github.com/BabylonJS/Babylon.js/wiki/Babylon.js-Primer).
 * Learn about our handy on-line Playground [here](https://github.com/BabylonJS/Babylon.js/wiki/The-Playground).
 * Here is some information about [building your own mini-fied version of Babylon.js](https://github.com/BabylonJS/Babylon.js/wiki/Creating-the-minified-version).
 * The list of exported entites from Blender is described [here](https://github.com/BabylonJS/Babylon.js/wiki/Entities-exported-from-Blender).
