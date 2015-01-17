@@ -9,6 +9,7 @@ Starting Version 2.0 Babylon offers an In-browser simplification functionality t
 ## Usage - Simplifying a mesh
 
 Any object of the class BABYLON.Mesh has a "simplify" function with the following signature:
+
 `
 /**
 * @param settings a collection of simplification settings.
@@ -18,14 +19,18 @@ Any object of the class BABYLON.Mesh has a "simplify" function with the followin
          */
 public simplify(settings: Array<ISimplificationSettings>, parallelProcessing: boolean = true, type: SimplificationType = SimplificationType.QUADRATIC, successCallback?: () => void);
 `
+
 ### settings
+
 A Simplification-Settings object has two parameters:
 quality - a number between 0.0 and 1.0, defining the percentage of the decimation (1 being 100%)
 distance - the distance from the object to which this LOD mesh will be added to. 
 A simple example for an array of settings would be:
+
 `
 [{ quality: 0.9, distance: 25 }, { quality: 0.3, distance: 50 }]
 `
+
 For the typescript users and the "new" lovers exists a SimplificationSettings class. so this can also be done:
 
 `
@@ -33,6 +38,7 @@ var settings : Array<ISimplificationSettings> = [];
 settings.push(new BABYLON.SimplificationSettings(0.8, 60));
 settings.push(new BABYLON.SimplificationSettings(0.4, 150));
 `
+
 ### parallel processing
 The code is run async. This flag sets the order of processing of each level. If set to true, all will run together. This will use more RAM (for a certain period of time) but will run quicker in general. There is a chance however, that the FPS will be reduces to an unaccepted level due to many parallel calculations between frames. Setting the flag to false will process one setting after the other. This will use only one single simplification object and will use less RAM. it can, however, take a little longer.
 
@@ -45,6 +51,7 @@ Since this is an asynchronous function (which returns immediately) a callback is
 This function will be called after the Auto-LOD process is successfully done. Not sure in which cases you will require that, but just in case you will - this is how you do it :-)
 
 ### usage example
+
 `
 BABYLON.SceneLoader.ImportMesh("", "./", "DanceMoves.babylon", scene, (newMeshes, particleSystems, skeletons) => {
     newMeshes[1].simplify([{ quality: 0.9, distance: 25 }, { quality: 0.3, distance: 50 }], 
@@ -60,6 +67,7 @@ Not all meshes can be simplified. Better - all meshes can be simplified, some ho
 An object like a Box (if built in an optimal way, like the BABYLON.Mesh.CreateBox function) has no "extra faces" that can be removed. removing one single face will cause it to... not be a box. 
 
 ### A few "rules" to follow 
+
 (and never forget, rules are meant to be broken!) :
 
 1. Try simplifying meshes with more than 500 faces. Less than that will make no sense probably.
