@@ -10,15 +10,15 @@ Starting Version 2.0 Babylon offers an In-browser simplification functionality t
 
 Any object of the class BABYLON.Mesh has a "simplify" function with the following signature:
 
-
-`/**`
-`* @param settings a collection of simplification settings.`
-`* @param parallelProcessing should all levels calculate parallel or one after the other.`
-`* @param type the type of simplification to run.`
-`* successCallback optional success callback to be called after the simplification finished processing all settings.`
-         `*/`
-`public simplify(settings: Array<ISimplificationSettings>, parallelProcessing: boolean = true, type: SimplificationType = SimplificationType.QUADRATIC, successCallback?: () => void);`
-
+<pre>
+/**
+* @param settings a collection of simplification settings.
+* @param parallelProcessing should all levels calculate parallel or one after the other.
+* @param type the type of simplification to run.
+* successCallback optional success callback to be called after the simplification finished processing all settings.
+         */
+public simplify(settings: Array<ISimplificationSettings>, parallelProcessing: boolean = true, type: SimplificationType = SimplificationType.QUADRATIC, successCallback?: () => void);
+</pre>
 
 ### settings
 
