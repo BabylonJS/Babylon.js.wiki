@@ -11,12 +11,6 @@ Starting Version 2.0 Babylon offers an In-browser simplification functionality t
 Any object of the class BABYLON.Mesh has a "simplify" function with the following signature:
 
 <pre>
-/**
-* @param settings a collection of simplification settings.
-* @param parallelProcessing should all levels calculate parallel or one after the other.
-* @param type the type of simplification to run.
-* successCallback optional success callback to be called after the simplification finished processing all settings.
-         */
 public simplify(settings: Array<ISimplificationSettings>, parallelProcessing: boolean = true, type: SimplificationType = SimplificationType.QUADRATIC, successCallback?: () => void);
 </pre>
 
@@ -71,12 +65,12 @@ An object like a Box (if built in an optimal way, like the BABYLON.Mesh.CreateBo
 1. Try simplifying meshes with more than 500 faces. Less than that will make no sense probably.
 2. Best meshes to simplify are complex objects
 3. Meshes like a plane will probably lose their shape after simplification. 
-4. The lowest the quality of the mesh the further the distance should be. This should not be linear - a complex mesh that was simplified to 90% will probably still look almost the same, but at 30% it is very obvious that the mesh was simplified. Lower quality simplification should have a large distance defined.
+4. The lower the quality of the mesh the further the distance should be. This should not be linear - a complex mesh that was simplified to 90% will probably still look almost the same, but at 30% it is very obvious that the mesh was simplified. Lower quality simplification should have a large distance defined.
 5. Try simplifying "whole" meshes. A mesh containing many distant objects on one will simplify rather poorly. LOD will work on such meshes poorly as well, since the position of the mesh is not actually the position of all mesh-parts. A good example are the while bar stools in the WCafe example. All are loaded as one single mesh, making them almost impossible to simplify (using this algorithm).
 
 ### Quirks
 
-* Quadratic simplification can be calculated using many factors. Position, normals, colors, UV coordinates etc'. The more factor, the slower it will run (more calculations). The decision was made to stay with position only - this means that after simplification the UV coordinates will sometimes be a bit off. It is usually unnoticeable if you follow Rule nr 4.
+* Quadratic simplification can be calculated using many factors. Position, normals, colors, UV coordinates etc'. The more factor, the slower it will run (more calculations). The decision was made to stay with position only - this means that after simplification the UV coordinates will sometimes be a bit off. It is usually unnoticeable if you follow Rule nr. 4.
 * Meshes might change their shape. Very noticeable with a small plane. 
 * Meshes might suddenly have "holes" in them. This is due to the fact
 
@@ -89,3 +83,7 @@ If you want to add a new simplification algorithm there are a few steps that are
 3. Add the class init in the mesh.simplify function (the inner function "getSimplifier" should contain your type).
 4. ???
 5. Profit
+
+## Accessing the simplification class directly
+
+TODO
