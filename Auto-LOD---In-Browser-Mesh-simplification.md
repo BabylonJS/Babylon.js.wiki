@@ -31,11 +31,11 @@ A simple example for an array of settings would be:
 
 For the typescript users and the "new" lovers exists a SimplificationSettings class. so this can also be done:
 
-
-`var settings : Array<ISimplificationSettings> = [];`
-`settings.push(new BABYLON.SimplificationSettings(0.8, 60));`
-`settings.push(new BABYLON.SimplificationSettings(0.4, 150));`
-
+<pre>
+var settings : Array<ISimplificationSettings> = [];
+settings.push(new BABYLON.SimplificationSettings(0.8, 60));
+settings.push(new BABYLON.SimplificationSettings(0.4, 150));
+</pre>
 
 ### parallel processing
 The code is run async. This flag sets the order of processing of each level. If set to true, all will run together. This will use more RAM (for a certain period of time) but will run quicker in general. There is a chance however, that the FPS will be reduces to an unaccepted level due to many parallel calculations between frames. Setting the flag to false will process one setting after the other. This will use only one single simplification object and will use less RAM. it can, however, take a little longer.
@@ -50,20 +50,14 @@ This function will be called after the Auto-LOD process is successfully done. No
 
 ### usage example
 
-`
+<pre>
 BABYLON.SceneLoader.ImportMesh("", "./", "DanceMoves.babylon", scene, (newMeshes, particleSystems, skeletons) => {
-
     newMeshes[1].simplify([{ quality: 0.9, distance: 25 }, { quality: 0.3, distance: 50 }], 
-
         false, BABYLON.SimplificationType.QUADRATIC, function() {
-
              alert("LOD finisehd, let's have a beer!");
-
         });
-
 });
-
-`
+</pre>
 
 ## Rules, Quirks and thing to pay attention to
 Not all meshes can be simplified. Better - all meshes can be simplified, some however, should not be.
