@@ -54,11 +54,17 @@ This function will be called after the Auto-LOD process is successfully done. No
 
 `
 BABYLON.SceneLoader.ImportMesh("", "./", "DanceMoves.babylon", scene, (newMeshes, particleSystems, skeletons) => {
+
     newMeshes[1].simplify([{ quality: 0.9, distance: 25 }, { quality: 0.3, distance: 50 }], 
+
         false, BABYLON.SimplificationType.QUADRATIC, function() {
+
              alert("LOD finisehd, let's have a beer!");
+
         });
+
 });
+
 `
 
 ## Rules, Quirks and thing to pay attention to
@@ -83,7 +89,9 @@ An object like a Box (if built in an optimal way, like the BABYLON.Mesh.CreateBo
 * Meshes might suddenly have "holes" in them. This is due to the fact
 
 ## Developing further simplification algorithms
+
 If you want to add a new simplification algorithm there are a few steps that are required:
+
 1. Create a class that implements the BABYLON.ISimplifier interface (and of course implement the function! :-) )
 2. Add the type of simplification to the SimplificationType enum
 3. Add the class init in the mesh.simplify function (the inner function "getSimplifier" should contain your type).
