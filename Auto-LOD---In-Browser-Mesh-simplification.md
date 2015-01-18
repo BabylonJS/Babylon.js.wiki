@@ -32,7 +32,7 @@ A simple example for an array of settings would be:
 For the typescript users and the "new" lovers exists a SimplificationSettings class. so this can also be done:
 
 ```javascript
-var settings = new Array();
+var settings : Array<ISimplificationSettings> = []; //in JS: var settings = new Array();
 settings.push(new BABYLON.SimplificationSettings(0.8, 60));
 settings.push(new BABYLON.SimplificationSettings(0.4, 150));
 ```
