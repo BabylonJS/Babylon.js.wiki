@@ -79,6 +79,7 @@ An object like a Box (if built in an optimal way, like the BABYLON.Mesh.CreateBo
 * Quadratic simplification can be calculated using many factors. Position, normals, colors, UV coordinates etc'. The more factor, the slower it will run (more calculations). The decision was made to stay with position only - this means that after simplification the UV coordinates will sometimes be a bit off. It is usually unnoticeable if you follow Rule nr. 4.
 * Meshes might change their shape. Very noticeable with a small plane. 
 * Meshes might suddenly have "holes" in them. This is due to the fact
+* Meshes with submeshes (more than 1) would not be decimated correctly. This is not (yet) available. 
 
 ## Developing further simplification algorithms
 
@@ -92,4 +93,19 @@ If you want to add a new simplification algorithm there are a few steps that are
 
 ## Accessing the simplification class directly
 
-TODO
+You can access the quadratic error decimation directly and play with its features.
+You can do that by creating an object of the class QuadraticErrorSimplification
+
+`var decimator = new QuadraticErrorSimplification(meshToDecimate);`
+
+Afterwards you can play with the following object variables:
+
+1. decimationIterations - max number of iterations of the decimation process. The simplification will (usually) stop before the max number of iterations, but it actually all depends on the next variable. Default : 100.
+2. aggressiveness - The threshold that decides if a triangle is up for a deletion is decided using this variable. Making it to a low value (2, for example) will cause the decimation to be a little slower but more percise in selecting the triangles. Settings it to a high value (15 for example) will probably cause the decimation to end in 1 or 2 iterations, since a lot of triangles will be chosen for deletion. Anyhow once the quality is reached the process stops. The question - did it choose the better triangles to decimate! Default : 7.
+3. syncIterations - the number of synchronous iterations inside the async iterations. Rather hard to explain, but a lower number will hurt the performance less but will make the process take a bit more time. If you need explanations look at the AsyncLoop class in babylon.tools.js or contact @raananw .
+
+After setting the variables you run run the simplify function that will start the entire process:
+
+`simplify(settings, successCallback);`
+
+See the explanation above to understand what each variable is.
