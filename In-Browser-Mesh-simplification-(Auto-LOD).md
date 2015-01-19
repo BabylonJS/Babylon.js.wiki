@@ -59,6 +59,8 @@ BABYLON.SceneLoader.ImportMesh("", "./", "DanceMoves.babylon", scene, (newMeshes
 });
 ```
 
+Demo - http://www.babylonjs-playground.com/#1ED15P
+
 ## Rules, Quirks and thing to pay attention to
 Not all meshes can be simplified. Better - all meshes can be simplified, some however, should not be.
 
@@ -96,7 +98,7 @@ If you want to add a new simplification algorithm there are a few steps that are
 You can access the quadratic error decimation directly and play with its features.
 You can do that by creating an object of the class QuadraticErrorSimplification
 
-`var decimator = new QuadraticErrorSimplification(meshToDecimate);`
+<pre>var decimator = new QuadraticErrorSimplification(meshToDecimate);</pre>
 
 Afterwards you can play with the following object variables:
 
@@ -106,6 +108,6 @@ Afterwards you can play with the following object variables:
 
 After setting the variables you run run the simplify function that will start the entire process:
 
-`simplify(settings, successCallback);`
+<pre>simplify(settings, successCallback);</pre>
 
 See the explanation above to understand what each variable is.
