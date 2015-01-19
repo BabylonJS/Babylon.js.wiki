@@ -17,7 +17,7 @@ This panel is designed to control display of all options.
  * Display an overlay on meshes
  * Enable/disable lights
  * Switch to camera
-* Generate user marks check-box can be used with F12 tools to emit performance counters to UI Responsiveness profiler
+* Generate user marks (F12) check-box can be used with F12 tools to emit performance counters to UI Responsiveness profiler
 * Rendering mode can be used to switch between solid/wireframe/point modes
 * Texture channels can be used to turn specific textures off
 * Options can be used to turn specific engine options off
@@ -26,7 +26,7 @@ This panel is designed to control display of all options.
 The meshes tree allows you to enable/disable meshes by name and could be used to determine how many vertices are contained in a specific mesh.
 
 ### Statistics
-The statistics panel gives you a global view of how specific engine parts are performing.
+The statistics panel gives you a global view of how specific engine parts are performing alongside WebGL info and capabilities.
 
 ### Logs
 You can use the Logs panel to get log/warn/error message from the engine.
